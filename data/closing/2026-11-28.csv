@@ -27,3 +27,104 @@ espnbet|TBL@FLA|player_sog|charle edouard d astous|1.5|no,TBL@FLA,2026-11-28T17:
 betrivers|TBL@FLA|player_sog|brady tkachuk|2.5|yes,TBL@FLA,2026-11-28T17:50:00-05:00,10.0,,,,,0.6037270828267991,pinnacle
 fanduel|TBL@FLA|player_sog|brad marchand|1.5|yes,TBL@FLA,2026-11-28T17:50:00-05:00,10.0,,,,,0.5788035910743503,pinnacle
 betmgm|TBL@FLA|player_sog|zemgus girgensons|0.5|yes,TBL@FLA,2026-11-28T17:50:00-05:00,10.0,,,,,0.7001643937454101,pinnacle
+kalshi|WSH@STL|player_goals|alexey toropchenko|0.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.08,0.09,0.08499999999999999,live,,
+kalshi|NSH@DET|player_goals|jack drury|0.5|yes,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.1,0.11,0.10500000000000001,live,,
+kalshi|WPG@NJD|player_goals|amadeus lombardi|0.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.05,0.1,0.07500000000000001,live,,
+kalshi|OTT@CAR|player_goals|eric robinson|0.5|yes,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.12,0.13,0.125,live,,
+kalshi|TOR@PIT|player_goals|teddy blueger|0.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.09,0.1,0.095,live,,
+kalshi|WPG@NJD|player_goals|morgan barron|0.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.12,0.13,0.125,live,,
+kalshi|WSH@STL|player_goals|aleksanteri kaskimaki|0.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.12,0.14,0.13,live,,
+kalshi|NSH@DET|player_goals|j t compher|0.5|yes,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.14,0.15,0.14500000000000002,live,,
+kalshi|TOR@PIT|player_goals|darren raddysh|0.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.14,0.15,0.14500000000000002,live,,
+kalshi|TOR@PIT|player_goals|william nylander|0.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.28,0.29,0.28500000000000003,live,,
+underdog|CGY@NYR|player_sog|ryan strome|1.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.546420836147075,pinnacle
+underdog|WSH@STL|player_sog|ryan leonard|2.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,,,,,0.523468685087516,pinnacle
+kalshi|OTT@CAR|player_points|shayne gostisbehere|0.5|yes,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.54,0.55,0.545,live,0.5541736845604868,pinnacle
+kalshi|WSH@STL|ml|STL|nan|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.55,0.56,0.555,live,0.5694096899743462,pinnacle
+kalshi|WSH@STL|player_points|jakob chychrun|0.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.53,0.54,0.535,live,0.5723111177340592,pinnacle
+kalshi|WSH@STL|player_points|pavel buchnevich|0.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.57,0.58,0.575,live,0.583305061424049,pinnacle
+kalshi|WSH@STL|player_points|dylan strome|0.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.55,0.56,0.555,live,0.5740469779410878,pinnacle
+kalshi|TOR@PIT|player_points|william nylander|0.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.57,0.58,0.575,live,0.5806434280862177,pinnacle
+prizepicks|OTT@CAR|player_sog|taylor hall|1.5|yes,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5386616051460362,pinnacle
+prizepicks|WPG@NJD|player_points|arseny gritsyuk|0.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.4504960980130702,pinnacle
+kalshi|OTT@CAR|p1_total||1.5|yes,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.57,0.58,0.575,live,0.5616796950597933,pinnacle
+kalshi|WPG@NJD|p1_total||1.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.56,0.57,0.565,live,0.5636310454567802,pinnacle
+kalshi|TOR@PIT|player_points|gavin mckenna|0.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.55,0.57,0.56,live,0.5536932241792456,pinnacle
+underdog|CGY@NYR|player_sog|aydar suniev|1.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5690949792962858,consensus
+kalshi|NSH@DET|player_points|andrew copp|0.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.54,0.56,0.55,live,0.56434789324425,pinnacle
+kalshi|WSH@STL|total||6.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.59,0.6,0.595,live,0.5870780348189585,consensus
+kalshi|NSH@DET|player_points|steven stamkos|0.5|yes,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.56,0.57,0.565,live,0.5740469779410878,pinnacle
+kalshi|NSH@DET|player_points|mavrik bourque|0.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.58,0.59,0.585,live,0.5894793920709113,pinnacle
+kalshi|OTT@CAR|player_points|shane pinto|0.5|no,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.56,0.58,0.5700000000000001,live,0.5675771304014932,pinnacle
+kalshi|WPG@NJD|player_points|evan rodrigues|0.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.58,0.59,0.585,live,0.56434789324425,pinnacle
+kalshi|WSH@STL|player_points|jake neighbours|0.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.56,0.58,0.5700000000000001,live,0.5723111177340592,pinnacle
+kalshi|WPG@NJD|player_points|jack hughes|1.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.59,0.62,0.605,live,0.583305061424049,pinnacle
+kalshi|CGY@NYR|total||6.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.58,0.59,0.585,live,,
+kalshi|CGY@NYR|player_points|alexis lafreniere|0.5|yes,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.58,0.6,0.59,live,0.5921529105252641,pinnacle
+kalshi|OTT@CAR|player_points|tim stutzle|0.5|yes,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.57,0.59,0.58,live,0.583305061424049,pinnacle
+kalshi|TOR@PIT|player_points|erik karlsson|0.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.58,0.6,0.59,live,0.5874272698833227,pinnacle
+kalshi|WPG@NJD|player_points|nico hischier|0.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.59,0.61,0.6,live,0.6082666180646676,pinnacle
+kalshi|NSH@DET|player_points|ryan o reilly|0.5|yes,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.58,0.59,0.585,live,0.6044938039932303,pinnacle
+underdog|WPG@NJD|player_sog|neal pionk|1.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.5659632367720981,consensus
+kalshi|OTT@CAR|player_points|jackson blake|0.5|yes,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.61,0.62,0.615,live,0.5929610255715616,pinnacle
+kalshi|TOR@PIT|player_points|kirill marchenko|0.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.59,0.62,0.605,live,0.6124861694670075,pinnacle
+kalshi|CGY@NYR|player_points|morgan frost|0.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.58,0.61,0.595,live,0.6044938039932303,pinnacle
+kalshi|WPG@NJD|player_points|jesper bratt|0.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.61,0.63,0.62,live,0.6411928522372357,pinnacle
+kalshi|TOR@PIT|player_points|rickard rakell|0.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.55,0.65,0.6000000000000001,live,,
+kalshi|WSH@STL|p1_total||1.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.63,0.64,0.635,live,0.6251697211524574,consensus
+kalshi|CGY@NYR|player_points|mikael backlund|0.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.62,0.64,0.63,live,0.6309553346406137,pinnacle
+kalshi|CGY@NYR|ml|NYR|nan|yes,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.59,0.6,0.595,live,0.5966873452158699,pinnacle
+kalshi|CGY@NYR|player_points|zayne parekh|0.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.6,0.62,0.61,live,0.6161476645300307,pinnacle
+kalshi|OTT@CAR|player_points|jordan staal|0.5|no,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.61,0.62,0.615,live,0.6365014949541483,pinnacle
+kalshi|WPG@NJD|ml|WPG|nan|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.61,0.62,0.615,live,0.6328289087460717,pinnacle
+kalshi|CGY@NYR|player_points|simon nemec|0.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.64,0.65,0.645,live,0.6411928522372355,pinnacle
+kalshi|NSH@DET|player_points|marco kasper|0.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.63,0.64,0.635,live,0.6477993690080279,pinnacle
+kalshi|WPG@NJD|ml|NJD|nan|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.62,0.63,0.625,live,0.6328289087460717,pinnacle
+kalshi|TOR@PIT|player_points|kris letang|0.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.63,0.66,0.645,live,0.6411928522372355,pinnacle
+kalshi|NSH@DET|player_points|nils hoglander|0.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.64,0.67,0.655,live,0.6477993690080279,pinnacle
+underdog|WPG@NJD|player_sog|luke evangelista|2.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.6237037013827849,pinnacle
+kalshi|WSH@STL|spread|WSH|1.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.65,0.66,0.655,live,0.6531522798053923,pinnacle
+kalshi|NSH@DET|player_goals|steven stamkos|0.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.67,0.68,0.675,live,,
+kalshi|TOR@PIT|spread|TOR|2.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,0.82,0.83,0.825,live,,
+kalshi|NSH@DET|player_goals|ross colton|0.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,0.84,0.85,0.845,live,,
+kalshi|WSH@STL|player_goals|pius suter|0.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,0.83,0.84,0.835,live,,
+kalshi|CGY@NYR|player_goals|eeli tolvanen|0.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,0.83,0.84,0.835,live,,
+kalshi|WPG@NJD|player_goals|dawson mercer|0.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,0.83,0.84,0.835,live,,
+kalshi|OTT@CAR|team_total|CAR|5.5|no,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,0.84,0.86,0.85,live,,
+espnbet|TOR@PIT|player_sog|darren raddysh|2.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,,,,,0.5695153725786667,pinnacle
+espnbet|TOR@PIT|player_sog|william nylander|2.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,,,,,0.5769468328997737,pinnacle
+espnbet|TOR@PIT|player_sog|erik karlsson|2.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,,,,,0.5724629887690513,pinnacle
+betmgm|WPG@NJD|player_sog|josh morrissey|1.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.44705748619479413,pinnacle
+fanduel|WPG@NJD|player_sog|mark scheifele|1.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.6086575366380413,pinnacle
+fanduel|WPG@NJD|player_sog|luke hughes|2.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.6086575366380411,pinnacle
+betmgm|WPG@NJD|player_sog|cole perfetti|1.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.6061196961391745,pinnacle
+draftkings|WSH@STL|player_sog|pierre luc dubois|1.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,,,,,0.47204754827767115,pinnacle
+espnbet|WSH@STL|player_sog|cole hutson|2.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,,,,,0.5971754435001579,pinnacle
+betmgm|TOR@PIT|player_sog|kirill marchenko|2.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,,,,,0.5750729075534671,pinnacle
+betmgm|TOR@PIT|player_sog|john tavares|2.5|no,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,,,,,0.5868918088955871,pinnacle
+draftkings|NSH@DET|player_sog|marco kasper|1.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,,,,,0.42595302205891217,pinnacle
+draftkings|NSH@DET|player_sog|steven stamkos|2.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,,,,,0.5979648708962281,pinnacle
+espnbet|NSH@DET|player_sog|moritz seider|1.5|yes,NSH@DET,2026-11-28T18:50:00-05:00,10.0,,,,,0.6116591953695216,pinnacle
+draftkings|WPG@NJD|player_sog|connor brown|1.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.44017298355747714,pinnacle
+draftkings|WPG@NJD|player_sog|arseny gritsyuk|2.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.5961491947445883,pinnacle
+espnbet|WPG@NJD|player_sog|josh morrissey|1.5|yes,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.5529425138052059,pinnacle
+espnbet|WPG@NJD|player_sog|timo meier|3.5|no,WPG@NJD,2026-11-28T18:50:00-05:00,10.0,,,,,0.5703965275254933,pinnacle
+espnbet|NSH@DET|player_sog|nils hoglander|1.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,,,,,0.6013068541524187,pinnacle
+betmgm|NSH@DET|player_sog|nils hoglander|1.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,,,,,0.6013068541524187,pinnacle
+fanduel|NSH@DET|player_sog|lucas raymond|2.5|no,NSH@DET,2026-11-28T18:50:00-05:00,10.0,,,,,0.5541736845604867,pinnacle
+fanduel|WSH@STL|player_sog|ryan leonard|2.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,,,,,0.523468685087516,pinnacle
+betmgm|WSH@STL|player_sog|connor mcmichael|1.5|no,WSH@STL,2026-11-28T18:50:00-05:00,10.0,,,,,0.5587229988889277,pinnacle
+draftkings|CGY@NYR|player_sog|mikael backlund|2.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.627168823190137,pinnacle
+draftkings|OTT@CAR|player_sog|dylan cozens|1.5|yes,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5937646677129588,pinnacle
+draftkings|OTT@CAR|player_sog|jackson blake|2.5|no,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5930681570745755,pinnacle
+espnbet|CGY@NYR|player_sog|j t miller|2.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.6237037013827849,pinnacle
+espnbet|CGY@NYR|player_sog|matt coronato|2.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5851065195077072,pinnacle
+betmgm|CGY@NYR|player_sog|adam klapka|1.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5598270164425228,pinnacle
+draftkings|CGY@NYR|player_sog|ryan strome|1.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.546420836147075,pinnacle
+betmgm|CGY@NYR|player_sog|eeli tolvanen|1.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5541736845604867,pinnacle
+betmgm|CGY@NYR|player_sog|tye kartye|2.5|no,CGY@NYR,2026-11-28T18:50:00-05:00,10.0,,,,,0.6037270828267988,pinnacle
+espnbet|OTT@CAR|player_sog|logan stankoven|2.5|no,OTT@CAR,2026-11-28T18:50:00-05:00,10.0,,,,,0.5912279386049695,pinnacle
+betrivers|NSH@DET|player_sog|mavrik bourque|1.5|yes,NSH@DET,2026-11-28T18:50:00-05:00,10.0,,,,,0.5464208361470752,pinnacle
+betrivers|WSH@STL|player_sog|boone jenner|1.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,,,,,0.576946832899774,pinnacle
+betrivers|WSH@STL|player_sog|alex ovechkin|1.5|yes,WSH@STL,2026-11-28T18:50:00-05:00,10.0,,,,,0.5851065195077073,pinnacle
+fanduel|TOR@PIT|player_sog|tommy novak|1.5|yes,TOR@PIT,2026-11-28T18:50:00-05:00,10.0,,,,,0.6044938039932303,pinnacle
