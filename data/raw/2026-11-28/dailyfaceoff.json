@@ -59,8 +59,8 @@
   "side": "home",
   "team_name": "New York Rangers",
   "goalie": "Joonas Korpisalo",
-  "status": "Unconfirmed",
-  "updated": "2026-11-28"
+  "status": "Likely",
+  "updated": "2026-11-28T17:27:08.454Z"
  },
  {
   "side": "away",
@@ -73,8 +73,8 @@
   "side": "home",
   "team_name": "St Louis Blues",
   "goalie": "Jordan Binnington",
-  "status": "Unconfirmed",
-  "updated": "2026-11-28"
+  "status": "Confirmed",
+  "updated": "2026-11-28T17:54:45.740Z"
  },
  {
   "side": "away",
@@ -129,8 +129,8 @@
   "side": "home",
   "team_name": "Dallas Stars",
   "goalie": "Jake Oettinger",
-  "status": "Unconfirmed",
-  "updated": "2026-11-28"
+  "status": "Confirmed",
+  "updated": "2026-11-28T16:36:12.800Z"
  },
  {
   "side": "away",

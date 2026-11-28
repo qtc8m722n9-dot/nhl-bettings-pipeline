@@ -27,9 +27,9 @@
   "team_name": "Boston Bruins",
   "player": "David Pastrnak",
   "position": "RW",
-  "status": "Day-To-Day",
-  "detail": "Pastrnak sustained a lower-body injury and is unlikely to return to Friday's game against Toronto.",
-  "date": "2026-11-27T19:04Z"
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-11-28T16:55Z"
  },
  {
   "team_name": "Boston Bruins",
@@ -81,11 +81,11 @@
  },
  {
   "team_name": "Calgary Flames",
-  "player": "Martin Pospisil",
-  "position": "C",
+  "player": "Brennan Othmann",
+  "position": "LW",
   "status": "Out",
-  "detail": "Pospisil (upper body) didn't travel with his teammates for the start of Calgary's five-game road trip, per Eric Francis of Sportsnet on Monday.",
-  "date": "2026-11-23T16:46Z"
+  "detail": "Othmann (upper body) will miss the remainder of Calgary's road trip, according to Eric Francis of Sportsnet on Saturday.",
+  "date": "2026-11-28T17:26Z"
  },
  {
   "team_name": "Calgary Flames",
@@ -113,19 +113,19 @@
  },
  {
   "team_name": "Chicago Blackhawks",
-  "player": "Tyler Bertuzzi",
-  "position": "LW",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-11-28T14:08Z"
- },
- {
-  "team_name": "Chicago Blackhawks",
   "player": "Jordan Greenway",
   "position": "LW",
   "status": "Day-To-Day",
-  "detail": "Greenway missed Friday's game versus the Rangers due to an upper-body injury, Ben Pope of the Chicago Sun-Times reports.",
-  "date": "2026-11-28T01:44Z"
+  "detail": "Greenway (upper body) is considered a game-time decision for Sunday's home clash against the Wild, per Ben Pope of the Chicago Sun-Times.",
+  "date": "2026-11-28T17:49Z"
+ },
+ {
+  "team_name": "Chicago Blackhawks",
+  "player": "Tyler Bertuzzi",
+  "position": "LW",
+  "status": "Day-To-Day",
+  "detail": "Bertuzzi (illness) will be a game-time call against Minnesota on Sunday, per Ben Pope of the Chicago Sun-Times.",
+  "date": "2026-11-28T17:46Z"
  },
  {
   "team_name": "Chicago Blackhawks",
@@ -329,19 +329,19 @@
  },
  {
   "team_name": "Minnesota Wild",
+  "player": "Olli Maatta",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Maatta(upper body) is expected to travel with Minnesota during the team's upcoming three-game road trip, per Michael Russo of The Athletic.",
+  "date": "2026-11-28T17:38Z"
+ },
+ {
+  "team_name": "Minnesota Wild",
   "player": "Quinn Hughes",
   "position": "D",
   "status": "Injured Reserve",
   "detail": "Hughes (upper body) is doubtful to play Friday versus the Avalanche but is expected to join the wild on their road trip, which begins Sunday in Chicago, Michael Russo of The Athletic reports.",
   "date": "2026-11-26T04:22Z"
- },
- {
-  "team_name": "Minnesota Wild",
-  "player": "Olli Maatta",
-  "position": "D",
-  "status": "Injured Reserve",
-  "detail": "ir",
-  "date": "2026-11-16T21:33Z"
  },
  {
   "team_name": "Montreal Canadiens",
@@ -540,8 +540,8 @@
   "player": "Owen Tippett",
   "position": "RW",
   "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-11-28T14:08Z"
+  "detail": "Tippett (lower body) will be a game-time decision against the Islanders on Saturday, per Jackie Spiegel of The Philadelphia Inquirer.",
+  "date": "2026-11-28T16:21Z"
  },
  {
   "team_name": "Philadelphia Flyers",
@@ -635,9 +635,9 @@
   "team_name": "Seattle Kraken",
   "player": "Philipp Grubauer",
   "position": "G",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-11-28T03:10Z"
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-11-28T17:09Z"
  },
  {
   "team_name": "Seattle Kraken",
@@ -729,27 +729,19 @@
  },
  {
   "team_name": "Toronto Maple Leafs",
+  "player": "Jack Roslovic",
+  "position": "C",
+  "status": "Day-To-Day",
+  "detail": "Roslovic (upper body) will be a game-time decision against Pittsburgh on Saturday, per Mark Masters of TSN.",
+  "date": "2026-11-28T17:35Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
   "player": "Chris Tanev",
   "position": "D",
   "status": "Injured Reserve",
   "detail": "Tanev (lower body) was placed on injured reserve Saturday, David Alter of The Hockey News reports.",
   "date": "2026-11-28T15:52Z"
- },
- {
-  "team_name": "Toronto Maple Leafs",
-  "player": "Jack Roslovic",
-  "position": "C",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-11-28T14:08Z"
- },
- {
-  "team_name": "Toronto Maple Leafs",
-  "player": "Dakota Joshua",
-  "position": "C",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-11-28T14:08Z"
  },
  {
   "team_name": "Toronto Maple Leafs",
