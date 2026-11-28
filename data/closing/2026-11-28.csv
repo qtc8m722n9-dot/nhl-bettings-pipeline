@@ -1,0 +1,13 @@
+cand_id,game_key,captured_et,min_before_start,close_bid,close_ask,close_mid,kalshi_close_source,close_fair,close_fair_source
+kalshi|MTL@VGK|player_goals|rasmus andersson|0.5|yes,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,0.08,0.09,0.08499999999999999,live,,
+kalshi|MTL@VGK|player_goals|phillip danault|0.5|yes,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,0.1,0.12,0.11,live,,
+kalshi|MTL@VGK|player_points|dylan larkin|0.5|no,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,0.41,0.43,0.42,live,0.4038508052554115,pinnacle
+underdog|MTL@VGK|player_sog|ivan barbashev|1.5|no,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,,,,,0.5179338133451603,pinnacle
+kalshi|MTL@VGK|p1_total||1.5|yes,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,0.56,0.59,0.575,live,0.5703064897575494,pinnacle
+kalshi|MTL@VGK|player_points|juraj slafkovsky|0.5|yes,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,0.55,0.57,0.56,live,0.5541736845604869,pinnacle
+kalshi|MTL@VGK|player_points|mitch marner|0.5|yes,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,0.64,0.67,0.655,live,0.6222928210344938,pinnacle
+kalshi|MTL@VGK|player_goals|alexandre texier|0.5|no,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,0.82,0.84,0.83,live,,
+espnbet|MTL@VGK|player_sog|ivan barbashev|1.5|no,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,,,,,0.5179338133451603,pinnacle
+espnbet|MTL@VGK|player_sog|lane hutson|1.5|no,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,,,,,0.4665480264556696,pinnacle
+draftkings|MTL@VGK|player_sog|tomas hertl|2.5|no,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,,,,,0.5937646677129587,pinnacle
+fanduel|MTL@VGK|player_sog|jack eichel|2.5|yes,MTL@VGK,2026-11-28T15:50:00-05:00,10.0,,,,,0.5656205917673672,pinnacle
