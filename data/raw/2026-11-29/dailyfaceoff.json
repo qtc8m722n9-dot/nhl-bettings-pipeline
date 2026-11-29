@@ -1,0 +1,30 @@
+[
+ {
+  "side": "home",
+  "team_name": "Chicago Blackhawks",
+  "goalie": "Spencer Knight",
+  "status": "Unconfirmed",
+  "updated": "2026-11-29"
+ },
+ {
+  "side": "away",
+  "team_name": "Minnesota Wild",
+  "goalie": "Filip Gustavsson",
+  "status": "Unconfirmed",
+  "updated": "2026-11-29"
+ },
+ {
+  "side": "home",
+  "team_name": "Boston Bruins",
+  "goalie": "Michael DiPietro",
+  "status": "Confirmed",
+  "updated": "2026-11-28T16:52:48.782Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Vancouver Canucks",
+  "goalie": "Leevi Merilainen",
+  "status": "Unconfirmed",
+  "updated": "2026-11-29"
+ }
+]
