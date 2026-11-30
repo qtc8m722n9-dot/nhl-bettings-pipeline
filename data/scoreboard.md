@@ -1,6 +1,6 @@
 # NHL paper-betting scoreboard
 
-Updated 2026-11-30 08:28 ET · paper only, flat 1 unit per pick / parlay / entry · judged on CLV first, profit second.
+Updated 2026-11-30 15:44 ET · paper only, flat 1 unit per pick / parlay / entry · judged on CLV first, profit second.
 
 ## Last 7 days (Nov 23 – Nov 29)
 
@@ -15,8 +15,8 @@ Updated 2026-11-30 08:28 ET · paper only, flat 1 unit per pick / parlay / entry
 | M6_shots_v2 | 50 | 26-24 | 52% | -2.40 | -4.8% | -0.5 (51) | – | 35% (51) | 1 |
 | M6_shots_v2_pickem | 8 | 5-3 | 62% | +1.63 | 20.4% | -0.8 (8) | – | 38% (8) | 0 |
 | M7_shots_under_early | 21 | 13-8 | 62% | +2.96 | 14.1% | -2.5 (22) | – | 14% (22) | 1 |
-| M8_scorer_price | 83 | 9-74 | 11% | -18.34 | -21.6% | – | -1.0 (85) | 25% (85) | 0 |
-| M9_scorer_blind | 44 | 11-33 | 25% | -4.94 | -11.0% | – | -0.3 (45) | 47% (45) | 0 |
+| M8_scorer_price | 83 | 9-74 | 11% | -18.47 | -21.5% | – | -1.0 (86) | 23% (86) | 0 |
+| M9_scorer_blind | 44 | 11-33 | 25% | -4.94 | -11.0% | – | -0.3 (45) | 44% (45) | 0 |
 
 ### Parlays (3-leg) & pick'em entries (2-pick)
 
@@ -29,7 +29,7 @@ Updated 2026-11-30 08:28 ET · paper only, flat 1 unit per pick / parlay / entry
 | M8_scorer_price | 4 | 0-4 | 0% | -4.00 | -100.0% | – | -0.0 (4) | 25% (4) | 0 |
 | M9_scorer_blind | 4 | 0-4 | 0% | -4.00 | -100.0% | – | +0.0 (4) | 25% (4) | 0 |
 | T1_tickets_fair | 16 | 2-14 | 12% | +38.60 | 241.3% | +0.2 (16) | – | 69% (16) | 0 |
-| T2_tickets_all20 | 79 | 5-74 | 6% | +13.68 | 17.3% | -1.0 (73) | -0.5 (2) | 1% (73) | 0 |
+| T2_tickets_all20 | 80 | 6-74 | 8% | +22.01 | 27.5% | -1.0 (74) | -0.5 (2) | 1% (74) | 0 |
 
 ## Season (Oct 31 – Nov 29, 28 slates)
 
@@ -46,8 +46,8 @@ Updated 2026-11-30 08:28 ET · paper only, flat 1 unit per pick / parlay / entry
 | M6_shots_v2 | 214 | 115-99 | 54% | +2.32 | 1.1% | -0.2 (217) | – | 48% (217) | 3 |
 | M6_shots_v2_pickem | 42 | 19-23 | 45% | -7.41 | -17.6% | -1.2 (42) | – | 24% (42) | 6 |
 | M7_shots_under_early | 45 | 26-19 | 58% | +5.47 | 12.2% | -2.5 (47) | – | 9% (47) | 2 |
-| M8_scorer_price | 130 | 17-113 | 13% | -1.59 | -1.2% | – | -1.1 (133) | 22% (133) | 0 |
-| M9_scorer_blind | 61 | 15-46 | 25% | -12.61 | -20.3% | – | -0.4 (62) | 39% (62) | 0 |
+| M8_scorer_price | 130 | 17-113 | 13% | -1.72 | -1.3% | – | -1.1 (134) | 21% (134) | 0 |
+| M9_scorer_blind | 61 | 15-46 | 25% | -12.61 | -20.3% | – | -0.4 (62) | 37% (62) | 0 |
 
 ### Parlays (3-leg) & pick'em entries (2-pick)
 
@@ -63,7 +63,7 @@ Updated 2026-11-30 08:28 ET · paper only, flat 1 unit per pick / parlay / entry
 | M8_scorer_price | 8 | 0-8 | 0% | -8.00 | -100.0% | – | -0.0 (8) | 25% (8) | 0 |
 | M9_scorer_blind | 7 | 0-7 | 0% | -7.00 | -100.0% | – | -0.1 (7) | 14% (7) | 0 |
 | T1_tickets_fair | 19 | 2-17 | 11% | +35.60 | 187.4% | +0.2 (18) | – | 67% (18) | 0 |
-| T2_tickets_all20 | 99 | 6-93 | 6% | +15.28 | 15.4% | -1.0 (91) | -0.5 (4) | 1% (91) | 0 |
+| T2_tickets_all20 | 100 | 7-93 | 7% | +23.61 | 23.6% | -1.0 (92) | -0.5 (4) | 1% (92) | 0 |
 
 ## Latest slate: Sun Nov 29
 
@@ -89,4 +89,4 @@ Updated 2026-11-30 08:28 ET · paper only, flat 1 unit per pick / parlay / entry
 - **Beat close** uses fair CLV where a fair close exists, else Kalshi CLV.
 - Parlay / entry CLV uses the product of the legs' closing prices.
 - Small samples: a few weeks of bets say little about profit; CLV stabilises much sooner.
-- **3 pick(s) pending or ungraded**: 2026-11-13 M6_shots_v2 Elias Pettersson Under 1.5 shots (Elias Pettersson is ambiguous (two skaters with this name dressed)); 2026-11-25 T2_tickets_all20 Anthony Duclair Under 1.5 shots  +  Tristan Luneau Under 0.5 points  +  Yegor Chinakhov Under 2.5 shots  +  DAL not to win by 2+  +  Alex Ovechkin Under 2.5 shots  +  Vincent Trocheck Over 1.5 shots (Anthony Duclair 0 sog | Tristan Luneau 0 points | Yegor Chinakhov not matched to boxscore | NSH 3-1 DAL | Alex Ovechkin 1 sog | Vincent Trocheck 2 sog); 2026-11-27 M8_scorer_price Ben Jones Over 0.5 goals (Ben Jones not matched to boxscore)
+- **1 pick(s) pending or ungraded**: 2026-11-13 M6_shots_v2 Elias Pettersson Under 1.5 shots (Elias Pettersson is ambiguous (two skaters with this name dressed))

@@ -125,7 +125,7 @@ kalshi|WPG@CAR|spread|WPG|2.5|yes,WPG@CAR,kalshi,spread,WPG,,2.5,yes,0.08,0.0851
 kalshi|WPG@CAR|total||9.5|yes,WPG@CAR,kalshi,total,,,9.5,yes,0.08,0.085152,,,0.08665,,loss,WPG 0-7 CAR,,,,,2026-11-01,0.0
 kalshi|UTA@PHI|total||9.5|yes,UTA@PHI,kalshi,total,,,9.5,yes,0.08,0.085152,,,0.10835,,loss,UTA 3-6 PHI,,,,,2026-11-01,0.0
 kalshi|WPG@CAR|player_points|andrei svechnikov|2.5|yes,WPG@CAR,kalshi,player_points,,Andrei Svechnikov,2.5,yes,0.08,0.085152,,,,,loss,Andrei Svechnikov 1 points,,,,,2026-11-01,0.0
-kalshi|WPG@CAR|player_goals|cole koepke|0.5|yes,WPG@CAR,kalshi,player_goals,,Cole Koepke,0.5,yes,0.08,0.085152,,,,,error,Cole Koepke not matched to boxscore,,,,,2026-11-01,
+kalshi|WPG@CAR|player_goals|cole koepke|0.5|yes,WPG@CAR,kalshi,player_goals,,Cole Koepke,0.5,yes,0.08,0.085152,,,,,void,Cole Koepke did not dress,,,,,2026-11-01,
 kalshi|WPG@CAR|player_goals|sebastian aho|1.5|yes,WPG@CAR,kalshi,player_goals,,Sebastian Aho,1.5,yes,0.08,0.085152,,,,,loss,Sebastian Aho 1 goals,,,,,2026-11-01,0.0
 kalshi|UTA@PHI|player_points|mikhail sergachev|2.5|yes,UTA@PHI,kalshi,player_points,,Mikhail Sergachev,2.5,yes,0.08,0.085152,,,,,loss,Mikhail Sergachev 1 points,,,,,2026-11-01,0.0
 kalshi|MIN@WSH|player_goals|nico sturm|0.5|yes,MIN@WSH,kalshi,player_goals,,Nico Sturm,0.5,yes,0.08,0.085152,,,,,loss,Nico Sturm 0 goals,,,,,2026-11-01,0.0
@@ -1107,7 +1107,7 @@ kalshi|WPG@CAR|player_goals|brad lambert|0.5|no,WPG@CAR,kalshi,player_goals,,Bra
 kalshi|WPG@CAR|team_total|CAR|1.5|yes,WPG@CAR,kalshi,team_total,CAR,,1.5,yes,0.92,0.925152,,,0.89165,,win,WPG 0-7 CAR,,,,,2026-11-01,1.0
 kalshi|MIN@WSH|player_points|aliaksei protas|1.5|no,MIN@WSH,kalshi,player_points,,Aliaksei Protas,1.5,no,0.93,0.934557,,,,,win,Aliaksei Protas 0 points,,,,,2026-11-01,1.0
 kalshi|UTA@PHI|player_points|anders lee|1.5|no,UTA@PHI,kalshi,player_points,,Anders Lee,1.5,no,0.93,0.934557,,,,,win,Anders Lee 0 points,,,,,2026-11-01,1.0
-kalshi|WPG@CAR|player_goals|cole koepke|0.5|no,WPG@CAR,kalshi,player_goals,,Cole Koepke,0.5,no,0.93,0.934557,,,,,error,Cole Koepke not matched to boxscore,,,,,2026-11-01,
+kalshi|WPG@CAR|player_goals|cole koepke|0.5|no,WPG@CAR,kalshi,player_goals,,Cole Koepke,0.5,no,0.93,0.934557,,,,,void,Cole Koepke did not dress,,,,,2026-11-01,
 kalshi|WPG@CAR|player_goals|morgan barron|0.5|no,WPG@CAR,kalshi,player_goals,,Morgan Barron,0.5,no,0.93,0.934557,,,,,win,Morgan Barron 0 goals,,,,,2026-11-01,1.0
 kalshi|EDM@NYR|player_points|evan bouchard|2.5|no,EDM@NYR,kalshi,player_points,,Evan Bouchard,2.5,no,0.93,0.934557,,,,,loss,Evan Bouchard 3 points,,,,,2026-11-01,0.0
 kalshi|UTA@PHI|player_points|nick schmaltz|2.5|no,UTA@PHI,kalshi,player_points,,Nick Schmaltz,2.5,no,0.93,0.934557,,,,,win,Nick Schmaltz 2 points,,,,,2026-11-01,1.0

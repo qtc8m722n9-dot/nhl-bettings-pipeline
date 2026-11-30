@@ -1,6 +1,6 @@
 # Status and next steps (read this first in a new session)
 
-Last updated: 2026-11-23. Paper bets only. Owner: Evan (Montreal, Quebec).
+Last updated: 2026-11-30. Paper bets only. Owner: Evan (Montreal, Quebec).
 
 ## What runs by itself (GitHub Actions)
 | Workflow | When (ET) | Does |
@@ -74,6 +74,14 @@ Last updated: 2026-11-23. Paper bets only. Owner: Evan (Montreal, Quebec).
 - M6 blend vs Pinnacle on the shadow board (1,818 SOG lines, 11-03..11-22): LL 0.6871 vs 0.6861; outcome slope on (blend - Pinnacle) 0.21 (95% -0.51, 0.94). Still no evidence the model adds to Pinnacle live. M6 pick'em 26% hit in the 50-60% band (23 bets) checked: sides/lines/settlement correct, CLV ~-1, looks like variance.
 - M7 (H19) will almost stop firing: most regulars pass 20 games this season by late November (2 picks on 11-23); 300 picks is out of reach this season.
 - M1 has had 0 bets since the goblin fix (11-09): no Kalshi/Underdog price is 4+ pts under Pinnacle fair (best 1.3-5.6 pts, almost all sportsbook SOG rows M1 doesn't bet).
+
+## Weekly flaw review 2026-11-30
+- Bug (grading): a player missing from the box score was graded 'error' instead of void/'fair' when the roster check missed him: (a) `_on_roster` ignored first-name variants (Odds API 'Yegor' vs NHL 'Egor' Chinakhov); (b) a player sent down or traded after the game is not on the current roster (Ben Jones, CGY). Fix: `grade._on_roster` matches with `first_key` and also accepts anyone who dressed for either team in cached results from the 45 days before. Regraded 11-25 (T2 ticket now a win, +8.33 u) and 11-27 (M8 Ben Jones -> Kalshi fair, -0.13 u); 34 shadow rows on 11 dates changed error -> void/graded.
+- Bug (scoreboard): beat_close counted a Kalshi CLV of +3e-17 (mid = price) as beating the close (7 rows: M8 2, M9 3, C1 2). Tolerance `CLV_EPS` added; rows fixed in place.
+- All 877 player-prop legs graded 11-23..11-29 (singles + parlay/ticket legs) re-checked against their box-score detail: 0 mismatches. Early weekday lock worked (11-27 all 15 games; 11-30 OTT@NSH included).
+- M6 on the shadow board (3,004 Pinnacle/consensus SOG overs, 10-30..11-29): blend LL 0.6896 vs fair 0.6816; weight on (blend - fair) +0.05 (95% -0.23, +0.33), so the blend (model weight 0.65) over-trusts the model; live says ~0. The blend also sits 2.3 pts under fair on overs while overs hit only 0.5 under fair (model under-projects shots; backtest Feb-Apr showed the same). Removing the bias with a rolling offset (prior days only) does not help (LL 0.6880 vs 0.6807). Proposal for Evan: cut M6's blend weight on the model or retire M6 as a bet and keep it only as an input to the combined model.
+- M3 on the shadow board (per game, home row): ML LL 0.6684 vs fair 0.6663 (n 215), puck line 0.6181 vs 0.6150 (n 140, weight on model -2.1, 95% -5.9/+1.7). No evidence M3 adds to Pinnacle live.
+- M8/M9 (H21) still short of 300 legs (130 / 61). M8 hits at its price (13.1% vs 13.0% breakeven) while stating 17.5%: selection on edge, no real edge so far. Odds API: ~37.8k credits left; none used.
 
 ## Next steps (in order)
 1. Let the shadow board accumulate (every priced line graded nightly from 2026-11-04).

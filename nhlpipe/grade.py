@@ -27,6 +27,7 @@ CLV per pick:
   Kalshi CLV = close_mid  - price  (Kalshi only; parlays only if every leg is Kalshi)
   beat close = fair CLV > 0 where a fair close exists, else Kalshi CLV > 0
 """
+import json
 import math
 import re
 import sys
@@ -43,6 +44,7 @@ from .names import first_key, norm
 ET = ZoneInfo("America/New_York")
 DATA = Path(__file__).resolve().parent.parent / "data"
 VOID_STATES = {"PPD", "CNCL", "SUSP"}
+CLV_EPS = 1e-9
 STAT = {"player_goals": "goals", "player_points": "points", "player_sog": "sog"}
 
 GRADED_COLS = [
@@ -103,12 +105,54 @@ def _find_player(name: str, g: dict) -> dict | None:
     return hits[0] if len(hits) == 1 else None
 
 
-def _on_roster(name: str, g: dict) -> bool:
-    n = norm(re.sub(r"\(#\d+\)", "", name))
+def _pkey(n: str) -> str:
+    """'yegor chinakhov' and 'egor chinakhov' -> the same key (first-name variants, see names)."""
+    parts = n.split(" ")
+    return " ".join([first_key(parts[0])] + parts[1:])
+
+
+_recent: dict[tuple[str, str], set[str]] = {}
+RECENT_DAYS = 45
+
+
+def _recent_names(team: str, day: str | None) -> set[str]:
+    """Skaters who dressed for `team` in cached results from the RECENT_DAYS before `day`.
+    Catches a player who was recalled/sent down or traded since (the current roster no longer has him)."""
+    if not day:
+        return set()
+    if (team, day) not in _recent:
+        out = set()
+        try:
+            d0 = date.fromisoformat(day)
+        except ValueError:
+            d0 = None
+        for f in sorted((DATA / "results").glob("*.json")) if d0 else []:
+            try:
+                fd = date.fromisoformat(f.stem)
+            except ValueError:
+                continue
+            if not (0 < (d0 - fd).days <= RECENT_DAYS):
+                continue
+            try:
+                games = json.loads(f.read_text()).get("games", {})
+            except (OSError, ValueError):
+                continue
+            for gm in games.values():
+                for k, p in (gm.get("players") or {}).items():
+                    if p.get("team") == team:
+                        out.add(_pkey(norm(p.get("name") or k)))
+        _recent[(team, day)] = out
+    return _recent[(team, day)]
+
+
+def _on_roster(name: str, g: dict, day: str | None = None) -> bool:
+    """True if `name` belongs to either team (current roster or dressed for it recently) -> a scratch, not a
+    name mismatch. First-name variants count as the same player (Yegor/Egor)."""
+    n = _pkey(norm(re.sub(r"\(#\d+\)", "", name)))
     for t in (g["home"], g["away"]):
         if t not in _rosters:
-            _rosters[t] = results.roster_names(t)
-        if n in _rosters[t]:
+            _rosters[t] = {_pkey(x) for x in results.roster_names(t)}
+        if n in _rosters[t] or n in _recent_names(t, day):
             return True
     return False
 
@@ -147,7 +191,7 @@ def grade_leg(c: dict, res: dict) -> tuple[str, str]:
         if p is AMBIGUOUS:
             return "error", f"{name} is ambiguous (two skaters with this name dressed)"
         if p is None:
-            if _on_roster(str(name), g):
+            if _on_roster(str(name), g, res.get("date")):
                 return "void", f"{name} did not dress"
             return "error", f"{name} not matched to boxscore"
         if p["toi_sec"] == 0:
@@ -285,7 +329,8 @@ def grade_day(day: date, backfill: bool = True) -> pd.DataFrame | None:
         if GOBLIN_DETAIL in str(rec.get("detail")):
             rec["fair_clv"] = rec["kalshi_clv"] = None  # the price paid was never real: no CLV
         fc, kc = rec.get("fair_clv"), rec.get("kalshi_clv")
-        rec["beat_close"] = (fc > 0) if fc is not None else ((kc > 0) if kc is not None else None)
+        # tolerance: a Kalshi mid equal to the price can come out as +3e-17 and count as beating the close
+        rec["beat_close"] = (fc > CLV_EPS) if fc is not None else ((kc > CLV_EPS) if kc is not None else None)
         out.append(rec)
 
     df = pd.DataFrame(out)

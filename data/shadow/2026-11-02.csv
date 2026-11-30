@@ -147,7 +147,7 @@ kalshi|VGK@BOS|player_points|fraser minten|1.5|yes,VGK@BOS,kalshi,player_points,
 kalshi|CGY@SJS|player_goals|zack ostapchuk|0.5|yes,CGY@SJS,kalshi,player_goals,,Zack Ostapchuk,0.5,yes,0.1,0.1063,,,,,loss,Zack Ostapchuk 0 goals,,,,,2026-11-02,0.0
 kalshi|CGY@SJS|player_points|michael misa|1.5|yes,CGY@SJS,kalshi,player_points,,Michael Misa,1.5,yes,0.1,0.1063,,,,,loss,Michael Misa 0 points,,,,,2026-11-02,0.0
 kalshi|DET@FLA|player_points|eetu luostarinen|1.5|yes,DET@FLA,kalshi,player_points,,Eetu Luostarinen,1.5,yes,0.1,0.1063,,,,,loss,Eetu Luostarinen 0 points,,,,,2026-11-02,0.0
-kalshi|CGY@SJS|player_goals|ty dellandrea|0.5|yes,CGY@SJS,kalshi,player_goals,,Ty Dellandrea,0.5,yes,0.1,0.1063,,,,,error,Ty Dellandrea not matched to boxscore,,,,,2026-11-02,
+kalshi|CGY@SJS|player_goals|ty dellandrea|0.5|yes,CGY@SJS,kalshi,player_goals,,Ty Dellandrea,0.5,yes,0.1,0.1063,,,,,void,Ty Dellandrea did not dress,,,,,2026-11-02,
 kalshi|VGK@BOS|player_points|william karlsson|1.5|yes,VGK@BOS,kalshi,player_points,,William Karlsson,1.5,yes,0.1,0.1063,,,,,loss,William Karlsson 0 points,,,,,2026-11-02,0.0
 kalshi|VGK@BOS|total||9.5|yes,VGK@BOS,kalshi,total,,,9.5,yes,0.1,0.1063,,,0.0839,,loss,VGK 2-3 BOS (SO),,,,,2026-11-02,0.0
 kalshi|COL@CHI|player_points|nathan mackinnon|3.5|yes,COL@CHI,kalshi,player_points,,Nathan MacKinnon,3.5,yes,0.1,0.1063,,,,,loss,Nathan MacKinnon 1 points,,,,,2026-11-02,0.0
@@ -982,7 +982,7 @@ kalshi|VGK@BOS|player_points|casey mittelstadt|1.5|no,VGK@BOS,kalshi,player_poin
 kalshi|DET@FLA|player_points|aaron ekblad|1.5|no,DET@FLA,kalshi,player_points,,Aaron Ekblad,1.5,no,0.94,0.943948,,,,,win,Aaron Ekblad 1 points,,,,,2026-11-02,1.0
 kalshi|CGY@SJS|player_points|kiefer sherwood|1.5|no,CGY@SJS,kalshi,player_points,,Kiefer Sherwood,1.5,no,0.94,0.943948,,,,,win,Kiefer Sherwood 1 points,,,,,2026-11-02,1.0
 kalshi|VGK@BOS|player_points|william karlsson|1.5|no,VGK@BOS,kalshi,player_points,,William Karlsson,1.5,no,0.94,0.943948,,,,,win,William Karlsson 0 points,,,,,2026-11-02,1.0
-kalshi|CGY@SJS|player_goals|ty dellandrea|0.5|no,CGY@SJS,kalshi,player_goals,,Ty Dellandrea,0.5,no,0.94,0.943948,,,,,error,Ty Dellandrea not matched to boxscore,,,,,2026-11-02,
+kalshi|CGY@SJS|player_goals|ty dellandrea|0.5|no,CGY@SJS,kalshi,player_goals,,Ty Dellandrea,0.5,no,0.94,0.943948,,,,,void,Ty Dellandrea did not dress,,,,,2026-11-02,
 kalshi|CGY@SJS|player_goals|zack ostapchuk|0.5|no,CGY@SJS,kalshi,player_goals,,Zack Ostapchuk,0.5,no,0.94,0.943948,,,,,win,Zack Ostapchuk 0 goals,,,,,2026-11-02,1.0
 kalshi|COL@CHI|player_points|gabriel landeskog|1.5|no,COL@CHI,kalshi,player_points,,Gabriel Landeskog,1.5,no,0.94,0.943948,,,,,win,Gabriel Landeskog 1 points,,,,,2026-11-02,1.0
 kalshi|COL@CHI|player_points|tyler bertuzzi|1.5|no,COL@CHI,kalshi,player_points,,Tyler Bertuzzi,1.5,no,0.94,0.943948,,,,,win,Tyler Bertuzzi 0 points,,,,,2026-11-02,1.0
