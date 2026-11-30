@@ -1,0 +1,86 @@
+[
+ {
+  "side": "home",
+  "team_name": "Nashville Predators",
+  "goalie": "Juuse Saros",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "away",
+  "team_name": "Ottawa Senators",
+  "goalie": "Linus Ullmark",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "home",
+  "team_name": "New York Rangers",
+  "goalie": "Joonas Korpisalo",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "away",
+  "team_name": "Carolina Hurricanes",
+  "goalie": "Pyotr Kochetkov",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "home",
+  "team_name": "Pittsburgh Penguins",
+  "goalie": "Sergei Murashov",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "away",
+  "team_name": "Columbus Blue Jackets",
+  "goalie": "Cam Talbot",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "home",
+  "team_name": "Toronto Maple Leafs",
+  "goalie": "Anthony Stolarz",
+  "status": "Likely",
+  "updated": "2026-11-30T15:34:44.981Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Philadelphia Flyers",
+  "goalie": "Joseph Woll",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "home",
+  "team_name": "Winnipeg Jets",
+  "goalie": "Stuart Skinner",
+  "status": "Likely",
+  "updated": "2026-11-30T15:26:49.792Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Chicago Blackhawks",
+  "goalie": "Drew Commesso",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "home",
+  "team_name": "Utah Mammoth",
+  "goalie": "Karel Vejmelka",
+  "status": "Unconfirmed",
+  "updated": "2026-11-30"
+ },
+ {
+  "side": "away",
+  "team_name": "Montreal Canadiens",
+  "goalie": "Jacob Fowler",
+  "status": "Confirmed",
+  "updated": "2026-11-29T20:22:38.434Z"
+ }
+]
