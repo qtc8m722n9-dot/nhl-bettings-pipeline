@@ -1,8 +1,8 @@
 team_name,player,position,status,detail,date,team,is_out
 Anaheim Ducks,A.J. Greer,LW,Injured Reserve,"Greer (upper body) was placed on long-term injured reserve Saturday, according to Zach Cavanagh of The Sporting Tribune.",2026-11-28T20:09Z,ANA,True
 Anaheim Ducks,Leo Carlsson,C,Injured Reserve,ir,2026-11-27T17:05Z,ANA,True
-Boston Bruins,David Pastrnak,RW,Day-To-Day,day-to-day,2026-11-30T14:03Z,BOS,False
-Boston Bruins,Elias Lindholm,C,Day-To-Day,day-to-day,2026-11-30T00:13Z,BOS,False
+Boston Bruins,Elias Lindholm,C,Injured Reserve,"Lindholm (upper body) was placed on injured reserve Monday, per Belle Fraser of the Bruins' official site.",2026-11-30T15:55Z,BOS,True
+Boston Bruins,David Pastrnak,RW,Injured Reserve,"Pastrnak (lower body) was placed on injured reserve Monday, Belle Fraser of the Bruins' official site reports.",2026-11-30T15:47Z,BOS,True
 Buffalo Sabres,Zach Benson,LW,Day-To-Day,day-to-day,2026-11-28T14:08Z,BUF,False
 Buffalo Sabres,Noah Ostlund,C,Injured Reserve,"Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",2026-11-28T04:27Z,BUF,True
 Buffalo Sabres,Tyson Kozak,C,Injured Reserve,ir,2026-11-27T19:25Z,BUF,True
@@ -109,8 +109,8 @@ Utah Mammoth,John Marino,D,Injured Reserve,"Marino (upper body) likely won't ret
 Utah Mammoth,Nick Schmaltz,C,Injured Reserve,ir,2026-11-17T22:14Z,UTA,True
 Utah Mammoth,Nate Schmidt,D,Injured Reserve,"The Mammoth announced Thursday that Schmidt (upper body) is considered week-to-week, Cole Bagley of KSL Sports reports.",2026-11-12T19:30Z,UTA,True
 Utah Mammoth,Maveric Lamoureux,D,Injured Reserve,ir,2026-09-28T21:02Z,UTA,True
+Vancouver Canucks,Filip Chytil,C,Injured Reserve,ir,2026-11-30T16:06Z,VAN,True
 Vancouver Canucks,Elias N. Pettersson,D,Day-To-Day,"Head coach Manny Malhotra said after Sunday's 4-3 overtime loss to the Bruins that Pettersson is dealing with an upper-body injury, and the defenseman will need to undergo some imaging, Canucks play-by-play announcer Brendan Batchelor reports.",2026-11-30T02:53Z,VAN,False
-Vancouver Canucks,Filip Chytil,C,Out,out,2026-11-29T19:50Z,VAN,True
 Vancouver Canucks,Elias Pettersson,C,Injured Reserve,Pettersson (upper body) was placed on injured reserve Saturday.,2026-11-28T16:05Z,VAN,True
 Vancouver Canucks,Brendan Gallagher,RW,Injured Reserve,Gallagher (lower body) was placed on injured reserve Saturday.,2026-11-21T17:13Z,VAN,True
 Vancouver Canucks,Guillaume Brisebois,D,Injured Reserve,ir,2026-11-13T22:59Z,VAN,True
