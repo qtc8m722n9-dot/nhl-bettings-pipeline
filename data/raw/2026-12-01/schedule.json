@@ -1,0 +1,101 @@
+[
+ {
+  "game_id": 2026020436,
+  "start_utc": "2026-12-02T00:00:00Z",
+  "game_state": "FUT",
+  "home": "DET",
+  "away": "CGY",
+  "home_name": "Detroit Red Wings",
+  "away_name": "Calgary Flames",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020438,
+  "start_utc": "2026-12-02T00:00:00Z",
+  "game_state": "FUT",
+  "home": "NYI",
+  "away": "FLA",
+  "home_name": "New York Islanders",
+  "away_name": "Florida Panthers",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020439,
+  "start_utc": "2026-12-02T00:00:00Z",
+  "game_state": "FUT",
+  "home": "WSH",
+  "away": "VAN",
+  "home_name": "Washington Capitals",
+  "away_name": "Vancouver Canucks",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020437,
+  "start_utc": "2026-12-02T00:30:00Z",
+  "game_state": "FUT",
+  "home": "NJD",
+  "away": "SJS",
+  "home_name": "New Jersey Devils",
+  "away_name": "San Jose Sharks",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020440,
+  "start_utc": "2026-12-02T01:00:00Z",
+  "game_state": "FUT",
+  "home": "BOS",
+  "away": "COL",
+  "home_name": "Boston Bruins",
+  "away_name": "Colorado Avalanche",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020441,
+  "start_utc": "2026-12-02T01:00:00Z",
+  "game_state": "FUT",
+  "home": "EDM",
+  "away": "BUF",
+  "home_name": "Edmonton Oilers",
+  "away_name": "Buffalo Sabres",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020442,
+  "start_utc": "2026-12-02T02:40:00Z",
+  "game_state": "FUT",
+  "home": "SEA",
+  "away": "DAL",
+  "home_name": "Seattle Kraken",
+  "away_name": "Dallas Stars",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020443,
+  "start_utc": "2026-12-02T03:00:00Z",
+  "game_state": "FUT",
+  "home": "ANA",
+  "away": "MIN",
+  "home_name": "Anaheim Ducks",
+  "away_name": "Minnesota Wild",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020444,
+  "start_utc": "2026-12-02T03:00:00Z",
+  "game_state": "FUT",
+  "home": "LAK",
+  "away": "VGK",
+  "home_name": "Los Angeles Kings",
+  "away_name": "Vegas Golden Knights",
+  "home_b2b": false,
+  "away_b2b": false
+ }
+]

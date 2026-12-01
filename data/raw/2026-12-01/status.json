@@ -1,0 +1,13 @@
+{
+ "pulled_at_et": "2026-12-01T02:50:20-05:00",
+ "schedule": "ok",
+ "standings": "ok",
+ "moneypuck_teams": "ok",
+ "moneypuck_goalies": "ok",
+ "moneypuck_skaters": "ok",
+ "dailyfaceoff_goalies": "ok",
+ "espn_injuries": "ok",
+ "dailyfaceoff_lines": "ok: 32 teams, 1326 slots, 0 failed",
+ "games": 9,
+ "goalies_matched": 18
+}
