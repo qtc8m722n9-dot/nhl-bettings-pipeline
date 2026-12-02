@@ -243,6 +243,9 @@ def main(argv: list[str]) -> None:
     elif task == "timing_pull":  # T1-T7 market-timing snapshots
         from ..timing import pull as tp
         tp.pull(*args)
+    elif task == "timing_2425":
+        from ..timing import pull as tp
+        tp.season_2425()
     elif task == "probe_niche":
         from ..timing import pull as tp
         tp.probe_niche(*args)

@@ -88,3 +88,43 @@ def probe_niche(n: str = "4") -> None:
                 print("  ", b["key"], {m["key"]: len(m["outcomes"]) for m in b["markets"]})
             done += 1
     print("done", done, oddshist.SPENT, oddshist.LAST_HEADERS)
+
+
+def pull_goalies(season: str) -> None:
+    """Starting goalies per game from NHL box scores (free) -> data/timing/nhl/<season>/<date>.json.gz."""
+    from ..http import get_json
+    out = ROOT / "timing" / "nhl" / season
+    by_date: dict[str, list] = {}
+    for g in schedule(season):
+        if g.get("state") in ("OFF", "FINAL"):
+            by_date.setdefault(g["date"], []).append(g)
+    n = 0
+    for d, gs in sorted(by_date.items()):
+        path = out / f"{d}.json.gz"
+        if path.exists():
+            continue
+        recs = []
+        for g in gs:
+            try:
+                box = get_json(f"https://api-web.nhle.com/v1/gamecenter/{g['game_id']}/boxscore")
+            except Exception as e:  # noqa: BLE001
+                print("box failed", g["game_id"], str(e)[:80], flush=True)
+                continue
+            gl = []
+            for side, team in (("homeTeam", g["home"]), ("awayTeam", g["away"])):
+                for p in box.get("playerByGameStats", {}).get(side, {}).get("goalies", []):
+                    gl.append({"pid": str(p["playerId"]), "team": team, "starter": bool(p.get("starter")),
+                               "saves": p.get("saves"), "toi": p.get("toi")})
+            recs.append({"game_id": g["game_id"], "home": g["home"], "away": g["away"], "goalies": gl})
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(gzip.compress(json.dumps({"date": d, "games": recs}).encode()))
+        n += 1
+        if n % 20 == 0:
+            print("goalies", d, flush=True)
+    print("goalie days written", n)
+
+
+def season_2425() -> None:
+    """2024-25 confirmation (T5/T6b): OPEN + MORN snapshots; PICK is already cached. Then starters."""
+    pull("20242025", None, None, "open,morn")
+    pull_goalies("20242025")
