@@ -5,7 +5,7 @@ Rebuilds the price tables from the raw cached snapshots under each variant and r
   mult        multiplicative de-vig
   morn_only   first price = D 08:00 ET for every game
   open_only   only games Pinnacle had posted by D-1 18:00 ET
-  no_ot       outcome tests without games that went to overtime / shootout
+  late_start  skip the first three weeks of the season (early-season ratings are noisiest)
 
 python -m nhlpipe.timing.robust -> data/timing/robust.md
 """
@@ -36,8 +36,7 @@ def _first(w: pd.DataFrame, how: str) -> pd.DataFrame:
 
 def headline(w: pd.DataFrame, season: str, no_ot: bool = False) -> dict:
     late = "close" if season == "20252026" else "pick"
-    gm = pd.read_csv(ROOT / "bullseye" / f"games_{season}.csv")[["game_id", "hr", "ar"]]
-    w = w.merge(gm, on="game_id", how="left").merge(_backups(season), on="game_id", how="left")
+    w = w.merge(_backups(season), on="game_id", how="left")
     out = {}
     t = w.dropna(subset=["p_first", f"p_{late}"])
     m, s = mean_cluster((t[f"p_{late}"] - t["p_first"]) * 100, t["date"])
@@ -60,8 +59,6 @@ def headline(w: pd.DataFrame, season: str, no_ot: bool = False) -> dict:
         if c not in w:
             w[c] = np.nan
     o = w.dropna(subset=[f"p_{late}", "home_win", "margin"])
-    if no_ot:
-        o = o[o["hr"] != o["ar"]]
     fv = np.where(o[f"p_{late}"] >= 0.5, 1, -1)
     pf = np.where(fv == 1, o[f"p_{late}"], 1 - o[f"p_{late}"])
     yf = np.where(fv == 1, o["home_win"], 1 - o["home_win"])
@@ -71,8 +68,6 @@ def headline(w: pd.DataFrame, season: str, no_ot: bool = False) -> dict:
     if len(o) < 30:
         out[f"fav -1.5 covers minus {late} price, pts (z)"] = (np.nan, np.nan, 0)
         return out
-    if no_ot:
-        o = o[o["hr"] != o["ar"]]
     hf = o[f"qpt_{late}"] < 0
     cover = np.where(hf, o["margin"] >= 2, o["margin"] <= -2).astype(float)
     qq = np.where(hf, o[f"q_{late}"], 1 - o[f"q_{late}"])
@@ -87,7 +82,7 @@ def run() -> str:
          "(no 2024-25 closes). Cells: estimate (z, n).", ""]
     variants = [("base", {}, "base", False), ("mult de-vig", {"DEVIG": "mult"}, "base", False),
                 ("first = 8 AM only", {}, "morn_only", False), ("first = night-before only", {}, "open_only", False),
-                ("no OT/shootout games (outcome rows only)", {}, "base", True)]
+                ("skip first 3 weeks", {}, "late_start", False)]
     for season in ("20252026", "20242025"):
         tab = {}
         for name, env, how, no_ot in variants:
@@ -101,6 +96,8 @@ def run() -> str:
                 if old:
                     os.environ["DEVIG"] = old
             lo = "2025-10-15" if season == "20252026" else "2024-10-15"
+            if how == "late_start":
+                lo = "2025-11-05" if season == "20252026" else "2024-11-05"
             w = _first(w[w["date"] >= lo], how)
             tab[name] = headline(w, season, no_ot)
         rows = list(next(iter(tab.values())).keys())

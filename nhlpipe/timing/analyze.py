@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from .table import build
+from .table import build, finals
 
 ROOT = Path(__file__).resolve().parents[2] / "data"
 OUT = ROOT / "timing"
@@ -94,7 +94,7 @@ def ll(y, p):
 def _backups(season: str) -> pd.DataFrame:
     """Per game: home/away starter is a backup (not the team's season-to-date starts leader)."""
     days = sorted(glob.glob(str(ROOT / "backtest" / "nhl" / "days" / "*.json.gz"))) if season == "20252026" else \
-        sorted(glob.glob(str(ROOT / "timing" / "nhl" / season / "*.json.gz")))
+        sorted(glob.glob(str(ROOT / "timing" / "nhl" / season / "????-??-??.json.gz")))
     starts: dict[str, dict[str, int]] = {}
     rows = []
     for f in days:
@@ -139,7 +139,11 @@ def games(season: str) -> pd.DataFrame:
     g["lam_first"] = g["lam_open"].fillna(g["lam_morn"])
     g = g.reset_index()
     gm = pd.read_csv(ROOT / "bullseye" / f"games_{season}.csv")
-    g = g.merge(gm[["game_id", "date", "home", "away", "home_b2b", "away_b2b", "home_win", "hg", "ag"]], on="game_id", how="left")
+    g = g.merge(gm[["game_id", "date", "home", "away", "home_b2b", "away_b2b"]], on="game_id", how="left")
+    fn = finals(season)  # official finals incl. the shootout goal (bullseye's hg/ag leave it out)
+    g = g.merge(fn, on="game_id", how="left")
+    g["home_win"] = np.where(g["hs"].notna(), (g["hs"] > g["as_"]).astype(float), np.nan)
+    g["hg"], g["ag"] = g["hs"], g["as_"]
     tf = ROOT / "bullseye" / ("test_2025.csv" if season == "20252026" else f"test_{season}.csv")
     if tf.exists():
         t = pd.read_csv(tf)

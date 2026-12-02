@@ -151,3 +151,18 @@ def pull_scores(*seasons: str) -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(gzip.compress(json.dumps(recs).encode()))
         print(season, len(recs), "games", flush=True)
+
+
+def pick_featured(*seasons: str) -> None:
+    """One featured snapshot (h2h, spreads, totals) at 13:50 ET per game date (G1-G4)."""
+    print("usage before:", oddshist.usage(), flush=True)
+    for season in seasons:
+        n = 0
+        for d in dates(season):
+            try:
+                oddshist.featured(snap_iso(d, "pick"))
+            except oddshist.BudgetExceeded as e:
+                print(e, flush=True)
+                return
+            n += 1
+        print(season, n, "snapshots", oddshist.SPENT, oddshist.LAST_HEADERS, flush=True)

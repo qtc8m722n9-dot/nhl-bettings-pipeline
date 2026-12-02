@@ -178,3 +178,20 @@ def build(season: str) -> pd.DataFrame:
     tag = "_mult" if os.environ.get("DEVIG") == "mult" else ""
     df.to_csv(OUT / f"prices_{season}{tag}.csv.gz", index=False)
     return df
+
+
+def finals(season: str) -> pd.DataFrame:
+    """Official finals as books settle them (shootout winner +1): game_id, hs, as_, so (shootout), ot."""
+    import glob
+    if season == "20252026":
+        recs = []
+        for f in glob.glob(str(ROOT / "backtest" / "nhl" / "days" / "*.json.gz")):
+            d = json.loads(gzip.decompress(Path(f).read_bytes()))
+            recs += [{"game_id": g["game_id"], "home_score": g.get("home_score"), "away_score": g.get("away_score"),
+                      "last_period": g.get("last_period")} for g in d["games"]]
+    else:
+        recs = json.loads(gzip.decompress((ROOT / "timing" / "nhl" / season / "scores.json.gz").read_bytes()))
+    f = pd.DataFrame(recs).dropna(subset=["home_score", "away_score"]).drop_duplicates("game_id")
+    f = f[f["last_period"].isin(["REG", "OT", "SO"])]
+    return pd.DataFrame({"game_id": f["game_id"], "hs": f["home_score"].astype(float), "as_": f["away_score"].astype(float),
+                         "so": (f["last_period"] == "SO").astype(int), "ot": (f["last_period"] != "REG").astype(int)})

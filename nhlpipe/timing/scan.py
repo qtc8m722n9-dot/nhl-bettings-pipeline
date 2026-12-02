@@ -20,7 +20,7 @@ from scipy import stats
 from scipy.stats import poisson
 
 from .analyze import logit, logit_offset_cluster, mean_cluster, ols_cluster
-from .table import build
+from .table import build, finals
 
 ROOT = Path(__file__).resolve().parents[2] / "data"
 OUT = ROOT / "timing"
@@ -63,9 +63,11 @@ def frame(season: str) -> pd.DataFrame:
         w = t if w is None else w.join(t, how="outer")
     w = w.reset_index()
     gm = pd.read_csv(ROOT / "bullseye" / f"games_{season}.csv")
-    w = w.merge(gm[["game_id", "date", "home", "away", "home_win", "hg", "ag", "home_b2b", "away_b2b"]], on="game_id")
-    w["margin"] = w["hg"] - w["ag"]
-    w["total"] = w["hg"] + w["ag"]
+    w = w.merge(gm[["game_id", "date", "home", "away", "home_b2b", "away_b2b"]], on="game_id")
+    w = w.merge(finals(season), on="game_id")  # official finals: shootout winner +1, as books settle
+    w["home_win"] = (w["hs"] > w["as_"]).astype(float)
+    w["margin"] = w["hs"] - w["as_"]
+    w["total"] = w["hs"] + w["as_"]
     return w
 
 
