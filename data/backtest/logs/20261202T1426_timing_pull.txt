@@ -1,0 +1,19 @@
+task=timing_pull args=20252026 cap=20000
+usage before: {'x-requests-remaining': '97956', 'x-requests-used': '2044', 'x-requests-last': '0'}
+2025-10-17 pre 17 events {'credits': 1200, 'calls': 40, 'cached': 0} {'x-requests-remaining': '96756', 'x-requests-used': '3244', 'x-requests-last': '30'}
+2025-10-27 pre 18 events {'credits': 2400, 'calls': 80, 'cached': 0} {'x-requests-remaining': '95556', 'x-requests-used': '4444', 'x-requests-last': '30'}
+2025-11-06 pre 13 events {'credits': 3120, 'calls': 104, 'cached': 16} {'x-requests-remaining': '94836', 'x-requests-used': '5164', 'x-requests-last': '30'}
+2025-11-16 pre 10 events {'credits': 3960, 'calls': 132, 'cached': 28} {'x-requests-remaining': '93996', 'x-requests-used': '6004', 'x-requests-last': '30'}
+2025-11-26 pre 15 events {'credits': 5160, 'calls': 172, 'cached': 28} {'x-requests-remaining': '92796', 'x-requests-used': '7204', 'x-requests-last': '30'}
+2025-12-07 pre 12 events {'credits': 6150, 'calls': 205, 'cached': 35} {'x-requests-remaining': '91806', 'x-requests-used': '8194', 'x-requests-last': '30'}
+2025-12-17 pre 15 events {'credits': 7140, 'calls': 238, 'cached': 42} {'x-requests-remaining': '90816', 'x-requests-used': '9184', 'x-requests-last': '30'}
+2025-12-30 pre 16 events {'credits': 8340, 'calls': 278, 'cached': 42} {'x-requests-remaining': '89616', 'x-requests-used': '10384', 'x-requests-last': '30'}
+2026-01-09 pre 17 events {'credits': 9540, 'calls': 318, 'cached': 42} {'x-requests-remaining': '88416', 'x-requests-used': '11584', 'x-requests-last': '30'}
+2026-01-19 pre 17 events {'credits': 10740, 'calls': 358, 'cached': 42} {'x-requests-remaining': '87216', 'x-requests-used': '12784', 'x-requests-last': '30'}
+2026-01-29 pre 16 events {'credits': 11940, 'calls': 398, 'cached': 42} {'x-requests-remaining': '86016', 'x-requests-used': '13984', 'x-requests-last': '30'}
+2026-02-27 pre 17 events {'credits': 13140, 'calls': 438, 'cached': 42} {'x-requests-remaining': '84816', 'x-requests-used': '15184', 'x-requests-last': '30'}
+2026-03-09 pre 18 events {'credits': 14340, 'calls': 478, 'cached': 42} {'x-requests-remaining': '83616', 'x-requests-used': '16384', 'x-requests-last': '30'}
+2026-03-19 pre 16 events {'credits': 15540, 'calls': 518, 'cached': 42} {'x-requests-remaining': '82416', 'x-requests-used': '17584', 'x-requests-last': '30'}
+2026-03-29 pre 10 events {'credits': 16740, 'calls': 558, 'cached': 42} {'x-requests-remaining': '81216', 'x-requests-used': '18784', 'x-requests-last': '30'}
+2026-04-08 pre 17 events {'credits': 17940, 'calls': 598, 'cached': 42} {'x-requests-remaining': '80016', 'x-requests-used': '19984', 'x-requests-last': '30'}
+done 668 snapshots {'credits': 18780, 'calls': 626, 'cached': 42} {'x-requests-remaining': '79152', 'x-requests-used': '20848', 'x-requests-last': '30'}
