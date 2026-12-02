@@ -72,7 +72,7 @@ def probe_niche(n: str = "4") -> None:
     import glob
     print("usage before:", oddshist.usage(), flush=True)
     mk = ["player_total_saves", "player_blocked_shots", "player_assists", "player_power_play_points"]
-    files = sorted(glob.glob(str(ROOT / "backtest" / "odds" / "featured" / "2026-02-2*" / "*T185000Z*")))[:2]
+    files = sorted(glob.glob(str(ROOT / "backtest" / "odds" / "featured" / "2026-03-1*" / "*T185000Z*")))[:2]
     done = 0
     for f in files:
         snap = json.loads(gzip.decompress(Path(f).read_bytes()))
@@ -81,6 +81,8 @@ def probe_niche(n: str = "4") -> None:
         for ev in (snap.get("data") or [])[: int(n) // 2]:
             d = oddshist.event_odds(ev["id"], iso, mk)
             e = d.get("data") or {}
+            if "error" in d:
+                print("  error", d)
             print(ev["away_team"], "@", ev["home_team"], iso)
             for b in e.get("bookmakers", []):
                 print("  ", b["key"], {m["key"]: len(m["outcomes"]) for m in b["markets"]})
