@@ -1,6 +1,6 @@
 # Status and next steps (read this first in a new session)
 
-Last updated: 2026-11-30. Paper bets only. Owner: Evan (Montreal, Quebec).
+Last updated: 2026-12-02. Paper bets only. Owner: Evan (Montreal, Quebec).
 
 ## What runs by itself (GitHub Actions)
 | Workflow | When (ET) | Does |
@@ -82,6 +82,19 @@ Last updated: 2026-11-30. Paper bets only. Owner: Evan (Montreal, Quebec).
 - M6 on the shadow board (3,004 Pinnacle/consensus SOG overs, 10-30..11-29): blend LL 0.6896 vs fair 0.6816; weight on (blend - fair) +0.05 (95% -0.23, +0.33), so the blend (model weight 0.65) over-trusts the model; live says ~0. The blend also sits 2.3 pts under fair on overs while overs hit only 0.5 under fair (model under-projects shots; backtest Feb-Apr showed the same). Removing the bias with a rolling offset (prior days only) does not help (LL 0.6880 vs 0.6807). Proposal for Evan: cut M6's blend weight on the model or retire M6 as a bet and keep it only as an input to the combined model.
 - M3 on the shadow board (per game, home row): ML LL 0.6684 vs fair 0.6663 (n 215), puck line 0.6181 vs 0.6150 (n 140, weight on model -2.1, 95% -5.9/+1.7). No evidence M3 adds to Pinnacle live.
 - M8/M9 (H21) still short of 300 legs (130 / 61). M8 hits at its price (13.1% vs 13.0% breakeven) while stating 17.5%: selection on edge, no real edge so far. Odds API: ~37.8k credits left; none used.
+
+## Market timing study 2026-12-02 (branch `research/timing`, `data/timing/README.md`)
+- Evan asked for a fresh direction and to spend the month's credits. Bought 47,470 credits of snapshots: 2025-26 at
+  D-1 18:00 / 08:00 / 11:00 / 17:00 ET, 2024-25 at D-1 18:00 / 08:00, and 13:50 ET h2h+spreads+totals for 2022-25.
+  52,142 credits left on 2026-12-02 (keep ~20k for live ops until the reset).
+- Pre-registered T1-T7, U1, G1-G4. Early lines are NOT less accurate than the close; Kalshi and Underdog track Pinnacle
+  at every time of day (3 of ~2,500 Kalshi sides beat Pinnacle fair after the fee); the 2025-26 leads (favourites and
+  favourite -1.5 overpriced) flip sign in 2022-25. Two confirmed Pinnacle drifts (home team -0.2 to -0.5 pts,
+  backup-goalie team -0.3 pts, first price -> close) are too small for Kalshi's ~2.5 pt cost.
+- Watch-out: `data/bullseye/games_*.csv` hg/ag are MoneyPuck goals without the shootout goal (by design). Using them as
+  settled scores created a fake "unders" pattern in the first scan; timing code now uses official finals
+  (`data/timing/nhl/<season>/scores.json.gz`, 2025-26 from `data/backtest/nhl/days`).
+- New workflow `.github/workflows/research.yml`: runs `jobs/research.json` on a push to `research/**` (same cache, credit cap).
 
 ## Next steps (in order)
 1. Let the shadow board accumulate (every priced line graded nightly from 2026-11-04).

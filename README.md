@@ -14,6 +14,7 @@ Judged on closing line value (CLV) first, profit second. No real money until a m
   - `M6_shots_v2`: SOG props at the best sportsbook price; `M6_shots_v2_pickem`: Underdog/PrizePicks at the 2-pick breakeven
   - frozen parameters in `data/shots2/model_v2.json`; backtest in `data/shots2/report.md`
 - [ ] Step 5 – weekly summary, dashboard
+- [x] Market timing study (2026-12-02, branch `research/timing`): `data/timing/README.md`. No bettable edge at any time of day on Kalshi/Underdog; game markets priced right over 2022-26
 - [~] Backtest 2025-26 (M1, M3, M4) – `nhlpipe/backtest/`, run from Actions → "Backtest (manual)"; results in `data/backtest/report.md`
 
 ## Backtest

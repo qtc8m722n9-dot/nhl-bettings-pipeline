@@ -65,11 +65,17 @@ def _load(iso: str) -> list[dict] | None:
     files = sorted(d.glob(f"{safe}_*.json.gz"))
     if not files:
         return None
+    best: dict[str, dict] = {}
     for f in files:
         r = json.loads(gzip.decompress(f.read_bytes()))
         data = r.get("data") or []
         if isinstance(data, list):
-            out.extend([dict(ev, _ts=r.get("timestamp")) for ev in data])
+            for ev in data:
+                nm = sum(len(b.get("markets", [])) for b in ev.get("bookmakers", []))
+                if ev["id"] not in best or nm > best[ev["id"]][0]:
+                    best[ev["id"]] = (nm, dict(ev, _ts=r.get("timestamp")))
+    # several cached variants of one snapshot (different market lists): keep the richest copy of each event
+    out.extend(v[1] for v in best.values())
     return out
 
 

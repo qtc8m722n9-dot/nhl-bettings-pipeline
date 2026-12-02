@@ -62,13 +62,26 @@ def frame(season: str) -> pd.DataFrame:
         t.columns = [f"{dst}_{c}" for c in t.columns]
         w = t if w is None else w.join(t, how="outer")
     w = w.reset_index()
-    gm = pd.read_csv(ROOT / "bullseye" / f"games_{season}.csv")
-    w = w.merge(gm[["game_id", "date", "home", "away", "home_b2b", "away_b2b"]], on="game_id")
+    w = w.merge(_sched(season), on="game_id")
     w = w.merge(finals(season), on="game_id")  # official finals: shootout winner +1, as books settle
     w["home_win"] = (w["hs"] > w["as_"]).astype(float)
     w["margin"] = w["hs"] - w["as_"]
     w["total"] = w["hs"] + w["as_"]
     return w
+
+
+def _sched(season: str) -> pd.DataFrame:
+    """game_id, date, home, away, home_b2b, away_b2b (team played the calendar day before), from the schedule."""
+    from .pull import schedule
+    g = pd.DataFrame(schedule(season))[["game_id", "date", "home", "away"]]
+    played = set()
+    for r in g.itertuples():
+        played.add((r.home, r.date))
+        played.add((r.away, r.date))
+    prev = (pd.to_datetime(g["date"]) - pd.Timedelta(days=1)).dt.strftime("%Y-%m-%d")
+    g["home_b2b"] = [int((h, d) in played) for h, d in zip(g["home"], prev)]
+    g["away_b2b"] = [int((a, d) in played) for a, d in zip(g["away"], prev)]
+    return g
 
 
 def _late(w: pd.DataFrame) -> str:
