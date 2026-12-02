@@ -1,0 +1,38 @@
+task=probe_niche args=4 cap=200
+usage before: {'x-requests-remaining': '79152', 'x-requests-used': '20848', 'x-requests-last': '0'}
+Toronto Maple Leafs @ Montréal Canadiens 2026-03-10T17:50:00Z
+   fanduel {'player_total_saves': 2}
+   betrivers {'player_power_play_points': 6}
+   draftkings {'player_assists': 30, 'player_blocked_shots': 10, 'player_power_play_points': 30, 'player_total_saves': 4}
+   prizepicks {'player_assists': 2, 'player_blocked_shots': 8, 'player_total_saves': 4}
+   betmgm {'player_assists': 30, 'player_blocked_shots': 10, 'player_power_play_points': 30, 'player_total_saves': 4}
+   pinnacle {'player_assists': 30, 'player_total_saves': 4}
+   espnbet {'player_assists': 30, 'player_power_play_points': 20, 'player_total_saves': 4}
+   underdog {'player_assists': 2}
+Columbus Blue Jackets @ Tampa Bay Lightning 2026-03-10T17:50:00Z
+   fanduel {'player_total_saves': 2}
+   betrivers {'player_power_play_points': 6}
+   draftkings {'player_assists': 32, 'player_blocked_shots': 2, 'player_power_play_points': 28, 'player_total_saves': 2}
+   betmgm {'player_assists': 34, 'player_blocked_shots': 2, 'player_power_play_points': 30, 'player_total_saves': 2}
+   prizepicks {'player_assists': 6, 'player_blocked_shots': 2, 'player_total_saves': 2}
+   espnbet {'player_assists': 34, 'player_power_play_points': 20, 'player_total_saves': 2}
+   underdog {'player_assists': 4}
+   pinnacle {'player_assists': 20, 'player_total_saves': 2}
+Montréal Canadiens @ Ottawa Senators 2026-03-11T17:50:00Z
+   betrivers {'player_power_play_points': 6}
+   fanduel {'player_total_saves': 2}
+   draftkings {'player_assists': 30, 'player_blocked_shots': 8, 'player_power_play_points': 20, 'player_total_saves': 4}
+   prizepicks {'player_blocked_shots': 2, 'player_total_saves': 4}
+   betmgm {'player_assists': 30, 'player_blocked_shots': 10, 'player_power_play_points': 26, 'player_total_saves': 4}
+   espnbet {'player_assists': 30, 'player_power_play_points': 20, 'player_total_saves': 4}
+   pinnacle {'player_assists': 30, 'player_total_saves': 4}
+   underdog {'player_assists': 4}
+Washington Capitals @ Philadelphia Flyers 2026-03-11T17:50:00Z
+   betrivers {'player_power_play_points': 6}
+   fanduel {'player_total_saves': 2}
+   espnbet {'player_assists': 34, 'player_power_play_points': 20, 'player_total_saves': 4}
+   draftkings {'player_assists': 32, 'player_blocked_shots': 10, 'player_power_play_points': 22, 'player_total_saves': 4}
+   prizepicks {'player_blocked_shots': 6, 'player_total_saves': 4}
+   betmgm {'player_assists': 34, 'player_blocked_shots': 12, 'player_power_play_points': 30, 'player_total_saves': 4}
+   pinnacle {'player_assists': 34, 'player_total_saves': 4}
+done 4 {'credits': 160, 'calls': 4, 'cached': 0} {'x-requests-remaining': '78992', 'x-requests-used': '21008', 'x-requests-last': '40'}

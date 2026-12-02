@@ -7145,3 +7145,7 @@ pulled_utc,kind,date,detail,credits_last,remaining
 2026-12-02T14:46:23+00:00,event,2026-02-20T18:50:00Z,e8c18f2b16ac22ddc4b6160e03b48432 player_total_saves player_blocked_shots player_assists player_power_play_points,0,79152
 2026-12-02T14:46:24+00:00,event,2026-02-21T18:50:00Z,9d0b725f6e813c43975b6ac5532309a6 player_total_saves player_blocked_shots player_assists player_power_play_points,0,79152
 2026-12-02T14:46:25+00:00,event,2026-02-21T18:50:00Z,e8c18f2b16ac22ddc4b6160e03b48432 player_total_saves player_blocked_shots player_assists player_power_play_points,0,79152
+2026-12-02T14:49:30+00:00,event,2026-03-10T17:50:00Z,04e98f257c5fa2eeafc67c5ad5c9fea1 player_total_saves player_blocked_shots player_assists player_power_play_points,40,79112
+2026-12-02T14:49:31+00:00,event,2026-03-10T17:50:00Z,1e044bca539b0ab4da0ce5f1fd9665c3 player_total_saves player_blocked_shots player_assists player_power_play_points,40,79072
+2026-12-02T14:49:33+00:00,event,2026-03-11T17:50:00Z,5e443a2ce14df26c2dbb2db8ca06379f player_total_saves player_blocked_shots player_assists player_power_play_points,40,79032
+2026-12-02T14:49:34+00:00,event,2026-03-11T17:50:00Z,ed179aba53c02071fe3d110de2ce57be player_total_saves player_blocked_shots player_assists player_power_play_points,40,78992
