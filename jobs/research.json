@@ -1,1 +1,1 @@
-{"task": "timing_pull", "args": "20252026 2025-11-03 2025-11-09", "max_credits": 1000, "note": "pilot week (rerun: first run's files were not committed)"}
+{"task": "timing_pull", "args": "20252026", "max_credits": 20000, "note": "full 2025-26 season, 4 snapshots per game date"}
