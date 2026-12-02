@@ -240,6 +240,11 @@ def main(argv: list[str]) -> None:
     elif task == "props2425":  # H10-H18: 2024-25 pick-time SOG props + game lines
         from ..patterns import pull2425
         pull2425.pull(*args)
+    elif task == "timing_pull":  # T1-T7 market-timing snapshots
+        from ..timing import pull as tp
+        tp.pull(*args)
+    elif task == "usage":
+        print(oddshist.usage())
     elif task in ("pull", "run", "report"):
         from . import pipeline
         getattr(pipeline, task)(*args)

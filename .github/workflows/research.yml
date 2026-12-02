@@ -1,0 +1,54 @@
+name: Research job (push-triggered)
+
+# Runs the backtest CLI task described in jobs/research.json whenever that file
+# changes on a research branch. Same credit cap and caching as "Backtest (manual)".
+on:
+  push:
+    branches: ["research/**"]
+    paths: ["jobs/research.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Run
+        run: |
+          TASK=$(python -c "import json;print(json.load(open('jobs/research.json'))['task'])")
+          ARGS=$(python -c "import json;print(json.load(open('jobs/research.json')).get('args',''))")
+          export MAX_CREDITS=$(python -c "import json;print(json.load(open('jobs/research.json')).get('max_credits',500))")
+          mkdir -p data/backtest/logs
+          LOG="data/backtest/logs/$(date -u +%Y%m%dT%H%M)_${TASK}.txt"
+          echo "task=$TASK args=$ARGS cap=$MAX_CREDITS" | tee "$LOG"
+          python -m nhlpipe.backtest.cli "$TASK" $ARGS 2>&1 | tee -a "$LOG"
+          exit ${PIPESTATUS[0]}
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "nhl-pipeline-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/backtest data/timing 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "research: $(python -c "import json;d=json.load(open('jobs/research.json'));print(d['task'],d.get('args',''))")"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "push failed"; exit 1
