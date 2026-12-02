@@ -13,3 +13,17 @@ Both are re-tested once on 2024-25, a season none of the new snapshots have touc
 - Same games window as 2025-26: 2024-10-15 .. 2025-04-17, whole season (no split).
 - Passing confirms a pattern in how Pinnacle moves; it is NOT a betting method (2025-26 showed the home drift is
   ~0.4-0.6 pts, far below Kalshi's fee + spread of ~2.5 pts).
+
+# U1 Underdog picks priced below Pinnacle (registered 2026-12-02, before the 2024-25 check below was run)
+
+Lead from the 2025-26 exploratory follow-up (`data/timing/explore_20252026.md`, not pre-registered): about 2% of
+Underdog SOG/points picks sit below Pinnacle's no-vig fair price at the same line; pooled they hit 56.4% (n 296)
+vs a 53.5% breakeven at 1.871x per pick.
+
+- Fresh sample: 2024-25 Underdog + Pinnacle SOG props at pick time (already cached, no credits), outcomes from
+  `data/patterns/sog2425.csv.gz`.
+- Rule: Underdog SOG pick (half-point line, same line as Pinnacle) where Pinnacle power no-vig fair for that side
+  > 1/1.871 = 53.45%. Payout uses today's 1.871x per standard pick times the pick's multiplier.
+- Primary: hits vs breakeven (sum of 1/payout), one-sided p < 0.05 (normal approximation, clustered by game).
+- Secondary: hits vs Pinnacle fair; ROI per pick; picks per night.
+- Passing would justify asking Evan for a paper method (Underdog-only, edge > 0); it is not one yet.
