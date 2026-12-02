@@ -1,0 +1,7 @@
+task=probe_niche args=4 cap=200
+usage before: {'x-requests-remaining': '79152', 'x-requests-used': '20848', 'x-requests-last': '0'}
+Buffalo Sabres @ New Jersey Devils 2026-02-20T18:50:00Z
+Philadelphia Flyers @ Washington Capitals 2026-02-20T18:50:00Z
+Buffalo Sabres @ New Jersey Devils 2026-02-21T18:50:00Z
+Philadelphia Flyers @ Washington Capitals 2026-02-21T18:50:00Z
+done 4 {'credits': 0, 'calls': 4, 'cached': 0} {'x-requests-remaining': '79152', 'x-requests-used': '20848', 'x-requests-last': '0'}
