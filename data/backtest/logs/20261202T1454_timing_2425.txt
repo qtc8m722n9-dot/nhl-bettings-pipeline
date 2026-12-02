@@ -1,0 +1,20 @@
+task=timing_2425 args= cap=11000
+usage before: {'x-requests-remaining': '78992', 'x-requests-used': '21008', 'x-requests-last': '0'}
+2024-10-25 morn 4 events {'credits': 1200, 'calls': 40, 'cached': 0} {'x-requests-remaining': '77792', 'x-requests-used': '22208', 'x-requests-last': '30'}
+2024-11-14 morn 10 events {'credits': 2400, 'calls': 80, 'cached': 0} {'x-requests-remaining': '76592', 'x-requests-used': '23408', 'x-requests-last': '30'}
+2024-12-05 morn 9 events {'credits': 3600, 'calls': 120, 'cached': 0} {'x-requests-remaining': '75392', 'x-requests-used': '24608', 'x-requests-last': '30'}
+2024-12-28 morn 11 events {'credits': 4800, 'calls': 160, 'cached': 0} {'x-requests-remaining': '74192', 'x-requests-used': '25808', 'x-requests-last': '30'}
+2025-01-17 morn 2 events {'credits': 6000, 'calls': 200, 'cached': 0} {'x-requests-remaining': '72992', 'x-requests-used': '27008', 'x-requests-last': '30'}
+2025-02-06 morn 9 events {'credits': 7200, 'calls': 240, 'cached': 0} {'x-requests-remaining': '71792', 'x-requests-used': '28208', 'x-requests-last': '30'}
+2025-03-10 morn 4 events {'credits': 8400, 'calls': 280, 'cached': 0} {'x-requests-remaining': '70592', 'x-requests-used': '29408', 'x-requests-last': '30'}
+2025-03-30 morn 8 events {'credits': 9600, 'calls': 320, 'cached': 0} {'x-requests-remaining': '69392', 'x-requests-used': '30608', 'x-requests-last': '30'}
+done 356 snapshots {'credits': 10680, 'calls': 356, 'cached': 0} {'x-requests-remaining': '68312', 'x-requests-used': '31688', 'x-requests-last': '30'}
+goalies 2024-10-25
+goalies 2024-11-14
+goalies 2024-12-05
+goalies 2024-12-28
+goalies 2025-01-17
+goalies 2025-02-06
+goalies 2025-03-10
+goalies 2025-03-30
+goalie days written 178
