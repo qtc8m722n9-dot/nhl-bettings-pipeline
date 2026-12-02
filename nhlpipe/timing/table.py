@@ -101,6 +101,7 @@ def _book_prices(ev: dict, home: str, away: str) -> dict:
                     f = power_fair(pd.Series([ph[0], pa[0]]))
                     rec["ml_home"] = float(f.iloc[0])
                     rec["ml_vig"] = ph[0] + pa[0] - 1
+                    rec["ml_home_raw"], rec["ml_away_raw"] = ph[0], pa[0]
             elif m["key"] == "totals" and len(oc) == 2:
                 ov = [o for o in oc if o["name"] == "Over"]
                 un = [o for o in oc if o["name"] == "Under"]
@@ -159,6 +160,8 @@ def build(season: str) -> pd.DataFrame:
                 vals = [u[k] for u in us if u.get(k) is not None]
                 row[f"us_{k}"] = float(np.mean(vals)) if vals and k not in ("tot_point", "pl_home_point") else (
                     float(pd.Series(vals).mode().iloc[0]) if vals else None)
+            kal = bp.get("kalshi", {})
+            row["kal_home_ask"], row["kal_away_ask"] = kal.get("ml_home_raw"), kal.get("ml_away_raw")
             if row["pin_tot_point"] is not None and row["pin_tot_over"] is not None:
                 row["pin_lam"] = poisson_mean(row["pin_tot_point"], row["pin_tot_over"])
             rows.append(row)
