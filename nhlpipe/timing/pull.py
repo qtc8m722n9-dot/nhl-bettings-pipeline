@@ -65,3 +65,24 @@ def pull(season: str, start: str | None = None, end: str | None = None, slots: s
             if n % 40 == 0:
                 print(d, s, len(r.get("data", []) or []), "events", oddshist.SPENT, oddshist.LAST_HEADERS, flush=True)
     print("done", n, "snapshots", oddshist.SPENT, oddshist.LAST_HEADERS)
+
+
+def probe_niche(n: str = "4") -> None:
+    """Archive coverage of niche props (saves, blocks, assists, PP points) on a few 2025-26 games."""
+    import glob
+    print("usage before:", oddshist.usage(), flush=True)
+    mk = ["player_total_saves", "player_blocked_shots", "player_assists", "player_power_play_points"]
+    files = sorted(glob.glob(str(ROOT / "backtest" / "odds" / "featured" / "2026-02-2*" / "*T185000Z*")))[:2]
+    done = 0
+    for f in files:
+        snap = json.loads(gzip.decompress(Path(f).read_bytes()))
+        iso = Path(f).name[:16]
+        iso = f"{iso[:4]}-{iso[4:6]}-{iso[6:8]}T{iso[9:11]}:{iso[11:13]}:{iso[13:15]}Z"
+        for ev in (snap.get("data") or [])[: int(n) // 2]:
+            d = oddshist.event_odds(ev["id"], iso, mk)
+            e = d.get("data") or {}
+            print(ev["away_team"], "@", ev["home_team"], iso)
+            for b in e.get("bookmakers", []):
+                print("  ", b["key"], {m["key"]: len(m["outcomes"]) for m in b["markets"]})
+            done += 1
+    print("done", done, oddshist.SPENT, oddshist.LAST_HEADERS)

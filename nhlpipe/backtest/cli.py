@@ -243,6 +243,9 @@ def main(argv: list[str]) -> None:
     elif task == "timing_pull":  # T1-T7 market-timing snapshots
         from ..timing import pull as tp
         tp.pull(*args)
+    elif task == "probe_niche":
+        from ..timing import pull as tp
+        tp.probe_niche(*args)
     elif task == "usage":
         print(oddshist.usage())
     elif task in ("pull", "run", "report"):
