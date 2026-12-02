@@ -6,6 +6,7 @@ consensus of US books where Pinnacle is missing.
 """
 import gzip
 import json
+import os
 import math
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -86,6 +87,13 @@ def poisson_mean(point: float, over: float) -> float:
     return (lo + hi) / 2
 
 
+def _fair(p: pd.Series) -> pd.Series:
+    """Power de-vig by default; DEVIG=mult switches to multiplicative (robustness check)."""
+    if os.environ.get("DEVIG") == "mult":
+        return p / p.sum()
+    return power_fair(p)
+
+
 def _book_prices(ev: dict, home: str, away: str) -> dict:
     """book -> {ml_home, tot_point, tot_over, pl_fav...} de-vigged."""
     out = {}
@@ -98,7 +106,7 @@ def _book_prices(ev: dict, home: str, away: str) -> dict:
                 ph = [prob(o["price"]) for o in oc if o["name"] == hn]
                 pa = [prob(o["price"]) for o in oc if o["name"] == an]
                 if ph and pa:
-                    f = power_fair(pd.Series([ph[0], pa[0]]))
+                    f = _fair(pd.Series([ph[0], pa[0]]))
                     rec["ml_home"] = float(f.iloc[0])
                     rec["ml_vig"] = ph[0] + pa[0] - 1
                     rec["ml_home_raw"], rec["ml_away_raw"] = ph[0], pa[0]
@@ -106,14 +114,14 @@ def _book_prices(ev: dict, home: str, away: str) -> dict:
                 ov = [o for o in oc if o["name"] == "Over"]
                 un = [o for o in oc if o["name"] == "Under"]
                 if ov and un and ov[0].get("point") == un[0].get("point"):
-                    f = power_fair(pd.Series([prob(ov[0]["price"]), prob(un[0]["price"])]))
+                    f = _fair(pd.Series([prob(ov[0]["price"]), prob(un[0]["price"])]))
                     rec["tot_point"] = float(ov[0]["point"])
                     rec["tot_over"] = float(f.iloc[0])
             elif m["key"] == "spreads" and len(oc) == 2:
                 h = [o for o in oc if o["name"] == hn]
                 a = [o for o in oc if o["name"] == an]
                 if h and a and abs(abs(h[0].get("point", 0)) - 1.5) < 1e-9:
-                    f = power_fair(pd.Series([prob(h[0]["price"]), prob(a[0]["price"])]))
+                    f = _fair(pd.Series([prob(h[0]["price"]), prob(a[0]["price"])]))
                     rec["pl_home_point"] = float(h[0]["point"])
                     rec["pl_home"] = float(f.iloc[0])
         if rec:
@@ -167,5 +175,6 @@ def build(season: str) -> pd.DataFrame:
             rows.append(row)
     df = pd.DataFrame(rows)
     OUT.mkdir(parents=True, exist_ok=True)
-    df.to_csv(OUT / f"prices_{season}.csv.gz", index=False)
+    tag = "_mult" if os.environ.get("DEVIG") == "mult" else ""
+    df.to_csv(OUT / f"prices_{season}{tag}.csv.gz", index=False)
     return df

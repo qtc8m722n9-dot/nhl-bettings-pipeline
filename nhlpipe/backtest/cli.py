@@ -246,6 +246,9 @@ def main(argv: list[str]) -> None:
     elif task == "timing_2425":
         from ..timing import pull as tp
         tp.season_2425()
+    elif task == "scores":
+        from ..timing import pull as tp
+        tp.pull_scores(*args)
     elif task == "probe_niche":
         from ..timing import pull as tp
         tp.probe_niche(*args)

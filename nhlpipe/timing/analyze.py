@@ -283,3 +283,30 @@ def run(season: str = "20252026") -> str:
 
 if __name__ == "__main__":
     print(run(*(sys.argv[1:] or ["20252026"])))
+
+
+def confirm_2425() -> str:
+    """T5c / T6b-c on 2024-25 (docs/hypotheses_2026-12-02_timing_confirm.md): first -> PICK moves."""
+    season = "20242025"
+    g = games(season)
+    g = g[(g["date"] >= "2024-10-15") & (g["date"] <= "2025-04-17")]
+    t = g.dropna(subset=["p_first", "p_pick"])
+    m6, se6 = mean_cluster((t["p_pick"] - t["p_first"]) * 100, t["date"])
+    rows = []
+    for side, sg in (("home", 1), ("away", -1)):
+        bb = t[t[f"{side}_backup"] == 1]
+        rows.append(pd.DataFrame({"mv": sg * (bb["p_pick"] - bb["p_first"]) * 100, "date": bb["date"]}))
+    bb = pd.concat(rows)
+    m5, se5 = mean_cluster(bb["mv"], bb["date"])
+    L = ["# Timing confirmation, 2024-25 (first price -> 13:50 ET pick)", "",
+         "Registered in `docs/hypotheses_2026-12-02_timing_confirm.md`. One-sided tests in the 2025-26 direction.", "",
+         f"Games with a first price and a pick price: {len(t)} (first = D-1 18:00 ET if posted, else D 08:00 ET).", "",
+         "| Test | n | Mean move, pts (se) | z | one-sided p | Confirms |", "|---|--:|--:|--:|--:|---|"]
+    for name, n, m, se in (("T6b-c home team drifts down", len(t), m6, se6),
+                           ("T5c backup starter's team drifts down", len(bb), m5, se5)):
+        z = m / se
+        p = stats.norm.cdf(z)
+        L.append(f"| {name} | {n} | {m:+.2f} ({se:.2f}) | {z:+.2f} | {_fmt_p(p)} | {'yes' if p < 0.05 else 'no'} |")
+    txt = "\n".join(L) + "\n"
+    (OUT / "confirm_20242025.md").write_text(txt)
+    return txt

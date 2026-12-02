@@ -128,3 +128,26 @@ def season_2425() -> None:
     """2024-25 confirmation (T5/T6b): OPEN + MORN snapshots; PICK is already cached. Then starters."""
     pull("20242025", None, None, "open,morn")
     pull_goalies("20242025")
+
+
+def pull_scores(*seasons: str) -> None:
+    """Official finals (shootout winner +1, as books settle) from the NHL score endpoint (free).
+    -> data/timing/nhl/<season>/scores.json.gz"""
+    from ..http import get_json
+    for season in seasons:
+        out = ROOT / "timing" / "nhl" / season / "scores.json.gz"
+        if out.exists():
+            continue
+        recs = []
+        for d in dates(season):
+            sc = get_json(f"https://api-web.nhle.com/v1/score/{d.isoformat()}")
+            for g in sc.get("games", []):
+                if g.get("gameType") != 2:
+                    continue
+                recs.append({"game_id": g["id"], "date": d.isoformat(), "home": g["homeTeam"]["abbrev"],
+                             "away": g["awayTeam"]["abbrev"], "home_score": g["homeTeam"].get("score"),
+                             "away_score": g["awayTeam"].get("score"),
+                             "last_period": (g.get("gameOutcome") or {}).get("lastPeriodType")})
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(gzip.compress(json.dumps(recs).encode()))
+        print(season, len(recs), "games", flush=True)
