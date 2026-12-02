@@ -1,0 +1,5 @@
+task=pick_featured args=20242025 20232024 20222023 cap=17000
+usage before: {'x-requests-remaining': '68312', 'x-requests-used': '31688', 'x-requests-last': '0'}
+20242025 178 snapshots {'credits': 5340, 'calls': 178, 'cached': 0} {'x-requests-remaining': '62972', 'x-requests-used': '37028', 'x-requests-last': '30'}
+20232024 183 snapshots {'credits': 10830, 'calls': 361, 'cached': 0} {'x-requests-remaining': '57482', 'x-requests-used': '42518', 'x-requests-last': '30'}
+20222023 178 snapshots {'credits': 16170, 'calls': 539, 'cached': 0} {'x-requests-remaining': '52142', 'x-requests-used': '47858', 'x-requests-last': '30'}
