@@ -10,8 +10,8 @@
   "side": "away",
   "team_name": "Florida Panthers",
   "goalie": "Jacob Markstrom",
-  "status": "Unconfirmed",
-  "updated": "2026-12-03"
+  "status": "Confirmed",
+  "updated": "2026-12-03T17:47:53.436Z"
  },
  {
   "side": "home",
@@ -65,9 +65,9 @@
  {
   "side": "away",
   "team_name": "Colorado Avalanche",
-  "goalie": "Mackenzie Blackwood",
-  "status": "Likely",
-  "updated": "2026-12-03T16:32:35.477Z"
+  "goalie": "Scott Wedgewood",
+  "status": "Confirmed",
+  "updated": "2026-12-03T17:21:10.376Z"
  },
  {
   "side": "home",
@@ -80,8 +80,8 @@
   "side": "away",
   "team_name": "New York Islanders",
   "goalie": "Ilya Sorokin",
-  "status": "Likely",
-  "updated": "2026-12-03T16:28:23.821Z"
+  "status": "Confirmed",
+  "updated": "2026-12-03T16:59:54.369Z"
  },
  {
   "side": "home",
@@ -94,8 +94,8 @@
   "side": "away",
   "team_name": "Chicago Blackhawks",
   "goalie": "Spencer Knight",
-  "status": "Unconfirmed",
-  "updated": "2026-12-03"
+  "status": "Likely",
+  "updated": "2026-12-03T17:28:31.714Z"
  },
  {
   "side": "home",
@@ -107,23 +107,23 @@
  {
   "side": "away",
   "team_name": "Buffalo Sabres",
-  "goalie": "Alex Lyon",
-  "status": "Unconfirmed",
-  "updated": "2026-12-03"
+  "goalie": "Ukko-Pekka Luukkonen",
+  "status": "Likely",
+  "updated": "2026-12-03T17:36:20.442Z"
  },
  {
   "side": "home",
   "team_name": "Edmonton Oilers",
   "goalie": "Devon Levi",
-  "status": "Unconfirmed",
-  "updated": "2026-12-03"
+  "status": "Confirmed",
+  "updated": "2026-12-03T18:25:25.535Z"
  },
  {
   "side": "away",
   "team_name": "Washington Capitals",
   "goalie": "Logan Thompson",
-  "status": "Unconfirmed",
-  "updated": "2026-12-03"
+  "status": "Confirmed",
+  "updated": "2026-12-03T18:25:59.234Z"
  },
  {
   "side": "home",
@@ -142,9 +142,9 @@
  {
   "side": "home",
   "team_name": "Seattle Kraken",
-  "goalie": "Joey Daccord",
-  "status": "Unconfirmed",
-  "updated": "2026-12-03"
+  "goalie": "Nikke Kokko",
+  "status": "Likely",
+  "updated": "2026-12-03T18:12:49.146Z"
  },
  {
   "side": "away",
