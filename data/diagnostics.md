@@ -1,26 +1,28 @@
 # Diagnostics: where the methods miss
 
-Trial period 2026-10-31 – 2026-12-02. Singles only. CLV = closing fair (or Kalshi mid) minus price paid, in percentage points; it measures the price, independent of luck. Rule of thumb: bad results with good CLV = variance; bad results with bad CLV = a real flaw. Kalshi CLV is against the mid, so buying at the ask starts about half a spread behind.
+Trial period 2026-10-31 – 2026-12-03. Singles only. CLV = closing fair (or Kalshi mid) minus price paid, in percentage points; it measures the price, independent of luck. Rule of thumb: bad results with good CLV = variance; bad results with bad CLV = a real flaw. Kalshi CLV is against the mid, so buying at the ask starts about half a spread behind.
 
 ## Flags to investigate
 
-- B0_random: market = player_points: 96 bets, CLV -3.8 pp, units +9.00
-- B0_random: market = player_sog: 41 bets, CLV -5.6 pp, units -8.16
-- B0_random: venue = underdog: 64 bets, CLV -5.1 pp, units -8.21
-- B0_random: side_label = over: 99 bets, CLV -3.4 pp, units -6.28
-- B0_random: side_label = under: 98 bets, CLV -3.0 pp, units +3.53
-- B0_random: price_band = 35-45%: 21 bets, CLV -3.1 pp, units -4.00
-- B0_random: price_band = 45-55%: 55 bets, CLV -3.6 pp, units -7.57
-- B0_random: price_band = 55-65%: 44 bets, CLV -4.9 pp, units +4.51
-- B0_random: price_band = 65-75%: 32 bets, CLV -3.1 pp, units -6.37
-- M2_goalie_news: predicted 74% in (0.7, 0.8] but hit 62% (16 bets)
-- M6_shots_v2_pickem: predicted 55% in (0.5, 0.6] but hit 34% (32 bets)
-- M7_shots_under_early: market = player_sog: 46 bets, CLV -2.5 pp, units +4.47
-- M7_shots_under_early: venue = draftkings: 17 bets, CLV -2.8 pp, units -1.03
-- M7_shots_under_early: side_label = under: 46 bets, CLV -2.5 pp, units +4.47
-- M7_shots_under_early: price_band = 45-55%: 22 bets, CLV -2.7 pp, units +4.49
-- M7_shots_under_early: edge_band = 3-5%: 16 bets, CLV -3.2 pp, units +8.31
-- M9_scorer_blind: predicted 29% in (0.0, 0.4] but hit 11% (46 bets)
+- B0_random: market = player_points: 99 bets, CLV -3.9 pp, units +8.39
+- B0_random: market = player_sog: 46 bets, CLV -5.7 pp, units -8.28
+- B0_random: venue = underdog: 69 bets, CLV -5.1 pp, units -8.33
+- B0_random: side_label = over: 103 bets, CLV -3.4 pp, units -6.01
+- B0_random: side_label = under: 105 bets, CLV -3.2 pp, units +0.72
+- B0_random: price_band = 35-45%: 22 bets, CLV -3.1 pp, units -2.60
+- B0_random: price_band = 45-55%: 57 bets, CLV -3.7 pp, units -7.70
+- B0_random: price_band = 55-65%: 48 bets, CLV -4.9 pp, units +0.51
+- B0_random: price_band = 65-75%: 35 bets, CLV -3.2 pp, units -6.36
+- M2_goalie_news: predicted 74% in (0.7, 0.8] but hit 61% (18 bets)
+- M6_shots_v2_pickem: predicted 55% in (0.5, 0.6] but hit 33% (33 bets)
+- M7_shots_under_early: predicted 65% in (0.6, 0.7] but hit 53% (15 bets)
+- M7_shots_under_early: market = player_sog: 50 bets, CLV -2.6 pp, units +2.05
+- M7_shots_under_early: venue = draftkings: 20 bets, CLV -2.9 pp, units -2.46
+- M7_shots_under_early: side_label = under: 50 bets, CLV -2.6 pp, units +2.05
+- M7_shots_under_early: price_band = 45-55%: 23 bets, CLV -2.8 pp, units +3.49
+- M7_shots_under_early: price_band = 55-65%: 15 bets, CLV -2.5 pp, units -0.17
+- M7_shots_under_early: edge_band = 3-5%: 19 bets, CLV -3.2 pp, units +6.88
+- M9_scorer_blind: predicted 29% in (0.0, 0.4] but hit 12% (48 bets)
 
 ## B0_random
 
@@ -28,31 +30,31 @@ By market:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| ml | 6 | 33.3% | 50.1% | -1.89 | -1.4 |
+| ml | 7 | 28.6% | 51.4% | -2.89 | -1.5 |
 | p1_result | 3 | 33.3% | 58.3% | -1.48 | -2.5 |
 | p1_total | 5 | 60.0% | 46.6% | +1.75 | -1.3 |
-| player_goals | 38 | 47.4% | 51.6% | +0.36 | -0.9 |
-| player_points | 96 | 56.2% | 52.4% | +9.00 | -3.8 |
-| player_sog | 41 | 46.3% | 57.1% | -8.16 | -5.6 |
+| player_goals | 39 | 46.2% | 52.2% | -0.64 | -0.9 |
+| player_points | 99 | 55.6% | 52.4% | +8.39 | -3.9 |
+| player_sog | 46 | 47.8% | 57.4% | -8.28 | -5.7 |
 | spread | 4 | 25.0% | 53.7% | -2.64 | -1.9 |
-| team_total | 16 | 25.0% | 44.3% | -6.32 | -0.6 |
-| total | 1 | 100.0% | 61.7% | +0.62 | -1.5 |
+| team_total | 17 | 29.4% | 46.7% | -6.14 | -0.6 |
+| total | 2 | 50.0% | 60.2% | -0.38 | +0.0 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| kalshi | 134 | 48.5% | 50.9% | -2.39 | -1.9 |
-| prizepicks | 12 | 66.7% | 57.7% | +1.86 | -7.6 |
-| underdog | 64 | 46.9% | 54.8% | -8.21 | -5.1 |
+| kalshi | 139 | 48.2% | 51.4% | -3.81 | -1.8 |
+| prizepicks | 14 | 57.1% | 57.7% | -0.14 | -7.8 |
+| underdog | 69 | 47.8% | 55.2% | -8.33 | -5.1 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| no / dog side | 9 | 44.4% | 59.4% | -2.00 | -2.0 |
-| over | 99 | 39.4% | 44.6% | -6.28 | -3.4 |
-| under | 98 | 61.2% | 60.3% | +3.53 | -3.0 |
+| no / dog side | 10 | 40.0% | 59.4% | -3.00 | -2.0 |
+| over | 103 | 39.8% | 45.0% | -6.01 | -3.4 |
+| under | 105 | 60.0% | 60.7% | +0.72 | -3.2 |
 | yes / favourite side | 4 | 0.0% | 38.9% | -4.00 | -1.3 |
 
 By price paid:
@@ -60,17 +62,17 @@ By price paid:
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
 | <35% | 39 | 33.3% | 25.9% | +8.82 | -2.0 |
-| 35-45% | 21 | 33.3% | 40.5% | -4.00 | -3.1 |
-| 45-55% | 55 | 43.6% | 50.0% | -7.57 | -3.6 |
-| 55-65% | 44 | 65.9% | 59.9% | +4.51 | -4.9 |
-| 65-75% | 32 | 56.2% | 69.9% | -6.37 | -3.1 |
-| >75% | 19 | 63.2% | 80.9% | -4.13 | -0.4 |
+| 35-45% | 22 | 36.4% | 40.6% | -2.60 | -3.1 |
+| 45-55% | 57 | 43.9% | 50.0% | -7.70 | -3.7 |
+| 55-65% | 48 | 60.4% | 59.8% | +0.51 | -4.9 |
+| 65-75% | 35 | 57.1% | 69.6% | -6.36 | -3.2 |
+| >75% | 21 | 61.9% | 80.8% | -4.95 | -0.4 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| nan | 210 | 49.0% | 52.5% | -8.75 | -3.1 |
+| nan | 222 | 48.6% | 53.0% | -12.29 | -3.2 |
 
 ## C1_chalk
 
@@ -78,38 +80,38 @@ By market:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| p1_total | 19 | 94.7% | 84.9% | +2.19 | -1.1 |
-| player_goals | 73 | 79.5% | 84.9% | -4.69 | -0.3 |
-| player_points | 58 | 91.4% | 84.8% | +4.50 | +0.6 |
+| p1_total | 20 | 95.0% | 84.9% | +2.37 | -1.1 |
+| player_goals | 75 | 78.7% | 84.9% | -5.51 | -0.4 |
+| player_points | 59 | 91.5% | 84.8% | +4.68 | +0.7 |
 | spread | 20 | 85.0% | 84.8% | +0.05 | -0.8 |
-| team_total | 26 | 84.6% | 84.8% | -0.06 | -1.1 |
-| total | 22 | 86.4% | 84.8% | +0.41 | -0.3 |
+| team_total | 28 | 85.7% | 84.8% | +0.29 | -1.1 |
+| total | 27 | 88.9% | 84.8% | +1.29 | -0.3 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| kalshi | 218 | 85.8% | 84.8% | +2.41 | -0.3 |
+| kalshi | 229 | 86.0% | 84.8% | +3.18 | -0.3 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
 | no / dog side | 20 | 85.0% | 84.8% | +0.05 | -0.8 |
-| over | 41 | 90.2% | 84.9% | +2.60 | -0.7 |
-| under | 157 | 84.7% | 84.8% | -0.25 | -0.1 |
+| over | 42 | 90.5% | 84.9% | +2.78 | -0.8 |
+| under | 167 | 85.0% | 84.8% | +0.35 | -0.1 |
 
 By price paid:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| >75% | 218 | 85.8% | 84.8% | +2.41 | -0.3 |
+| >75% | 229 | 86.0% | 84.8% | +3.18 | -0.3 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| nan | 218 | 85.8% | 84.8% | +2.41 | -0.3 |
+| nan | 229 | 86.0% | 84.8% | +3.18 | -0.3 |
 
 ## M1_sharp_price
 
@@ -123,7 +125,7 @@ Calibration (does the stated probability come true?):
 | (0.4, 0.5] | 5 | 45.0% | 0.0% |
 | (0.5, 0.6] | 1 | 56.3% | 100.0% |
 | (0.6, 0.7] | 3 | 66.7% | 66.7% |
-| (0.7, 0.8] | 16 | 73.8% | 62.5% |
+| (0.7, 0.8] | 18 | 73.8% | 61.1% |
 | (0.8, 1.0] | 3 | 88.0% | 66.7% |
 
 By market:
@@ -131,20 +133,20 @@ By market:
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
 | ml | 6 | 16.7% | 37.9% | -3.11 | -1.9 |
-| spread | 21 | 61.9% | 71.4% | -2.76 | -1.1 |
+| spread | 23 | 60.9% | 71.3% | -3.40 | -1.0 |
 | team_total | 3 | 66.7% | 49.1% | +0.76 | -1.3 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| kalshi | 30 | 53.3% | 62.4% | -5.10 | -1.2 |
+| kalshi | 32 | 53.1% | 62.9% | -5.74 | -1.2 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| no / dog side | 23 | 56.5% | 69.0% | -4.76 | -1.2 |
+| no / dog side | 25 | 56.0% | 69.1% | -5.40 | -1.1 |
 | under | 3 | 66.7% | 49.1% | +0.76 | -1.3 |
 | yes / favourite side | 4 | 25.0% | 35.1% | -1.11 | -1.4 |
 
@@ -156,15 +158,15 @@ By price paid:
 | 35-45% | 5 | 0.0% | 40.5% | -5.00 | -2.1 |
 | 45-55% | 1 | 100.0% | 50.7% | +0.97 | -1.0 |
 | 55-65% | 2 | 50.0% | 60.2% | -0.21 | -2.0 |
-| 65-75% | 17 | 64.7% | 70.0% | -1.23 | -1.1 |
+| 65-75% | 19 | 63.2% | 70.0% | -1.86 | -1.0 |
 | >75% | 3 | 66.7% | 81.4% | -0.53 | -0.2 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| <3% | 7 | 71.4% | 67.5% | -0.19 | -0.7 |
-| 3-5% | 17 | 41.2% | 60.4% | -5.44 | -1.6 |
+| <3% | 8 | 75.0% | 68.3% | +0.18 | -0.5 |
+| 3-5% | 18 | 38.9% | 60.8% | -6.44 | -1.6 |
 | 5-8% | 5 | 60.0% | 59.6% | +0.20 | -0.9 |
 | >8% | 1 | 100.0% | 75.3% | +0.33 | -0.5 |
 
@@ -187,8 +189,8 @@ Calibration (does the stated probability come true?):
 | (0.0, 0.4] | 8 | 33.1% | 37.5% |
 | (0.4, 0.5] | 8 | 45.0% | 12.5% |
 | (0.5, 0.6] | 2 | 54.2% | 50.0% |
-| (0.6, 0.7] | 8 | 67.5% | 50.0% |
-| (0.7, 0.8] | 37 | 73.4% | 64.9% |
+| (0.6, 0.7] | 9 | 67.6% | 44.4% |
+| (0.7, 0.8] | 40 | 73.3% | 65.0% |
 | (0.8, 1.0] | 12 | 87.5% | 91.7% |
 
 By market:
@@ -196,7 +198,7 @@ By market:
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
 | ml | 13 | 23.1% | 37.4% | -3.74 | -1.9 |
-| spread | 53 | 69.8% | 72.1% | -2.18 | -1.1 |
+| spread | 57 | 68.4% | 71.8% | -3.33 | -1.1 |
 | team_total | 7 | 42.9% | 48.9% | -1.84 | -1.1 |
 | total | 2 | 50.0% | 37.1% | +0.19 | -0.3 |
 
@@ -204,13 +206,13 @@ By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| kalshi | 75 | 58.7% | 63.0% | -7.57 | -1.3 |
+| kalshi | 79 | 58.2% | 63.3% | -8.73 | -1.2 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| no / dog side | 55 | 67.3% | 71.0% | -4.18 | -1.2 |
+| no / dog side | 59 | 66.1% | 70.9% | -5.33 | -1.2 |
 | over | 5 | 40.0% | 41.5% | -1.41 | -0.7 |
 | under | 4 | 50.0% | 52.2% | -0.24 | -1.3 |
 | yes / favourite side | 11 | 27.3% | 36.3% | -1.74 | -1.8 |
@@ -223,15 +225,15 @@ By price paid:
 | 35-45% | 9 | 0.0% | 39.8% | -9.00 | -2.0 |
 | 45-55% | 2 | 100.0% | 48.2% | +2.16 | -1.0 |
 | 55-65% | 5 | 20.0% | 60.3% | -3.21 | -2.0 |
-| 65-75% | 41 | 68.3% | 69.6% | -0.81 | -1.2 |
+| 65-75% | 45 | 66.7% | 69.5% | -1.97 | -1.2 |
 | >75% | 11 | 90.9% | 83.2% | +1.03 | -0.5 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| <3% | 24 | 58.3% | 65.6% | -3.07 | -1.0 |
-| 3-5% | 34 | 61.8% | 63.5% | -2.43 | -1.4 |
+| <3% | 26 | 61.5% | 66.0% | -2.22 | -1.0 |
+| 3-5% | 36 | 58.3% | 63.6% | -4.43 | -1.4 |
 | 5-8% | 11 | 63.6% | 55.9% | +1.21 | -1.1 |
 | >8% | 6 | 33.3% | 62.6% | -3.27 | -1.6 |
 
@@ -306,49 +308,50 @@ Calibration (does the stated probability come true?):
 
 | Predicted | n | Avg predicted | Actual |
 |---|--:|--:|--:|
-| (0.4, 0.5] | 44 | 46.3% | 40.9% |
-| (0.5, 0.6] | 101 | 55.2% | 47.5% |
-| (0.6, 0.7] | 74 | 64.5% | 64.9% |
+| (0.4, 0.5] | 48 | 46.4% | 39.6% |
+| (0.5, 0.6] | 105 | 55.3% | 47.6% |
+| (0.6, 0.7] | 78 | 64.5% | 65.4% |
 | (0.7, 0.8] | 3 | 71.7% | 66.7% |
 
 By market:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| player_sog | 222 | 52.3% | 52.5% | -3.38 | -0.2 |
+| player_sog | 234 | 52.1% | 52.5% | -4.26 | -0.3 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| betmgm | 54 | 48.1% | 52.3% | -6.67 | -0.2 |
+| betmgm | 59 | 49.2% | 52.3% | -6.15 | -0.2 |
 | betrivers | 9 | 55.6% | 50.5% | +0.84 | +0.3 |
-| draftkings | 74 | 56.8% | 52.9% | +4.58 | -0.4 |
-| espnbet | 63 | 49.2% | 52.6% | -3.06 | +0.1 |
-| fanduel | 22 | 54.5% | 52.4% | +0.92 | -0.7 |
+| draftkings | 77 | 55.8% | 53.1% | +3.14 | -0.4 |
+| espnbet | 64 | 50.0% | 52.7% | -2.34 | +0.1 |
+| fanduel | 23 | 52.2% | 52.0% | -0.08 | -0.7 |
+| williamhill_us | 2 | 50.0% | 44.0% | +0.34 | -2.8 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| over | 80 | 55.0% | 50.0% | +5.27 | +0.2 |
-| under | 142 | 50.7% | 53.9% | -8.66 | -0.5 |
+| over | 83 | 55.4% | 50.0% | +6.18 | +0.2 |
+| under | 151 | 50.3% | 53.9% | -10.44 | -0.5 |
 
 By price paid:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| 35-45% | 36 | 36.1% | 41.4% | -5.12 | -0.3 |
-| 45-55% | 101 | 48.5% | 50.3% | -3.23 | -0.0 |
-| 55-65% | 79 | 64.6% | 59.5% | +6.40 | -0.4 |
+| 35-45% | 39 | 35.9% | 41.5% | -5.78 | -0.4 |
+| 45-55% | 105 | 48.6% | 50.3% | -3.32 | -0.1 |
+| 55-65% | 84 | 64.3% | 59.5% | +6.27 | -0.4 |
 | 65-75% | 6 | 50.0% | 65.6% | -1.43 | -0.8 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| 3-5% | 173 | 53.2% | 52.6% | +0.64 | -0.2 |
-| 5-8% | 45 | 48.9% | 52.2% | -3.36 | -0.0 |
+| 3-5% | 181 | 53.0% | 52.5% | -0.14 | -0.3 |
+| 5-8% | 49 | 49.0% | 52.3% | -3.45 | -0.1 |
 | >8% | 4 | 50.0% | 55.0% | -0.67 | -1.5 |
 
 Most confident misses:
@@ -367,43 +370,43 @@ Calibration (does the stated probability come true?):
 
 | Predicted | n | Avg predicted | Actual |
 |---|--:|--:|--:|
-| (0.5, 0.6] | 32 | 55.1% | 34.4% |
-| (0.6, 0.7] | 7 | 62.7% | 71.4% |
+| (0.5, 0.6] | 33 | 55.2% | 33.3% |
+| (0.6, 0.7] | 8 | 63.1% | 62.5% |
 | (0.7, 0.8] | 4 | 71.6% | 75.0% |
 
 By market:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| player_sog | 43 | 44.2% | 53.8% | -8.41 | -1.1 |
+| player_sog | 45 | 42.2% | 54.0% | -10.41 | -1.2 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| underdog | 43 | 44.2% | 53.8% | -8.41 | -1.1 |
+| underdog | 45 | 42.2% | 54.0% | -10.41 | -1.2 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
 | over | 14 | 50.0% | 53.5% | -1.11 | -0.9 |
-| under | 29 | 41.4% | 53.9% | -7.30 | -1.3 |
+| under | 31 | 38.7% | 54.2% | -9.30 | -1.4 |
 
 By price paid:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| 45-55% | 32 | 34.4% | 51.1% | -10.54 | -1.0 |
-| 55-65% | 7 | 71.4% | 59.1% | +1.59 | -1.7 |
+| 45-55% | 33 | 33.3% | 51.1% | -11.54 | -1.0 |
+| 55-65% | 8 | 62.5% | 59.4% | +0.59 | -1.9 |
 | 65-75% | 4 | 75.0% | 66.4% | +0.55 | -1.4 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| 3-5% | 35 | 42.9% | 53.2% | -7.20 | -1.2 |
-| 5-8% | 8 | 50.0% | 56.4% | -1.21 | -0.9 |
+| 3-5% | 36 | 41.7% | 53.4% | -8.20 | -1.2 |
+| 5-8% | 9 | 44.4% | 56.1% | -2.21 | -1.1 |
 
 Most confident misses:
 
@@ -411,9 +414,9 @@ Most confident misses:
 |---|---|--:|--:|---|
 | 2026-11-07 | Taylor Hall Under 2.5 shots | 72.2% | 67.7% | Taylor Hall 3 sog |
 | 2026-11-15 | Mavrik Bourque Under 2.5 shots | 68.1% | 62.9% | Mavrik Bourque 3 sog |
+| 2026-12-03 | Cole Hutson Under 2.5 shots | 66.3% | 61.4% | Cole Hutson 3 sog |
 | 2026-11-10 | Blake Coleman Over 1.5 shots | 62.7% | 59.4% | Blake Coleman 1 sog |
-| 2026-11-28 | Ryan Leonard Under 2.5 shots | 59.2% | 53.5% | Ryan Leonard 3 sog |
-| 2026-11-17 | Jack Roslovic Under 2.5 shots | 58.1% | 53.5% | Jack Roslovic 3 sog |
+| 2026-12-03 | Ryan Leonard Under 2.5 shots | 59.3% | 53.5% | Ryan Leonard 5 sog |
 
 ## M7_shots_under_early
 
@@ -422,22 +425,22 @@ Calibration (does the stated probability come true?):
 | Predicted | n | Avg predicted | Actual |
 |---|--:|--:|--:|
 | (0.4, 0.5] | 14 | 47.3% | 42.9% |
-| (0.5, 0.6] | 19 | 54.3% | 63.2% |
-| (0.6, 0.7] | 12 | 65.0% | 58.3% |
+| (0.5, 0.6] | 20 | 54.2% | 60.0% |
+| (0.6, 0.7] | 15 | 64.9% | 53.3% |
 | (0.7, 0.8] | 1 | 74.5% | 100.0% |
 
 By market:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| player_sog | 46 | 56.5% | 50.8% | +4.47 | -2.5 |
+| player_sog | 50 | 54.0% | 51.3% | +2.05 | -2.6 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| betmgm | 13 | 69.2% | 53.5% | +3.43 | -2.6 |
-| draftkings | 17 | 47.1% | 48.6% | -1.03 | -2.8 |
+| betmgm | 14 | 64.3% | 54.2% | +2.43 | -2.6 |
+| draftkings | 20 | 45.0% | 49.6% | -2.46 | -2.9 |
 | espnbet | 13 | 53.8% | 51.1% | +1.22 | -1.8 |
 | fanduel | 3 | 66.7% | 49.7% | +0.85 | -3.3 |
 
@@ -445,15 +448,15 @@ By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| under | 46 | 56.5% | 50.8% | +4.47 | -2.5 |
+| under | 50 | 54.0% | 51.3% | +2.05 | -2.6 |
 
 By price paid:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
 | 35-45% | 11 | 36.4% | 42.8% | -1.80 | -2.2 |
-| 45-55% | 22 | 59.1% | 49.0% | +4.49 | -2.7 |
-| 55-65% | 12 | 66.7% | 60.0% | +1.26 | -2.3 |
+| 45-55% | 23 | 56.5% | 49.0% | +3.49 | -2.8 |
+| 55-65% | 15 | 60.0% | 60.1% | -0.17 | -2.5 |
 | 65-75% | 1 | 100.0% | 65.5% | +0.53 | -2.4 |
 
 By stated edge:
@@ -461,8 +464,8 @@ By stated edge:
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
 | <3% | 12 | 58.3% | 51.3% | +1.12 | -3.3 |
-| 3-5% | 16 | 75.0% | 49.2% | +8.31 | -3.2 |
-| 5-8% | 15 | 40.0% | 51.4% | -3.60 | -1.2 |
+| 3-5% | 19 | 68.4% | 50.6% | +6.88 | -3.2 |
+| 5-8% | 16 | 37.5% | 51.7% | -4.60 | -1.3 |
 | >8% | 3 | 33.3% | 53.2% | -1.35 | -1.9 |
 
 Most confident misses:
@@ -471,9 +474,9 @@ Most confident misses:
 |---|---|--:|--:|---|
 | 2026-11-19 | Colton Dach Under 1.5 shots | 65.6% | 60.0% | Colton Dach 3 sog |
 | 2026-11-19 | Ryan Leonard Under 2.5 shots | 65.4% | 57.4% | Ryan Leonard 4 sog |
+| 2026-12-03 | Jiri Kulich Under 2.5 shots | 65.3% | 62.3% | Jiri Kulich 3 sog |
 | 2026-11-25 | Seth Jarvis Under 2.5 shots | 65.3% | 63.6% | Seth Jarvis 4 sog |
 | 2026-11-21 | Rasmus Dahlin Under 2.5 shots | 61.7% | 55.6% | Rasmus Dahlin 3 sog |
-| 2026-11-28 | Nicolas Roy Under 1.5 shots | 61.0% | 50.0% | Nicolas Roy 2 sog |
 
 ## M8_scorer_price
 
@@ -481,38 +484,38 @@ Calibration (does the stated probability come true?):
 
 | Predicted | n | Avg predicted | Actual |
 |---|--:|--:|--:|
-| (0.0, 0.4] | 144 | 17.5% | 13.9% |
+| (0.0, 0.4] | 160 | 17.6% | 15.6% |
 
 By market:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| player_goals | 144 | 13.9% | 13.0% | +5.00 | -1.1 |
+| player_goals | 160 | 15.6% | 13.2% | +18.49 | -1.1 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| kalshi | 144 | 13.9% | 13.0% | +5.00 | -1.1 |
+| kalshi | 160 | 15.6% | 13.2% | +18.49 | -1.1 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| over | 144 | 13.9% | 13.0% | +5.00 | -1.1 |
+| over | 160 | 15.6% | 13.2% | +18.49 | -1.1 |
 
 By price paid:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| <35% | 144 | 13.9% | 13.0% | +5.00 | -1.1 |
+| <35% | 160 | 15.6% | 13.2% | +18.49 | -1.1 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| 3-5% | 105 | 14.3% | 12.6% | +7.11 | -1.2 |
-| 5-8% | 39 | 12.8% | 14.2% | -2.10 | -0.7 |
+| 3-5% | 116 | 15.5% | 12.8% | +16.77 | -1.2 |
+| 5-8% | 44 | 15.9% | 14.4% | +1.72 | -0.7 |
 
 Most confident misses:
 
@@ -530,42 +533,43 @@ Calibration (does the stated probability come true?):
 
 | Predicted | n | Avg predicted | Actual |
 |---|--:|--:|--:|
-| (0.0, 0.4] | 46 | 28.9% | 10.9% |
-| (0.4, 0.5] | 19 | 44.5% | 36.8% |
-| (0.5, 0.6] | 3 | 51.7% | 100.0% |
+| (0.0, 0.4] | 48 | 29.0% | 12.5% |
+| (0.4, 0.5] | 21 | 44.3% | 38.1% |
+| (0.5, 0.6] | 5 | 52.3% | 100.0% |
 
 By market:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| player_goals | 68 | 22.1% | 30.0% | -19.56 | -0.4 |
+| player_goals | 74 | 25.7% | 30.5% | -14.01 | -0.4 |
 
 By venue:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| kalshi | 68 | 22.1% | 30.0% | -19.56 | -0.4 |
+| kalshi | 74 | 25.7% | 30.5% | -14.01 | -0.4 |
 
 By side:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| over | 68 | 22.1% | 30.0% | -19.56 | -0.4 |
+| over | 74 | 25.7% | 30.5% | -14.01 | -0.4 |
 
 By price paid:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| <35% | 43 | 9.3% | 24.0% | -21.04 | -0.7 |
-| 35-45% | 23 | 39.1% | 39.8% | -0.66 | +0.1 |
-| 45-55% | 2 | 100.0% | 48.2% | +2.15 | +0.0 |
+| <35% | 45 | 11.1% | 24.0% | -18.53 | -0.7 |
+| 35-45% | 26 | 42.3% | 39.8% | +1.33 | +0.1 |
+| 45-55% | 3 | 100.0% | 48.4% | +3.20 | -0.2 |
 
 By stated edge:
 
 | Slice | Bets | Win % | Breakeven | Units | Avg CLV pp |
 |---|--:|--:|--:|--:|--:|
-| 3-5% | 57 | 22.8% | 29.6% | -13.51 | -0.5 |
-| 5-8% | 11 | 18.2% | 32.4% | -6.05 | -0.1 |
+| 3-5% | 60 | 25.0% | 29.8% | -9.40 | -0.4 |
+| 5-8% | 13 | 23.1% | 33.2% | -6.00 | -0.2 |
+| >8% | 1 | 100.0% | 41.7% | +1.40 | -0.5 |
 
 Most confident misses:
 
@@ -583,14 +587,14 @@ Goal: one final model that uses what every method has learned. The combined mode
 
 | Method | Bets | Avg CLV pp (95% CI) | ROI (95% CI) | Status |
 |---|--:|--:|--:|---|
-| M6_shots_v2 | 222 | -0.22 (-0.5, +0.1) | -1.5% (-10.7%, 8.2%) | undecided |
-| C1_chalk | 218 | -0.28 (-0.6, -0.0) | 1.1% (-5.0%, 6.5%) | losing to the close |
-| M9_scorer_blind | 68 | -0.40 (-0.7, -0.1) | -28.8% (-65.8%, 6.7%) | losing to the close |
-| M8_scorer_price | 144 | -1.11 (-1.5, -0.8) | 3.5% (-51.7%, 70.5%) | losing to the close |
-| M3_xg_model | 75 | -1.26 (-1.6, -1.0) | -10.1% (-33.1%, 12.2%) | losing to the close |
-| M2_goalie_news | 30 | -1.25 (-1.7, -0.7) | -17.0% (-48.4%, 18.7%) | losing to the close |
-| M6_shots_v2_pickem | 43 | -1.13 (-1.8, -0.5) | -19.6% (-45.6%, 7.4%) | losing to the close |
-| M7_shots_under_early | 46 | -2.49 (-2.9, -2.1) | 9.7% (-15.3%, 31.1%) | losing to the close |
-| B0_random | 210 | -3.14 (-3.5, -2.7) | -4.2% (-18.0%, 9.6%) | losing to the close |
+| C1_chalk | 229 | -0.29 (-0.5, -0.0) | 1.4% (-4.1%, 6.3%) | losing to the close |
+| M6_shots_v2 | 234 | -0.27 (-0.6, +0.0) | -1.8% (-10.7%, 7.4%) | undecided |
+| M9_scorer_blind | 74 | -0.40 (-0.7, -0.1) | -18.9% (-57.3%, 20.3%) | losing to the close |
+| M8_scorer_price | 160 | -1.06 (-1.4, -0.8) | 11.6% (-38.9%, 70.7%) | losing to the close |
+| M3_xg_model | 79 | -1.23 (-1.5, -1.0) | -11.0% (-30.9%, 10.3%) | losing to the close |
+| M2_goalie_news | 32 | -1.17 (-1.6, -0.6) | -17.9% (-47.4%, 14.4%) | losing to the close |
+| M6_shots_v2_pickem | 45 | -1.22 (-2.0, -0.6) | -23.1% (-48.3%, 4.2%) | losing to the close |
+| M7_shots_under_early | 50 | -2.56 (-3.0, -2.2) | 4.1% (-21.7%, 27.6%) | losing to the close |
+| B0_random | 222 | -3.20 (-3.6, -2.8) | -5.5% (-17.7%, 8.0%) | losing to the close |
 | M4_shots_model | 11 | -5.82 (-8.4, -3.1) | -6.7% (-58.1%, 38.5%) | losing to the close |
 | M1_sharp_price | 0 | – (–, –) | – (–, –) | undecided |
