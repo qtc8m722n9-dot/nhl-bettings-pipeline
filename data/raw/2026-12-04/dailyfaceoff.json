@@ -1,0 +1,58 @@
+[
+ {
+  "side": "home",
+  "team_name": "New York Islanders",
+  "goalie": "Semyon Varlamov",
+  "status": "Confirmed",
+  "updated": "2026-12-03T17:00:33.675Z"
+ },
+ {
+  "side": "away",
+  "team_name": "San Jose Sharks",
+  "goalie": "Yaroslav Askarov",
+  "status": "Confirmed",
+  "updated": "2026-12-04T21:40:14.203Z"
+ },
+ {
+  "side": "home",
+  "team_name": "St Louis Blues",
+  "goalie": "Joel Hofer",
+  "status": "Confirmed",
+  "updated": "2026-12-04T16:38:07.737Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Chicago Blackhawks",
+  "goalie": "Drew Commesso",
+  "status": "Likely",
+  "updated": "2026-12-04T03:06:20.499Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Vancouver Canucks",
+  "goalie": "Leevi Merilainen",
+  "status": "Likely",
+  "updated": "2026-12-04T17:26:14.092Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Buffalo Sabres",
+  "goalie": "Colten Ellis",
+  "status": "Likely",
+  "updated": "2026-12-04T19:01:22.805Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Anaheim Ducks",
+  "goalie": "Lukas Dostal",
+  "status": "Confirmed",
+  "updated": "2026-12-04T18:54:53.346Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Seattle Kraken",
+  "goalie": "Joey Daccord",
+  "status": "Likely",
+  "updated": "2026-12-04T15:11:03.250Z"
+ }
+]
