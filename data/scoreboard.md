@@ -1,6 +1,6 @@
 # NHL paper-betting scoreboard
 
-Updated 2026-12-05 15:27 ET · paper only, flat 1 unit per pick / parlay / entry · judged on CLV first, profit second.
+Updated 2026-12-05 17:42 ET · paper only, flat 1 unit per pick / parlay / entry · judged on CLV first, profit second.
 
 ## Last 7 days (Nov 28 – Dec 04)
 
