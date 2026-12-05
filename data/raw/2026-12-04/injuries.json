@@ -609,6 +609,14 @@
  },
  {
   "team_name": "St. Louis Blues",
+  "player": "Pavel Buchnevich",
+  "position": "LW",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-04T23:50Z"
+ },
+ {
+  "team_name": "St. Louis Blues",
   "player": "Torey Krug",
   "position": "D",
   "status": "Injured Reserve",
