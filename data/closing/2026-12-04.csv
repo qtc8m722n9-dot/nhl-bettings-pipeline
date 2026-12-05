@@ -1,0 +1,8 @@
+cand_id,game_key,captured_et,min_before_start,close_bid,close_ask,close_mid,kalshi_close_source,close_fair,close_fair_source
+kalshi|SEA@ANA|spread|SEA|1.5|yes,SEA@ANA,2026-12-04T21:50:00-05:00,10.0,0.18,0.19,0.185,live,,
+kalshi|SEA@ANA|player_goals|mikael granlund|0.5|yes,SEA@ANA,2026-12-04T21:50:00-05:00,10.0,0.27,0.28,0.275,live,,
+kalshi|SEA@ANA|ml|ANA|nan|no,SEA@ANA,2026-12-04T21:50:00-05:00,10.0,0.34,0.35,0.345,live,0.3421996235608238,pinnacle
+kalshi|SEA@ANA|team_total|SEA|4.5|no,SEA@ANA,2026-12-04T21:50:00-05:00,10.0,0.82,0.83,0.825,live,,
+draftkings|SEA@ANA|player_sog|matty beniers|1.5|no,SEA@ANA,2026-12-04T21:50:00-05:00,10.0,,,,,0.41851279667924723,pinnacle
+betmgm|SEA@ANA|player_sog|leo carlsson|2.5|no,SEA@ANA,2026-12-04T21:50:00-05:00,10.0,,,,,0.5921529105252639,pinnacle
+betmgm|SEA@ANA|player_sog|troy terry|1.5|yes,SEA@ANA,2026-12-04T21:50:00-05:00,10.0,,,,,0.5877151682599034,pinnacle
