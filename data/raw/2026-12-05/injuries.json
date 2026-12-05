@@ -121,6 +121,14 @@
  },
  {
   "team_name": "Colorado Avalanche",
+  "player": "Mackenzie Blackwood",
+  "position": "G",
+  "status": "Out",
+  "detail": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
+  "date": "2026-12-05T22:05Z"
+ },
+ {
+  "team_name": "Colorado Avalanche",
   "player": "Fedor Svechkov",
   "position": "C",
   "status": "Day-To-Day",
@@ -134,14 +142,6 @@
   "status": "Injured Reserve",
   "detail": "L'Heureux (upper body) still has no timeline to return to the lineup but is \"skating regularly,\" according to head coach Jared Bednar, Corey Masisak of The Denver Post reports Tuesday.",
   "date": "2026-12-01T17:38Z"
- },
- {
-  "team_name": "Colorado Avalanche",
-  "player": "Martin Necas",
-  "position": "C",
-  "status": "Out",
-  "detail": "out",
-  "date": "2026-12-01T15:36Z"
  },
  {
   "team_name": "Colorado Avalanche",
@@ -420,8 +420,8 @@
   "player": "Pavel Dorofeyev",
   "position": "RW",
   "status": "Injured Reserve",
-  "detail": "Dorofeyev (lower body) was put on injured reserve Saturday, per Mollie Walker of the New York Post.",
-  "date": "2026-12-05T18:27Z"
+  "detail": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
+  "date": "2026-12-05T21:53Z"
  },
  {
   "team_name": "New York Rangers",
@@ -494,6 +494,14 @@
   "status": "Injured Reserve",
   "detail": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,\" Andrew Wilimek of the Senators' official site reports.",
   "date": "2026-12-02T17:56Z"
+ },
+ {
+  "team_name": "Philadelphia Flyers",
+  "player": "Dan Vladar",
+  "position": "G",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-05T22:16Z"
  },
  {
   "team_name": "Philadelphia Flyers",
