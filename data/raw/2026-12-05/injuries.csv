@@ -1,7 +1,7 @@
 team_name,player,position,status,detail,date,team,is_out
 Anaheim Ducks,A.J. Greer,LW,Injured Reserve,"Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News.",2026-12-01T18:15Z,ANA,True
 Boston Bruins,Elias Lindholm,C,Injured Reserve,"Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",2026-12-01T19:48Z,BOS,True
-Buffalo Sabres,Mattias Samuelsson,D,Out,"Samuelsson (lower body) won't play Friday versus the Canucks and is slated to miss at least one month, Mike Harrington of The Buffalo News reports.",2026-12-05T01:34Z,BUF,True
+Buffalo Sabres,Mattias Samuelsson,D,Injured Reserve,ir,2026-12-05T22:30Z,BUF,True
 Buffalo Sabres,Noah Ostlund,C,Injured Reserve,"Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",2026-11-28T04:27Z,BUF,True
 Buffalo Sabres,Tyson Kozak,C,Injured Reserve,ir,2026-11-27T19:25Z,BUF,True
 Buffalo Sabres,Matt Grzelcyk,D,Injured Reserve,"Grzelcyk (lower body) suffered a ""flare-up"" and could be out for at least ""a few days,"" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",2026-10-13T20:51Z,BUF,True
@@ -61,7 +61,7 @@ New York Rangers,Igor Shesterkin,G,Injured Reserve,"Shesterkin will require surg
 New York Rangers,Aidan Thompson,C,Injured Reserve,ir-nr,2026-09-29T16:39Z,NYR,True
 New York Rangers,Adam Sykora,LW,Injured Reserve,ir,2026-09-29T01:35Z,NYR,True
 Ottawa Senators,William Eklund,LW,Injured Reserve,"Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, ""Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,"" Andrew Wilimek of the Senators' official site reports.",2026-12-02T17:56Z,OTT,True
-Philadelphia Flyers,Dan Vladar,G,Injured Reserve,ir,2026-12-05T22:16Z,PHI,True
+Philadelphia Flyers,Dan Vladar,G,Injured Reserve,"Vladar (undisclosed) was placed on injured reserve Saturday, Jordan Hall of NBC Sports Philadelphia reports.",2026-12-05T22:20Z,PHI,True
 Philadelphia Flyers,Noel Acciari,C,Out,out,2026-12-05T17:23Z,PHI,True
 Philadelphia Flyers,Nikita Grebenkin,RW,Injured Reserve,Grebenkin (back) underwent successful surgery and is expected to miss at least four months.,2026-10-10T16:58Z,PHI,True
 Pittsburgh Penguins,Elmer Soderblom,LW,Injured Reserve,"Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",2026-12-04T16:08Z,PIT,True

@@ -35,7 +35,7 @@
  {
   "game_id": 2026020467,
   "start_utc": "2026-12-05T20:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "FINAL",
   "home": "PIT",
   "away": "NJD",
   "home_name": "Pittsburgh Penguins",
@@ -46,7 +46,7 @@
  {
   "game_id": 2026020468,
   "start_utc": "2026-12-05T20:30:00Z",
-  "game_state": "LIVE",
+  "game_state": "FINAL",
   "home": "CGY",
   "away": "WSH",
   "home_name": "Calgary Flames",

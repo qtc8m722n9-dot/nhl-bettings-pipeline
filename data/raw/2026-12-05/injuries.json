@@ -19,9 +19,9 @@
   "team_name": "Buffalo Sabres",
   "player": "Mattias Samuelsson",
   "position": "D",
-  "status": "Out",
-  "detail": "Samuelsson (lower body) won't play Friday versus the Canucks and is slated to miss at least one month, Mike Harrington of The Buffalo News reports.",
-  "date": "2026-12-05T01:34Z"
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-05T22:30Z"
  },
  {
   "team_name": "Buffalo Sabres",
@@ -500,8 +500,8 @@
   "player": "Dan Vladar",
   "position": "G",
   "status": "Injured Reserve",
-  "detail": "ir",
-  "date": "2026-12-05T22:16Z"
+  "detail": "Vladar (undisclosed) was placed on injured reserve Saturday, Jordan Hall of NBC Sports Philadelphia reports.",
+  "date": "2026-12-05T22:20Z"
  },
  {
   "team_name": "Philadelphia Flyers",
