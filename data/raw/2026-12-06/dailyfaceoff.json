@@ -1,0 +1,86 @@
+[
+ {
+  "side": "home",
+  "team_name": "Pittsburgh Penguins",
+  "goalie": "Sergei Murashov",
+  "status": "Confirmed",
+  "updated": "2026-12-06T18:04:06.922Z"
+ },
+ {
+  "side": "away",
+  "team_name": "San Jose Sharks",
+  "goalie": "Yaroslav Askarov",
+  "status": "Confirmed",
+  "updated": "2026-12-06T17:52:23.664Z"
+ },
+ {
+  "side": "home",
+  "team_name": "St Louis Blues",
+  "goalie": "Jordan Binnington",
+  "status": "Confirmed",
+  "updated": "2026-12-06T20:59:54.933Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Nashville Predators",
+  "goalie": "Justus Annunen",
+  "status": "Confirmed",
+  "updated": "2026-12-06T21:33:31.428Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Montreal Canadiens",
+  "goalie": "Jakub Dobes",
+  "status": "Confirmed",
+  "updated": "2026-12-06T16:10:39.705Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Ottawa Senators",
+  "goalie": "Samuel Ersson",
+  "status": "Likely",
+  "updated": "2026-12-06T15:46:52.618Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Chicago Blackhawks",
+  "goalie": "Spencer Knight",
+  "status": "Likely",
+  "updated": "2026-12-06T15:17:35.362Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Edmonton Oilers",
+  "goalie": "Devon Levi",
+  "status": "Confirmed",
+  "updated": "2026-12-06T17:46:24.364Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Anaheim Ducks",
+  "goalie": "Lukas Dostal",
+  "status": "Unconfirmed",
+  "updated": "2026-12-06"
+ },
+ {
+  "side": "away",
+  "team_name": "Winnipeg Jets",
+  "goalie": "Stuart Skinner",
+  "status": "Unconfirmed",
+  "updated": "2026-12-06"
+ },
+ {
+  "side": "home",
+  "team_name": "Seattle Kraken",
+  "goalie": "Joey Daccord",
+  "status": "Unconfirmed",
+  "updated": "2026-12-06"
+ },
+ {
+  "side": "away",
+  "team_name": "Buffalo Sabres",
+  "goalie": "Ukko-Pekka Luukkonen",
+  "status": "Unconfirmed",
+  "updated": "2026-12-06"
+ }
+]
