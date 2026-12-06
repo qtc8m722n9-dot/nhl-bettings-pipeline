@@ -209,14 +209,6 @@
  },
  {
   "team_name": "Detroit Red Wings",
-  "player": "Simon Edvinsson",
-  "position": "D",
-  "status": "Injured Reserve",
-  "detail": "Edvinsson (not injury related) won't make his season debut Saturday versus Boston, per the NHL media site.",
-  "date": "2026-12-05T17:56Z"
- },
- {
-  "team_name": "Detroit Red Wings",
   "player": "Mason Appleton",
   "position": "C",
   "status": "Injured Reserve",
@@ -516,8 +508,8 @@
   "player": "Warren Foegele",
   "position": "LW",
   "status": "Out",
-  "detail": "out",
-  "date": "2026-12-06T03:14Z"
+  "detail": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday.",
+  "date": "2026-12-06T22:16Z"
  },
  {
   "team_name": "Ottawa Senators",

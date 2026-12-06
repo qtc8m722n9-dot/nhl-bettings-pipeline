@@ -2,7 +2,7 @@
  {
   "game_id": 2026020476,
   "start_utc": "2026-12-06T20:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "CRIT",
   "home": "PIT",
   "away": "SJS",
   "home_name": "Pittsburgh Penguins",
@@ -13,7 +13,7 @@
  {
   "game_id": 2026020477,
   "start_utc": "2026-12-06T22:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "STL",
   "away": "NSH",
   "home_name": "St. Louis Blues",
