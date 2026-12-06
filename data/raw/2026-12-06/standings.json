@@ -266,6 +266,20 @@
   "l10_otl": 1
  },
  {
+  "team": "SJS",
+  "name": "San Jose Sharks",
+  "gp": 33,
+  "w": 13,
+  "l": 17,
+  "otl": 3,
+  "pts": 29,
+  "gf": 88,
+  "ga": 128,
+  "l10_w": 3,
+  "l10_l": 6,
+  "l10_otl": 1
+ },
+ {
   "team": "WSH",
   "name": "Washington Capitals",
   "gp": 27,
@@ -306,20 +320,6 @@
   "l10_w": 3,
   "l10_l": 6,
   "l10_otl": 1
- },
- {
-  "team": "SJS",
-  "name": "San Jose Sharks",
-  "gp": 32,
-  "w": 13,
-  "l": 17,
-  "otl": 2,
-  "pts": 28,
-  "gf": 86,
-  "ga": 125,
-  "l10_w": 4,
-  "l10_l": 6,
-  "l10_otl": 0
  },
  {
   "team": "TOR",
@@ -406,6 +406,20 @@
   "l10_otl": 1
  },
  {
+  "team": "PIT",
+  "name": "Pittsburgh Penguins",
+  "gp": 30,
+  "w": 11,
+  "l": 17,
+  "otl": 2,
+  "pts": 24,
+  "gf": 92,
+  "ga": 108,
+  "l10_w": 4,
+  "l10_l": 6,
+  "l10_otl": 0
+ },
+ {
   "team": "DET",
   "name": "Detroit Red Wings",
   "gp": 29,
@@ -415,20 +429,6 @@
   "pts": 23,
   "gf": 73,
   "ga": 88,
-  "l10_w": 3,
-  "l10_l": 7,
-  "l10_otl": 0
- },
- {
-  "team": "PIT",
-  "name": "Pittsburgh Penguins",
-  "gp": 29,
-  "w": 10,
-  "l": 17,
-  "otl": 2,
-  "pts": 22,
-  "gf": 89,
-  "ga": 106,
   "l10_w": 3,
   "l10_l": 7,
   "l10_otl": 0

@@ -2,7 +2,7 @@
  {
   "game_id": 2026020476,
   "start_utc": "2026-12-06T20:00:00Z",
-  "game_state": "CRIT",
+  "game_state": "OFF",
   "home": "PIT",
   "away": "SJS",
   "home_name": "Pittsburgh Penguins",
@@ -24,7 +24,7 @@
  {
   "game_id": 2026020478,
   "start_utc": "2026-12-07T00:00:00Z",
-  "game_state": "FUT",
+  "game_state": "PRE",
   "home": "MTL",
   "away": "OTT",
   "home_name": "Montr\u00e9al Canadiens",
@@ -35,7 +35,7 @@
  {
   "game_id": 2026020479,
   "start_utc": "2026-12-07T00:00:00Z",
-  "game_state": "FUT",
+  "game_state": "PRE",
   "home": "CHI",
   "away": "EDM",
   "home_name": "Chicago Blackhawks",
