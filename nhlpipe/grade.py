@@ -20,6 +20,7 @@ Settlement rules (paper, flat 1 unit per pick / parlay / entry):
   2-pick entries both hit -> +2 (3x payout); any miss -> -1; any void leg ->
                  whole entry refunded (both apps refund a 2-pick that loses a leg)
   postponed / cancelled game -> void
+  game already in play at the lock's odds snapshot -> void, no CLV (in-play price; since 2026-12-07)
   Kalshi exception (since 2026-11-03): Kalshi never voids; a DNP / postponed bet settles at the
                  last fair price, graded as result 'fair' at the Kalshi mid at listed start
 CLV per pick:
@@ -229,6 +230,27 @@ def pp_goblins(cands: pd.DataFrame) -> set[str]:
     return set(pp.loc[sides < 2, "cand_id"])
 
 
+INPLAY_DETAIL = "locked after puck drop (in-play price); void"
+
+
+def inplay_games(day: date, picks: pd.DataFrame) -> set[str]:
+    """Games already in play at the pick-lock odds snapshot (commence time <= snapshot time).
+
+    Picks on them were priced off live in-game lines: not a pre-game bet, graded void with no CLV.
+    Happens when GitHub runs the lock hours late (12-04 SJS@NYI, 12-06 NSH@STL); the lock now drops
+    those games (run_picks.pregame_odds), this catches picks locked before that fix (2026-12-07).
+    """
+    if picks.empty or "odds_snapshot" not in picks:
+        return set()
+    snap = str(picks["odds_snapshot"].dropna().iloc[0]).split(".")[0].zfill(4) if picks["odds_snapshot"].notna().any() else ""
+    f = DATA / "odds" / day.isoformat() / snap / "odds_long.csv"
+    if not snap or not f.exists():
+        return set()
+    o = pd.read_csv(f, usecols=["snapshot_et", "commence_utc", "home", "away"])
+    live = pd.to_datetime(o["commence_utc"], utc=True) <= pd.to_datetime(o["snapshot_et"], utc=True)
+    return set((o["away"] + "@" + o["home"])[live])
+
+
 def _prod(xs):
     out = 1.0
     for x in xs:
@@ -253,8 +275,11 @@ def grade_day(day: date, backfill: bool = True) -> pd.DataFrame | None:
     cp = DATA / "closing" / f"{day.isoformat()}.csv"
     close = pd.read_csv(cp).set_index("cand_id") if cp.exists() else pd.DataFrame()
     goblins = pp_goblins(cands)
+    inplay = inplay_games(day, picks)
 
     def gl(c: dict) -> tuple[str, str]:
+        if c.get("game_key") in inplay:
+            return "void", INPLAY_DETAIL
         return ("void", GOBLIN_DETAIL) if c.get("cand_id") in goblins else grade_leg(c, res)
 
     def cl(cid: str, col: str):
@@ -321,12 +346,12 @@ def grade_day(day: date, backfill: bool = True) -> pd.DataFrame | None:
                 rec["kalshi_clv"] = None if rec["close_mid"] is None or price is None else rec["close_mid"] - price
                 # Kalshi never voids: a player who doesn't play, or a game cancelled/postponed >48h,
                 # settles at Kalshi's "last fair price". Proxy: the Kalshi mid at listed start.
-                if result == "void" and rec["close_mid"] is not None and cost:
+                if result == "void" and rec["close_mid"] is not None and cost and rec["detail"] != INPLAY_DETAIL:
                     result = "fair"
                     profit = stake * (rec["close_mid"] / cost - 1)
                     rec["detail"] = f"{rec['detail']}; Kalshi settles at last fair price ~{rec['close_mid']:.2f}"
         rec["result"], rec["profit"] = result, profit
-        if GOBLIN_DETAIL in str(rec.get("detail")):
+        if GOBLIN_DETAIL in str(rec.get("detail")) or (rec["bucket"] == "single" and rec["detail"] == INPLAY_DETAIL):
             rec["fair_clv"] = rec["kalshi_clv"] = None  # the price paid was never real: no CLV
         fc, kc = rec.get("fair_clv"), rec.get("kalshi_clv")
         # tolerance: a Kalshi mid equal to the price can come out as +3e-17 and count as beating the close

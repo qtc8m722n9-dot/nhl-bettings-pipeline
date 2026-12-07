@@ -152,8 +152,12 @@ def picks(day: date, slate: pd.DataFrame, odds: pd.DataFrame, refresh_data: bool
     hist = hist[hist["gameDate"] < day.isoformat()]
     games = [g for s in dict.fromkeys(seasons) for g in pull.schedule(s, refresh=refresh_data)]
     tonight = [g for g in games if g["date"] == day.isoformat()]
-    started = set(slate.loc[~slate["game_state"].isin(["FUT", "PRE"]), "game_id"]) if "game_id" in slate else set()
-    tonight = [g for g in tonight if g["game_id"] not in started]
+    # Keep only games the slate lists as not started. run_picks passes a slate already filtered to
+    # FUT/PRE, so "drop the non-FUT/PRE rows" removed nothing and started games slipped through
+    # (bug fixed 2026-12-07; e.g. SJS@NYI picked in play on 12-04).
+    if "game_id" in slate:
+        pregame = set(slate.loc[slate["game_state"].isin(["FUT", "PRE"]), "game_id"])
+        tonight = [g for g in tonight if g["game_id"] in pregame]
     o = sog_offers(odds)
     if o.empty or not tonight:
         return pd.DataFrame(), pd.DataFrame()

@@ -32,6 +32,26 @@ def _latest_odds_dir(day: date) -> Path | None:
     return snaps[-1] if snaps else None
 
 
+def pregame_odds(odds: pd.DataFrame, slate: pd.DataFrame) -> pd.DataFrame:
+    """Drop odds rows for games already in play at the snapshot (in-play prices leak the game state).
+
+    Keeps a row only if its game is in the (FUT/PRE-filtered) slate AND its commence time is after the
+    snapshot. Bug fixed 2026-12-07 (weekly flaw review): when GitHub ran the lock late (12-04 19:16,
+    12-06 17:28 ET) pick'em props (B0/M5/tickets) and M6/M7 SOG props were picked off live in-game
+    prices for games that had already started; only the Kalshi game markets were filtered by the slate.
+    """
+    if odds.empty or "commence_utc" not in odds:
+        return odds
+    snap = pd.to_datetime(odds["snapshot_et"], utc=True)
+    started = pd.to_datetime(odds["commence_utc"], utc=True) <= snap
+    ok_games = set(slate["away"] + "@" + slate["home"])
+    in_slate = (odds["away"] + "@" + odds["home"]).isin(ok_games)
+    dropped = sorted(set((odds["away"] + "@" + odds["home"])[started | ~in_slate]))
+    if dropped:
+        print(f"odds: dropping games already started / not on tonight's pre-game slate: {dropped}")
+    return odds[~started & in_slate].copy()
+
+
 def backup_games(slate: pd.DataFrame, mp_goalies: pd.DataFrame) -> set[str]:
     """Games where a team starts someone other than its #1 goalie (most ice time)."""
     g = mp_goalies[mp_goalies["situation"] == "all"]
@@ -67,6 +87,7 @@ def run(day: date, force: bool = False) -> pd.DataFrame:
 
     # only games that haven't started
     slate = slate[slate["game_state"].isin(["FUT", "PRE"])].copy()
+    odds = pregame_odds(odds, slate)
     c = candidates.build(slate, odds, km, day)
     if c.empty:
         raise SystemExit("No candidates (no odds for tonight's games?)")

@@ -1,6 +1,6 @@
 # Status and next steps (read this first in a new session)
 
-Last updated: 2026-11-30. Paper bets only. Owner: Evan (Montreal, Quebec).
+Last updated: 2026-12-07. Paper bets only. Owner: Evan (Montreal, Quebec).
 
 ## What runs by itself (GitHub Actions)
 | Workflow | When (ET) | Does |
@@ -82,6 +82,15 @@ Last updated: 2026-11-30. Paper bets only. Owner: Evan (Montreal, Quebec).
 - M6 on the shadow board (3,004 Pinnacle/consensus SOG overs, 10-30..11-29): blend LL 0.6896 vs fair 0.6816; weight on (blend - fair) +0.05 (95% -0.23, +0.33), so the blend (model weight 0.65) over-trusts the model; live says ~0. The blend also sits 2.3 pts under fair on overs while overs hit only 0.5 under fair (model under-projects shots; backtest Feb-Apr showed the same). Removing the bias with a rolling offset (prior days only) does not help (LL 0.6880 vs 0.6807). Proposal for Evan: cut M6's blend weight on the model or retire M6 as a bet and keep it only as an input to the combined model.
 - M3 on the shadow board (per game, home row): ML LL 0.6684 vs fair 0.6663 (n 215), puck line 0.6181 vs 0.6150 (n 140, weight on model -2.1, 95% -5.9/+1.7). No evidence M3 adds to Pinnacle live.
 - M8/M9 (H21) still short of 300 legs (130 / 61). M8 hits at its price (13.1% vs 13.0% breakeven) while stating 17.5%: selection on edge, no real edge so far. Odds API: ~37.8k credits left; none used.
+
+## Weekly flaw review 2026-12-07
+- Ops: GitHub's scheduled runs fell 5-8 h behind from 12-01 (weekday lock at 7:16 PM on 12-04, weekend locks at 5:28 PM on 12-05/12-06; no lock at all on 12-01 (9 games); nothing at all by 3:40 PM ET on 12-07). Games lost to late locks: 12-01 all 9, 12-05 5 of 12, 12-06 1 of 6. Needs an external trigger (Evan's decision); the review's own workflow dispatch was blocked.
+- Bug (leak): with a late lock, pick'em props (B0/M5/tickets) and M6/M7 SOG props were priced off live in-game lines for games already started (only Kalshi game markets were filtered by the slate; `shots2.live` got an already-filtered slate, so its "started" set was always empty). Hit 12-04 SJS@NYI (B0 1, M6 1, M7 3) and 12-06 NSH@STL (B0 1). Fix: `run_picks.pregame_odds` drops odds rows whose game started (commence <= snapshot) or isn't on the pre-game slate; `shots2.live` keeps only FUT/PRE games; `grade.inplay_games` voids legs on games in play at the lock (no CLV) and `shadow` drops them. 12-04 regraded (5 singles -> void), shadow 12-04 lost 202 in-play rows. Replaying 12-04 M6/M7 changes nothing else.
+- Settlement re-check 11-30..12-05: 149 player props + 34 game singles agree with the box scores; payouts correct. No pricing bugs.
+- M3 blend (proposal, not adopted): the spread blend (a 0.97 on fair + b 0.27 on model, sum 1.24) pushes every -1.5 price below fair. Live shadow board (258 -1.5 lines, 10-30..12-05): fair 36.2%, raw M3 36.4%, blend 33.0%, hit 36.8%. It learned 2025-26's "favourites under-cover" (-3.0 pts), which reversed in 2022-25 (G2 pooled +1.2, research/timing). 61 of 81 M3 bets and 27 of 34 M2 bets are the dog side; CLV -1.3. Weight on (model - fair) live: spread -1.9 (95% -4.4/+0.6), ML -0.03.
+- M6 blend vs Pinnacle (2,914 Pinnacle SOG overs): LL 0.6814 vs 0.6808; since 11-30 0.6778 vs 0.6782 (n 424). Still no evidence it adds.
+- M6 pick'em 50-60% band: 11 of 34 vs Pinnacle close 50.2% (z ~ -2.1, a post-hoc slice); CLV -1.0, no pricing fault found -> variance plus Underdog's margin.
+- Odds API: 50,364 credits left (12-06); research/timing used ~47k on 12-02. None used this review.
 
 ## Next steps (in order)
 1. Let the shadow board accumulate (every priced line graded nightly from 2026-11-04).
