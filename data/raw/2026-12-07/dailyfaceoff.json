@@ -1,0 +1,58 @@
+[
+ {
+  "side": "home",
+  "team_name": "New York Islanders",
+  "goalie": "Ilya Sorokin",
+  "status": "Confirmed",
+  "updated": "2026-12-07T16:06:35.194Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Colorado Avalanche",
+  "goalie": "Ilya Nabokov",
+  "status": "Confirmed",
+  "updated": "2026-12-07T16:03:56.456Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Tampa Bay Lightning",
+  "goalie": "Andrei Vasilevskiy",
+  "status": "Confirmed",
+  "updated": "2026-12-07T23:32:07.701Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Columbus Blue Jackets",
+  "goalie": "Jet Greaves",
+  "status": "Confirmed",
+  "updated": "2026-12-07T17:35:47.588Z"
+ },
+ {
+  "side": "home",
+  "team_name": "New York Rangers",
+  "goalie": "Joonas Korpisalo",
+  "status": "Confirmed",
+  "updated": "2026-12-07T17:05:33.077Z"
+ },
+ {
+  "side": "away",
+  "team_name": "New Jersey Devils",
+  "goalie": "Connor Hellebuyck",
+  "status": "Confirmed",
+  "updated": "2026-12-07T15:39:46.933Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Vancouver Canucks",
+  "goalie": "Leevi Merilainen",
+  "status": "Confirmed",
+  "updated": "2026-12-07T18:03:52.379Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Washington Capitals",
+  "goalie": "Logan Thompson",
+  "status": "Confirmed",
+  "updated": "2026-12-07T22:07:54.602Z"
+ }
+]
