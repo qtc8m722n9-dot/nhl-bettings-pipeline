@@ -1,142 +1,142 @@
 [
  {
   "side": "home",
-  "team_name": "Ottawa Senators",
-  "goalie": "Linus Ullmark",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "away",
-  "team_name": "Anaheim Ducks",
-  "goalie": "Lukas Dostal",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "home",
-  "team_name": "Florida Panthers",
-  "goalie": "Jacob Markstrom",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "away",
-  "team_name": "Boston Bruins",
-  "goalie": "Jeremy Swayman",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "home",
   "team_name": "Carolina Hurricanes",
-  "goalie": "Brandon Bussi",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "goalie": "Pyotr Kochetkov",
+  "status": "Confirmed",
+  "updated": "2026-12-08T21:47:44.258Z"
  },
  {
   "side": "away",
   "team_name": "New York Rangers",
   "goalie": "Dylan Garand",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "status": "Confirmed",
+  "updated": "2026-12-08T12:49:19.849Z"
  },
  {
   "side": "home",
   "team_name": "Montreal Canadiens",
   "goalie": "Jacob Fowler",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "status": "Confirmed",
+  "updated": "2026-12-08T15:58:20.338Z"
  },
  {
   "side": "away",
   "team_name": "Vegas Golden Knights",
-  "goalie": "Carter Hart",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "goalie": "Adin Hill",
+  "status": "Confirmed",
+  "updated": "2026-12-08T18:00:39.337Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Florida Panthers",
+  "goalie": "Jacob Markstrom",
+  "status": "Confirmed",
+  "updated": "2026-12-08T16:02:15.066Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Boston Bruins",
+  "goalie": "Jeremy Swayman",
+  "status": "Confirmed",
+  "updated": "2026-12-08T16:45:10.851Z"
  },
  {
   "side": "home",
   "team_name": "Winnipeg Jets",
-  "goalie": "Stuart Skinner",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "goalie": "Nico Daws",
+  "status": "Confirmed",
+  "updated": "2026-12-08T18:38:59.666Z"
  },
  {
   "side": "away",
   "team_name": "Philadelphia Flyers",
   "goalie": "Joseph Woll",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "status": "Confirmed",
+  "updated": "2026-12-08T16:25:47.646Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Ottawa Senators",
+  "goalie": "Linus Ullmark",
+  "status": "Confirmed",
+  "updated": "2026-12-08T16:26:31.039Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Anaheim Ducks",
+  "goalie": "Lukas Dostal",
+  "status": "Confirmed",
+  "updated": "2026-12-08T23:32:15.177Z"
  },
  {
   "side": "home",
   "team_name": "Pittsburgh Penguins",
-  "goalie": "Arturs Silovs",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "goalie": "Sergei Murashov",
+  "status": "Confirmed",
+  "updated": "2026-12-08T16:23:41.518Z"
  },
  {
   "side": "away",
   "team_name": "Chicago Blackhawks",
   "goalie": "Spencer Knight",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "home",
-  "team_name": "Calgary Flames",
-  "goalie": "Dustin Wolf",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "away",
-  "team_name": "Nashville Predators",
-  "goalie": "Juuse Saros",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "home",
-  "team_name": "Minnesota Wild",
-  "goalie": "Jesper Wallstedt",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
- },
- {
-  "side": "away",
-  "team_name": "Edmonton Oilers",
-  "goalie": "Devon Levi",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "status": "Confirmed",
+  "updated": "2026-12-09T00:04:12.404Z"
  },
  {
   "side": "home",
   "team_name": "St Louis Blues",
   "goalie": "Joel Hofer",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "status": "Confirmed",
+  "updated": "2026-12-08T17:08:38.988Z"
  },
  {
   "side": "away",
   "team_name": "Colorado Avalanche",
   "goalie": "Ilya Nabokov",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "status": "Confirmed",
+  "updated": "2026-12-09T00:27:37.013Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Calgary Flames",
+  "goalie": "Devin Cooley",
+  "status": "Confirmed",
+  "updated": "2026-12-08T17:12:11.015Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Nashville Predators",
+  "goalie": "Juuse Saros",
+  "status": "Confirmed",
+  "updated": "2026-12-09T00:33:15.924Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Minnesota Wild",
+  "goalie": "Jesper Wallstedt",
+  "status": "Confirmed",
+  "updated": "2026-12-08T17:01:20.679Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Edmonton Oilers",
+  "goalie": "Devon Levi",
+  "status": "Confirmed",
+  "updated": "2026-12-08T19:32:08.839Z"
  },
  {
   "side": "home",
   "team_name": "San Jose Sharks",
   "goalie": "Yaroslav Askarov",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "status": "Confirmed",
+  "updated": "2026-12-08T19:09:24.367Z"
  },
  {
   "side": "away",
   "team_name": "Seattle Kraken",
-  "goalie": "Joey Daccord",
-  "status": "Unconfirmed",
-  "updated": "2026-12-08"
+  "goalie": "Nikke Kokko",
+  "status": "Likely",
+  "updated": "2026-12-08T18:59:36.510Z"
  }
 ]
