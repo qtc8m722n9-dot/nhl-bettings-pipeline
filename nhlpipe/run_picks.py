@@ -132,49 +132,52 @@ def run(day: date, force: bool = False) -> pd.DataFrame:
     bgames = backup_games(slate, mp_g)
     now = datetime.now(ET).isoformat(timespec="seconds")
     frames = []
-    for name, fn in methods.METHODS.items():
-        if name in methods.RETIRED:
-            continue
-        res = fn(c, day, bgames) if name == "M2_goalie_news" else fn(c, day)
-        if res is None or res.empty:
-            continue
-        res = res.copy()
-        if name != "M5_pickem_entries":  # entries already are 2-pick parlays
-            res = pd.concat([res, methods.parlays(res)], ignore_index=True)
-        res["method"] = name
-        res["pick_no"] = range(1, len(res) + 1)
-        frames.append(res)
-    # M6 shots model v2 (pre-registered 2026-11-02): sportsbook + pick'em SOG props, own data refresh.
-    # Never allowed to block the other methods' lock.
-    try:
-        from .shots2 import live as shots_v2
-        pk6, cand6 = shots_v2.picks(day, slate, odds)
-        if len(pk6):
-            frames.append(pk6)
-        if len(cand6):
-            c = pd.concat([c, cand6[~cand6["cand_id"].isin(c["cand_id"])]], ignore_index=True)
-    except Exception as e:  # noqa: BLE001
-        import traceback
-        print(f"M6 shots v2 skipped: {type(e).__name__}: {e}")
-        traceback.print_exc()
-    # M8 / M9 goalscorer models (H21, pre-registered 2026-11-18): Kalshi "player scores" YES. Never blocks the lock.
-    try:
-        from . import scorer_live
-        pk8 = scorer_live.picks(day, slate, odds, c)
-        if len(pk8):
-            frames.append(pk8)
-    except Exception as e:  # noqa: BLE001
-        import traceback
-        print(f"M8/M9 goalscorers skipped: {type(e).__name__}: {e}")
-        traceback.print_exc()
-    # H22 six-leg ticket test (pre-registered 2026-11-19): leg quality vs ticket count. Never blocks the lock.
-    try:
-        from . import tickets
-        tk = tickets.picks(day, c)
-        if len(tk):
-            frames.append(tk)
-    except Exception as e:  # noqa: BLE001
-        print(f"tickets skipped: {type(e).__name__}: {e}")
+    if methods.ALL_RETIRED:
+        print("All old methods retired 2026-12-09: saving prices only, no picks.")
+    else:
+        for name, fn in methods.METHODS.items():
+            if name in methods.RETIRED:
+                continue
+            res = fn(c, day, bgames) if name == "M2_goalie_news" else fn(c, day)
+            if res is None or res.empty:
+                continue
+            res = res.copy()
+            if name != "M5_pickem_entries":  # entries already are 2-pick parlays
+                res = pd.concat([res, methods.parlays(res)], ignore_index=True)
+            res["method"] = name
+            res["pick_no"] = range(1, len(res) + 1)
+            frames.append(res)
+        # M6 shots model v2 (pre-registered 2026-11-02): sportsbook + pick'em SOG props, own data refresh.
+        # Never allowed to block the other methods' lock.
+        try:
+            from .shots2 import live as shots_v2
+            pk6, cand6 = shots_v2.picks(day, slate, odds)
+            if len(pk6):
+                frames.append(pk6)
+            if len(cand6):
+                c = pd.concat([c, cand6[~cand6["cand_id"].isin(c["cand_id"])]], ignore_index=True)
+        except Exception as e:  # noqa: BLE001
+            import traceback
+            print(f"M6 shots v2 skipped: {type(e).__name__}: {e}")
+            traceback.print_exc()
+        # M8 / M9 goalscorer models (H21, pre-registered 2026-11-18): Kalshi "player scores" YES. Never blocks the lock.
+        try:
+            from . import scorer_live
+            pk8 = scorer_live.picks(day, slate, odds, c)
+            if len(pk8):
+                frames.append(pk8)
+        except Exception as e:  # noqa: BLE001
+            import traceback
+            print(f"M8/M9 goalscorers skipped: {type(e).__name__}: {e}")
+            traceback.print_exc()
+        # H22 six-leg ticket test (pre-registered 2026-11-19): leg quality vs ticket count. Never blocks the lock.
+        try:
+            from . import tickets
+            tk = tickets.picks(day, c)
+            if len(tk):
+                frames.append(tk)
+        except Exception as e:  # noqa: BLE001
+            print(f"tickets skipped: {type(e).__name__}: {e}")
     picks = pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=PICK_COLS)
     picks["date"] = day.isoformat()
     picks["created_et"] = now

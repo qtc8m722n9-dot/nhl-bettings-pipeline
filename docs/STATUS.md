@@ -1,6 +1,23 @@
 # Status and next steps (read this first in a new session)
 
-Last updated: 2026-12-07. Paper bets only. Owner: Evan (Montreal, Quebec).
+Last updated: 2026-12-09. Paper bets only. Owner: Evan (Montreal, Quebec).
+
+## 2026-12-09: old models retired (Evan's decision) - READ FIRST
+- **No method makes picks any more** (B0, C1, M1-M9, T1-T2): `methods.ALL_RETIRED = True`. None showed an edge. Set it to False to resume.
+- **All collected data is kept.** Nothing in `data/` was deleted. The timing / four-season study lives on branch `research/timing` (do not delete it: its `data/timing/` and odds cache are not on main).
+- Still running, for future pattern checks: daily data pull, odds snapshot + candidate lines, results, shadow board, H1 (`data/hypotheses.md`).
+  The separate sportsbook SOG candidates built by M6 are no longer added; raw odds in `data/odds/` still hold those prices.
+- Stopped: method picks, pre-game closing snapshots (`closing.yml` schedule), `diagnostics`, `maker`. The weekly flaw review task is paused.
+- Sections below this one describe the old methods and are history.
+
+### Next idea (planned, not built; paper only): three-winner favourite parlays
+Rules: (1) favourite with >= 58% no-vig win chance; (2) skip if it played last night and the opponent did not; (3) skip if it starts a backup against a starter;
+(4) pay no more than ~2 points above fair. Close calls: better penalty edge (draws minus takes, vs the opponent's). Rank by win chance.
+6+ qualify: two exclusive 3-leg parlays (ranks 1,4,6 and 2,3,5). 3-5: one parlay of the top three. Fewer: no bet.
+Evidence (2022-26, Pinnacle 13:50 ET price + 1.67 pts Kalshi cost): every leg costs ~2.5%, so two 3-leg parlays have about -7.5% expected return;
+at least one hits ~46% of nights (403 nights with 6+ games). Skip rules: favourites they remove won 59% vs 65% priced (n 356, >= 58%), found in the same data
+(goalies only 2024-26), NOT confirmed on fresh games. Streaks, head-to-head, injuries, PP vs PK, shots: nothing beyond the odds (18 factors, none passes
+a multiple-testing correction; penalty edge is closest, p 0.009).
 
 ## What runs by itself (GitHub Actions)
 | Workflow | When (ET) | Does |

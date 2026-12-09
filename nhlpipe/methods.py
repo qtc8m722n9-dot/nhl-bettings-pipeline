@@ -230,6 +230,10 @@ def parlays(singles: pd.DataFrame) -> pd.DataFrame:
 
 RETIRED = {"M4_shots_model"}  # kept for history; no new picks from 2026-11-04
 
+# 2026-12-09 (Evan): stop testing every old method (B0, C1, M1-M9, T1-T2). No new picks; all collected data stays,
+# and prices / results keep being saved (candidates + data/shadow/) for pattern checks. Set False to resume.
+ALL_RETIRED = True
+
 METHODS = {
     "B0_random": b0_random,
     "C1_chalk": c1_chalk,

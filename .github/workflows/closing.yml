@@ -18,10 +18,8 @@ on:
     branches: [main]
     paths:
       - "nhlpipe/closing.py"
-  schedule:
-    - cron: "2,32 21-23 * * *"      # 6:00-8:00 PM ET slots
-    - cron: "2,32 0-3 * * *"        # 8:00-10:30 PM ET slots
-    - cron: "2,32 15-21 * * 0,6"    # Sat/Sun afternoon slots
+  # Schedule removed 2026-12-09: it only tracked the old models' picks, which are retired.
+  # Closing prices for the saved lines still come from the morning grading job (archive backfill).
 
 permissions:
   contents: write
