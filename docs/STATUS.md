@@ -7,7 +7,7 @@ Last updated: 2026-12-09. Paper bets only. Owner: Evan (Montreal, Quebec).
 - **All collected data is kept.** Nothing in `data/` was deleted. The timing / four-season study lives on branch `research/timing` (do not delete it: its `data/timing/` and odds cache are not on main).
 - Still running, for future pattern checks: daily data pull, odds snapshot + candidate lines, results, shadow board, H1 (`data/hypotheses.md`).
   The separate sportsbook SOG candidates built by M6 are no longer added; raw odds in `data/odds/` still hold those prices.
-- Stopped: method picks, pre-game closing snapshots (`closing.yml` schedule), `diagnostics`, `maker`. The weekly flaw review task is paused.
+- Stopped: method picks, pre-game closing snapshots (`closing.yml` schedule), `diagnostics`, `maker`. The weekly flaw review scheduled task is still ON (Evan to decide): nothing left for it to review.
 - Sections below this one describe the old methods and are history.
 
 ### Next idea (planned, not built; paper only): three-winner favourite parlays
