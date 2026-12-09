@@ -121,6 +121,14 @@
  },
  {
   "team_name": "Colorado Avalanche",
+  "player": "Josh Manson",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
+  "date": "2026-12-09T01:59Z"
+ },
+ {
+  "team_name": "Colorado Avalanche",
   "player": "Fedor Svechkov",
   "position": "C",
   "status": "Out",
@@ -150,14 +158,6 @@
   "status": "Injured Reserve",
   "detail": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
   "date": "2026-11-28T18:52Z"
- },
- {
-  "team_name": "Colorado Avalanche",
-  "player": "Josh Manson",
-  "position": "D",
-  "status": "Injured Reserve",
-  "detail": "ir",
-  "date": "2026-11-09T22:18Z"
  },
  {
   "team_name": "Dallas Stars",

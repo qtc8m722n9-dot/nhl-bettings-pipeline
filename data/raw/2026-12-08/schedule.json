@@ -2,7 +2,7 @@
  {
   "game_id": 2026020486,
   "start_utc": "2026-12-09T00:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "FINAL",
   "home": "MTL",
   "away": "VGK",
   "home_name": "Montr\u00e9al Canadiens",
@@ -13,7 +13,7 @@
  {
   "game_id": 2026020487,
   "start_utc": "2026-12-09T00:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "FINAL",
   "home": "OTT",
   "away": "ANA",
   "home_name": "Ottawa Senators",
@@ -24,7 +24,7 @@
  {
   "game_id": 2026020488,
   "start_utc": "2026-12-09T00:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "FINAL",
   "home": "FLA",
   "away": "BOS",
   "home_name": "Florida Panthers",
@@ -35,7 +35,7 @@
  {
   "game_id": 2026020490,
   "start_utc": "2026-12-09T00:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "FINAL",
   "home": "CAR",
   "away": "NYR",
   "home_name": "Carolina Hurricanes",
@@ -46,7 +46,7 @@
  {
   "game_id": 2026020492,
   "start_utc": "2026-12-09T00:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "FINAL",
   "home": "WPG",
   "away": "PHI",
   "home_name": "Winnipeg Jets",
@@ -68,7 +68,7 @@
  {
   "game_id": 2026020491,
   "start_utc": "2026-12-09T01:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "STL",
   "away": "COL",
   "home_name": "St. Louis Blues",
@@ -79,7 +79,7 @@
  {
   "game_id": 2026020493,
   "start_utc": "2026-12-09T01:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "CGY",
   "away": "NSH",
   "home_name": "Calgary Flames",
@@ -90,7 +90,7 @@
  {
   "game_id": 2026020494,
   "start_utc": "2026-12-09T01:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "MIN",
   "away": "EDM",
   "home_name": "Minnesota Wild",
@@ -101,7 +101,7 @@
  {
   "game_id": 2026020495,
   "start_utc": "2026-12-09T03:00:00Z",
-  "game_state": "FUT",
+  "game_state": "PRE",
   "home": "SJS",
   "away": "SEA",
   "home_name": "San Jose Sharks",

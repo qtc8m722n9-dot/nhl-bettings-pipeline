@@ -43,20 +43,6 @@
  },
  {
   "side": "home",
-  "team_name": "Winnipeg Jets",
-  "goalie": "Nico Daws",
-  "status": "Confirmed",
-  "updated": "2026-12-08T18:38:59.666Z"
- },
- {
-  "side": "away",
-  "team_name": "Philadelphia Flyers",
-  "goalie": "Joseph Woll",
-  "status": "Confirmed",
-  "updated": "2026-12-08T16:25:47.646Z"
- },
- {
-  "side": "home",
   "team_name": "Ottawa Senators",
   "goalie": "Linus Ullmark",
   "status": "Confirmed",
@@ -68,6 +54,20 @@
   "goalie": "Lukas Dostal",
   "status": "Confirmed",
   "updated": "2026-12-08T23:32:15.177Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Winnipeg Jets",
+  "goalie": "Nico Daws",
+  "status": "Confirmed",
+  "updated": "2026-12-08T18:38:59.666Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Philadelphia Flyers",
+  "goalie": "Joseph Woll",
+  "status": "Confirmed",
+  "updated": "2026-12-08T16:25:47.646Z"
  },
  {
   "side": "home",
@@ -136,7 +136,7 @@
   "side": "away",
   "team_name": "Seattle Kraken",
   "goalie": "Nikke Kokko",
-  "status": "Likely",
-  "updated": "2026-12-08T18:59:36.510Z"
+  "status": "Confirmed",
+  "updated": "2026-12-09T02:30:29.308Z"
  }
 ]
