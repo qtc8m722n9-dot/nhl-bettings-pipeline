@@ -1,0 +1,136 @@
+cand_id,game_key,close_bid,close_ask,close_mid,kalshi_close_source,kalshi_close_min_before,close_fair,close_fair_source,fair_close_from,fair_close_snapshot,fair_close_min_before
+kalshi|COL@STL|team_total|STL|3.5|yes,COL@STL,0.4,0.41,0.405,candle,1.0,,,,,
+kalshi|CHI@PIT|team_total|CHI|2.5|no,CHI@PIT,0.49,0.52,0.505,candle,0.0,,,,,
+kalshi|EDM@MIN|team_total|MIN|4.5|no,EDM@MIN,0.75,0.77,0.76,candle,1.0,,,,,
+kalshi|PHI@WPG|team_total|WPG|4.5|no,PHI@WPG,0.76,0.78,0.77,candle,1.0,,,,,
+kalshi|NYR@CAR|team_total|NYR|3.5|no,NYR@CAR,0.79,0.81,0.8,candle,0.0,,,,,
+kalshi|SEA@SJS|team_total|SEA|1.5|yes,SEA@SJS,0.81,0.82,0.815,candle,0.0,,,,,
+kalshi|VGK@MTL|team_total|VGK|1.5|yes,VGK@MTL,0.82,0.83,0.825,candle,0.0,,,,,
+kalshi|COL@STL|team_total|STL|1.5|yes,COL@STL,0.81,0.83,0.8200000000000001,candle,0.0,,,,,
+kalshi|BOS@FLA|team_total|FLA|1.5|yes,BOS@FLA,0.83,0.86,0.845,candle,0.0,,,,,
+kalshi|ANA@OTT|ml|OTT|nan|no,ANA@OTT,0.36,0.37,0.365,candle,0.0,0.3836278385160802,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|ml|ANA|nan|yes,ANA@OTT,0.36,0.37,0.365,candle,0.0,0.38362783851608023,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|spread|OTT|1.5|yes,ANA@OTT,0.41,0.42,0.415,candle,0.0,0.39672731920977156,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+underdog|ANA@OTT|player_points|troy terry|0.5|yes,ANA@OTT,,,,,,0.4125727301166773,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|p1_total||1.5|no,ANA@OTT,0.42,0.44,0.43,candle,0.0,0.4334964469537579,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|total||6.5|yes,ANA@OTT,0.5,0.51,0.505,candle,0.0,0.4928329857712016,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|total||6.5|no,ANA@OTT,0.49,0.5,0.495,candle,0.0,0.5071670142287984,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|p1_total||1.5|yes,ANA@OTT,0.56,0.58,0.5700000000000001,candle,0.0,0.5665035530462421,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|spread|OTT|1.5|no,ANA@OTT,0.58,0.59,0.585,candle,0.0,0.6032726807902284,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|ml|ANA|nan|no,ANA@OTT,0.63,0.64,0.635,candle,0.0,0.6163721614839197,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|ml|OTT|nan|yes,ANA@OTT,0.63,0.64,0.635,candle,0.0,0.6163721614839198,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|ANA@OTT|spread|ANA|1.5|no,ANA@OTT,0.79,0.8,0.795,candle,0.0,,,none,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|total||7.5|yes,BOS@FLA,0.25,0.27,0.26,candle,0.0,,,none,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|spread|FLA|1.5|yes,BOS@FLA,0.33,0.34,0.335,candle,0.0,0.32218599843153994,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|ml|FLA|nan|no,BOS@FLA,0.43,0.44,0.435,candle,0.0,0.45228140240920167,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|ml|BOS|nan|yes,BOS@FLA,0.43,0.44,0.435,candle,0.0,0.4522814024092017,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|total||5.5|no,BOS@FLA,0.42,0.43,0.425,candle,0.0,,,none,2026-12-08T23:55:36Z,4.4
+underdog|BOS@FLA|player_sog|aleksander barkov|1.5|no,BOS@FLA,,,,,,0.38603772674391323,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|p1_total||1.5|no,BOS@FLA,0.45,0.46,0.455,candle,0.0,0.45662672026341644,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|p1_total||1.5|yes,BOS@FLA,0.54,0.55,0.545,candle,0.0,0.5433732797365836,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|total||5.5|yes,BOS@FLA,0.57,0.58,0.575,candle,0.0,,,none,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|ml|BOS|nan|no,BOS@FLA,0.56,0.57,0.565,candle,0.0,0.5477185975907983,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|ml|FLA|nan|yes,BOS@FLA,0.56,0.57,0.565,candle,0.0,0.5477185975907983,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|BOS@FLA|spread|FLA|1.5|no,BOS@FLA,0.66,0.67,0.665,candle,0.0,0.6778140015684601,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|CHI@PIT|ml|CHI|nan|yes,CHI@PIT,0.3,0.31,0.305,candle,0.0,0.3077128413512418,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|ml|PIT|nan|no,CHI@PIT,0.3,0.31,0.305,candle,0.0,0.30771284135124155,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|spread|PIT|1.5|yes,CHI@PIT,0.46,0.47,0.46499999999999997,candle,0.0,0.4523080498185013,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|p1_total||1.5|no,CHI@PIT,0.42,0.44,0.43,candle,1.0,0.4315864250493212,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|total||6.5|yes,CHI@PIT,0.48,0.49,0.485,candle,0.0,0.4869054640021153,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+underdog|CHI@PIT|player_sog|bryan rust|2.5|no,CHI@PIT,,,,,,0.5189908730106136,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|total||6.5|no,CHI@PIT,0.51,0.52,0.515,candle,0.0,0.5130945359978847,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|p1_total||1.5|yes,CHI@PIT,0.56,0.58,0.5700000000000001,candle,1.0,0.5684135749506788,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|spread|PIT|1.5|no,CHI@PIT,0.53,0.54,0.535,candle,0.0,0.5476919501814987,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+underdog|CHI@PIT|player_sog|roman kantserov|2.5|no,CHI@PIT,,,,,,,,none,2026-12-09T00:25:36Z,4.4
+underdog|CHI@PIT|player_sog|anton frondell|2.5|no,CHI@PIT,,,,,,,,none,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|ml|CHI|nan|no,CHI@PIT,0.69,0.7,0.695,candle,0.0,0.6922871586487582,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|ml|PIT|nan|yes,CHI@PIT,0.69,0.7,0.695,candle,0.0,0.6922871586487584,pinnacle,archive,2026-12-09T00:25:36Z,4.4
+underdog|CHI@PIT|player_sog|sam rinzel|2.5|no,CHI@PIT,,,,,,,,none,2026-12-09T00:25:36Z,4.4
+kalshi|CHI@PIT|spread|CHI|1.5|no,CHI@PIT,0.83,0.84,0.835,candle,0.0,,,none,2026-12-09T00:25:36Z,4.4
+kalshi|COL@STL|spread|STL|1.5|yes,COL@STL,0.29,0.3,0.295,candle,0.0,0.288656429931425,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|spread|COL|1.5|yes,COL@STL,0.29,0.31,0.3,candle,0.0,0.2841803961237006,consensus,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|p1_total||1.5|no,COL@STL,0.45,0.46,0.455,candle,0.0,0.4630966902018142,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|total||6.5|yes,COL@STL,0.47,0.48,0.475,candle,0.0,0.4880526031918223,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|ml|COL|nan|no,COL@STL,0.48,0.49,0.485,candle,0.0,0.5059944849030387,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|ml|STL|nan|yes,COL@STL,0.48,0.49,0.485,candle,0.0,0.505994484903039,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|ml|STL|nan|no,COL@STL,0.51,0.52,0.515,candle,0.0,0.494005515096961,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+underdog|COL@STL|player_sog|brent burns|1.5|no,COL@STL,,,,,,0.5334519735443304,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+underdog|COL@STL|player_sog|jimmy snuggerud|2.5|no,COL@STL,,,,,,0.48324616101940954,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|ml|COL|nan|yes,COL@STL,0.51,0.52,0.515,candle,0.0,0.4940055150969613,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|total||6.5|no,COL@STL,0.52,0.53,0.525,candle,0.0,0.5119473968081777,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|p1_total||1.5|yes,COL@STL,0.54,0.55,0.545,candle,0.0,0.5369033097981858,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|spread|COL|1.5|no,COL@STL,0.69,0.71,0.7,candle,0.0,0.7158196038762994,consensus,archive,2026-12-09T00:55:36Z,4.4
+kalshi|COL@STL|spread|STL|1.5|no,COL@STL,0.7,0.71,0.705,candle,0.0,0.7113435700685751,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|spread|MIN|1.5|yes,EDM@MIN,0.36,0.37,0.365,candle,0.0,0.3569975337913235,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|ml|MIN|nan|no,EDM@MIN,0.4,0.41,0.405,candle,0.0,0.40331265478413014,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|ml|EDM|nan|yes,EDM@MIN,0.41,0.42,0.415,candle,0.0,0.40331265478413014,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|total||5.5|no,EDM@MIN,0.46,0.47,0.46499999999999997,candle,0.0,0.4619678911597501,consensus,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|p1_total||1.5|no,EDM@MIN,0.47,0.48,0.475,candle,0.0,0.4777070595892635,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|p1_total||1.5|yes,EDM@MIN,0.52,0.53,0.525,candle,0.0,0.5222929404107365,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|total||5.5|yes,EDM@MIN,0.53,0.54,0.535,candle,0.0,0.5380321088402499,consensus,archive,2026-12-09T00:55:36Z,4.4
+underdog|EDM@MIN|player_sog|kirill kaprizov|3.5|no,EDM@MIN,,,,,,0.6020824329411065,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|ml|MIN|nan|yes,EDM@MIN,0.59,0.6,0.595,candle,0.0,0.5966873452158699,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|ml|EDM|nan|no,EDM@MIN,0.58,0.59,0.585,candle,0.0,0.5966873452158699,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|spread|MIN|1.5|no,EDM@MIN,0.63,0.64,0.635,candle,0.0,0.6430024662086765,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|EDM@MIN|total||8.5|no,EDM@MIN,0.83,0.84,0.835,candle,0.0,,,none,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|spread|NSH|1.5|yes,NSH@CGY,0.35,0.36,0.355,candle,0.0,0.3563146449505353,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|ml|NSH|nan|no,NSH@CGY,0.41,0.42,0.415,candle,0.0,0.4134445529041255,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|ml|CGY|nan|yes,NSH@CGY,0.41,0.42,0.415,candle,0.0,0.41344455290412585,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|total||5.5|no,NSH@CGY,0.42,0.43,0.425,candle,0.0,,,none,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|p1_total||1.5|no,NSH@CGY,0.45,0.46,0.455,candle,0.0,0.44526003056317853,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+underdog|NSH@CGY|player_sog|roman josi|2.5|no,NSH@CGY,,,,,,0.5,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|p1_total||1.5|yes,NSH@CGY,0.54,0.55,0.545,candle,0.0,0.5547399694368215,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|total||5.5|yes,NSH@CGY,0.57,0.58,0.575,candle,0.0,,,none,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|ml|NSH|nan|yes,NSH@CGY,0.58,0.59,0.585,candle,0.0,0.5865554470958745,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|ml|CGY|nan|no,NSH@CGY,0.58,0.59,0.585,candle,0.0,0.5865554470958741,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|spread|NSH|1.5|no,NSH@CGY,0.64,0.65,0.645,candle,0.0,0.6436853550494648,pinnacle,archive,2026-12-09T00:55:36Z,4.4
+kalshi|NSH@CGY|spread|NSH|2.5|no,NSH@CGY,0.76,0.77,0.765,candle,0.0,,,none,2026-12-09T00:55:36Z,4.4
+kalshi|NYR@CAR|ml|NYR|nan|yes,NYR@CAR,0.2,0.21,0.20500000000000002,candle,0.0,0.2009218974202797,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|ml|CAR|nan|no,NYR@CAR,0.2,0.21,0.20500000000000002,candle,0.0,0.20092189742027966,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|total||6.5|yes,NYR@CAR,0.47,0.48,0.475,candle,0.0,0.48566116403207604,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|spread|CAR|1.5|no,NYR@CAR,0.4,0.41,0.405,candle,0.0,0.41752093615936037,consensus,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|p1_total||1.5|no,NYR@CAR,0.43,0.44,0.435,candle,0.0,0.4493413753265323,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|spread|CAR|1.5|yes,NYR@CAR,0.59,0.6,0.595,candle,0.0,0.5824790638406396,consensus,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|p1_total||1.5|yes,NYR@CAR,0.56,0.57,0.565,candle,0.0,0.5506586246734677,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|total||6.5|no,NYR@CAR,0.52,0.53,0.525,candle,0.0,0.514338835967924,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+underdog|NYR@CAR|player_points|jaccob slavin|0.5|no,NYR@CAR,,,,,,0.7001453644967454,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|ml|NYR|nan|no,NYR@CAR,0.79,0.8,0.795,candle,0.0,0.7990781025797203,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|NYR@CAR|ml|CAR|nan|yes,NYR@CAR,0.79,0.8,0.795,candle,0.0,0.7990781025797203,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|spread|WPG|1.5|yes,PHI@WPG,0.31,0.33,0.32,candle,0.0,0.3144053966909199,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|ml|WPG|nan|no,PHI@WPG,0.47,0.48,0.475,candle,0.0,0.4728252038726608,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|ml|PHI|nan|yes,PHI@WPG,0.47,0.48,0.475,candle,0.0,0.4728252038726608,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|total||5.5|no,PHI@WPG,0.45,0.46,0.455,candle,0.0,0.4684838584403501,consensus,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|p1_total||1.5|no,PHI@WPG,0.47,0.49,0.48,candle,0.0,0.48822672635514286,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|p1_total||1.5|yes,PHI@WPG,0.51,0.53,0.52,candle,0.0,0.5117732736448571,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|total||5.5|yes,PHI@WPG,0.54,0.55,0.545,candle,0.0,0.5315161415596499,consensus,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|ml|PHI|nan|no,PHI@WPG,0.52,0.53,0.525,candle,0.0,0.5271747961273392,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|ml|WPG|nan|yes,PHI@WPG,0.52,0.53,0.525,candle,0.0,0.5271747961273392,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+underdog|PHI@WPG|player_points|josh morrissey|0.5|yes,PHI@WPG,,,,,,0.5112040114787568,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|PHI@WPG|spread|WPG|1.5|no,PHI@WPG,0.67,0.69,0.6799999999999999,candle,0.0,0.6855946033090801,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|SEA@SJS|spread|SJS|1.5|yes,SEA@SJS,0.36,0.37,0.365,candle,0.0,0.35570658590332277,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+underdog|SEA@SJS|player_sog|kaapo kakko|1.5|no,SEA@SJS,,,,,,0.49103764278916706,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|p1_total||1.5|no,SEA@SJS,0.39,0.41,0.4,candle,0.0,0.41958686166777737,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|ml|SJS|nan|no,SEA@SJS,0.4,0.41,0.405,candle,0.0,0.41001046374424754,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|ml|SEA|nan|yes,SEA@SJS,0.41,0.42,0.415,candle,0.0,0.4100104637442476,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+underdog|SEA@SJS|player_sog|alexander wennberg|1.5|yes,SEA@SJS,,,,,,,,none,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|total||6.5|yes,SEA@SJS,0.51,0.52,0.515,candle,0.0,0.5237191505149642,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|total||6.5|no,SEA@SJS,0.48,0.49,0.485,candle,0.0,0.4762808494850358,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|ml|SEA|nan|no,SEA@SJS,0.58,0.59,0.585,candle,0.0,0.5899895362557523,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|ml|SJS|nan|yes,SEA@SJS,0.59,0.6,0.595,candle,0.0,0.5899895362557525,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|p1_total||1.5|yes,SEA@SJS,0.59,0.61,0.6,candle,0.0,0.5804131383322226,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+underdog|SEA@SJS|player_sog|matty beniers|2.5|no,SEA@SJS,,,,,,,,none,2026-12-09T02:55:36Z,4.4
+underdog|SEA@SJS|player_sog|tyler toffoli|2.5|no,SEA@SJS,,,,,,0.6237037013827849,consensus,archive,2026-12-09T02:55:36Z,4.4
+kalshi|SEA@SJS|spread|SJS|1.5|no,SEA@SJS,0.63,0.64,0.635,candle,0.0,0.6442934140966772,pinnacle,archive,2026-12-09T02:55:36Z,4.4
+kalshi|VGK@MTL|spread|MTL|1.5|yes,VGK@MTL,0.28,0.29,0.28500000000000003,candle,0.0,,,none,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|spread|VGK|1.5|yes,VGK@MTL,0.29,0.3,0.295,candle,0.0,0.2831929152167815,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+underdog|VGK@MTL|player_sog|cole caufield|2.5|no,VGK@MTL,,,,,,0.4249270924465328,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|total||6.5|yes,VGK@MTL,0.44,0.45,0.445,candle,0.0,0.4429311364327694,consensus,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|p1_total||1.5|no,VGK@MTL,0.45,0.47,0.45999999999999996,candle,0.0,0.4556086673083062,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|ml|MTL|nan|yes,VGK@MTL,0.49,0.5,0.495,candle,0.0,0.49518666681443513,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|ml|VGK|nan|no,VGK@MTL,0.49,0.5,0.495,candle,0.0,0.495186666814435,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|ml|VGK|nan|yes,VGK@MTL,0.5,0.51,0.505,candle,0.0,0.504813333185565,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|ml|MTL|nan|no,VGK@MTL,0.5,0.51,0.505,candle,0.0,0.5048133331855649,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|total||6.5|no,VGK@MTL,0.55,0.56,0.555,candle,0.0,0.5570688635672306,consensus,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|p1_total||1.5|yes,VGK@MTL,0.53,0.55,0.54,candle,0.0,0.5443913326916938,pinnacle,archive,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|spread|MTL|1.5|no,VGK@MTL,0.71,0.72,0.715,candle,0.0,,,none,2026-12-08T23:55:36Z,4.4
+kalshi|VGK@MTL|spread|VGK|1.5|no,VGK@MTL,0.7,0.71,0.705,candle,0.0,0.7168070847832184,pinnacle,archive,2026-12-08T23:55:36Z,4.4
