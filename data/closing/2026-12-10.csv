@@ -1,0 +1,295 @@
+cand_id,game_key,close_bid,close_ask,close_mid,kalshi_close_source,kalshi_close_min_before,close_fair,close_fair_source,fair_close_from,fair_close_snapshot,fair_close_min_before
+kalshi|ANA@MTL|spread|MTL|1.5|yes,ANA@MTL,0.43,0.44,0.435,candle,0.0,0.4091077652835145,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|ml|MTL|nan|no,ANA@MTL,0.36,0.37,0.365,candle,0.0,0.36580991271108865,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|ml|ANA|nan|yes,ANA@MTL,0.37,0.38,0.375,candle,0.0,0.3658099127110889,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|p1_total||1.5|no,ANA@MTL,0.38,0.4,0.39,candle,0.0,0.3950160223865957,consensus,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|leo carlsson|2.5|yes,ANA@MTL,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|total||6.5|no,ANA@MTL,0.42,0.43,0.425,candle,0.0,0.44616769185694705,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|mikael granlund|1.5|no,ANA@MTL,,,,,,0.41476890842855363,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|beckett sennecke|2.5|yes,ANA@MTL,,,,,,0.44331547946030064,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|cutter gauthier|3.5|yes,ANA@MTL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|cutter gauthier|3.5|no,ANA@MTL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|total||6.5|yes,ANA@MTL,0.57,0.58,0.575,candle,0.0,0.553832308143053,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|ANA@MTL|player_sog|cutter gauthier|3.5|no,ANA@MTL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|ANA@MTL|player_sog|cutter gauthier|3.5|yes,ANA@MTL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|beckett sennecke|2.5|no,ANA@MTL,,,,,,0.5566845205396993,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|ml|ANA|nan|no,ANA@MTL,0.62,0.63,0.625,candle,0.0,0.634190087288911,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|p1_total||1.5|yes,ANA@MTL,0.6,0.62,0.61,candle,0.0,0.6049839776134043,consensus,archive,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|ml|MTL|nan|yes,ANA@MTL,0.63,0.64,0.635,candle,0.0,0.6341900872889114,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|mikael granlund|1.5|yes,ANA@MTL,,,,,,0.5852310915714464,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|ANA@MTL|player_sog|leo carlsson|2.5|no,ANA@MTL,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+kalshi|ANA@MTL|spread|MTL|1.5|no,ANA@MTL,0.56,0.57,0.565,candle,0.0,0.5908922347164856,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|spread|TBL|1.5|yes,BOS@TBL,0.36,0.37,0.365,candle,0.0,0.35960819819587886,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|ml|BOS|nan|yes,BOS@TBL,0.39,0.4,0.395,candle,0.0,0.39442445619544286,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|ml|TBL|nan|no,BOS@TBL,0.39,0.4,0.395,candle,0.0,0.39442445619544275,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|pavel zacha|1.5|no,BOS@TBL,,,,,,0.4442424572003739,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|brayden point|2.5|yes,BOS@TBL,,,,,,0.40452244648815144,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|total||5.5|no,BOS@TBL,0.49,0.5,0.495,candle,0.0,0.4952222869160193,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|jake guentzel|2.5|no,BOS@TBL,,,,,,0.48655362328881224,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|morgan geekie|2.5|yes,BOS@TBL,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|charlie mcavoy|1.5|no,BOS@TBL,,,,,,0.5022402345832417,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|p1_total||1.5|no,BOS@TBL,0.47,0.49,0.48,candle,0.0,0.4777070595892635,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|john carlson|1.5|no,BOS@TBL,,,,,,0.3829517487276273,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|charle edouard d astous|1.5|yes,BOS@TBL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|charle edouard d astous|1.5|no,BOS@TBL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|p1_total||1.5|yes,BOS@TBL,0.51,0.53,0.52,candle,0.0,0.5222929404107365,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|total||5.5|yes,BOS@TBL,0.5,0.51,0.505,candle,0.0,0.5047777130839807,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|BOS@TBL|player_sog|jake guentzel|2.5|no,BOS@TBL,,,,,,0.48655362328881224,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|BOS@TBL|player_sog|charle edouard d astous|1.5|yes,BOS@TBL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|BOS@TBL|player_sog|charle edouard d astous|1.5|no,BOS@TBL,,,,,,0.5,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|BOS@TBL|player_sog|charlie mcavoy|1.5|yes,BOS@TBL,,,,,,0.4977597654167582,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|BOS@TBL|player_sog|charlie mcavoy|1.5|no,BOS@TBL,,,,,,0.5022402345832417,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|BOS@TBL|player_sog|jake guentzel|2.5|yes,BOS@TBL,,,,,,0.5134463767111878,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|jake guentzel|2.5|yes,BOS@TBL,,,,,,0.5134463767111878,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|charlie mcavoy|1.5|yes,BOS@TBL,,,,,,0.4977597654167582,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|ml|TBL|nan|yes,BOS@TBL,0.6,0.61,0.605,candle,0.0,0.6055755438045572,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|ml|BOS|nan|no,BOS@TBL,0.6,0.61,0.605,candle,0.0,0.6055755438045571,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|brayden point|2.5|no,BOS@TBL,,,,,,0.5954775535118486,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|pavel zacha|1.5|yes,BOS@TBL,,,,,,0.5557575427996261,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|BOS@TBL|spread|TBL|1.5|no,BOS@TBL,0.63,0.64,0.635,candle,0.0,0.6403918018041211,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|john carlson|1.5|yes,BOS@TBL,,,,,,0.6170482512723727,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|BOS@TBL|player_sog|morgan geekie|2.5|no,BOS@TBL,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|spread|NYI|1.5|yes,CGY@NYI,0.39,0.4,0.395,candle,0.0,0.3881023837260477,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|ml|NYI|nan|no,CGY@NYI,0.37,0.38,0.375,candle,0.0,0.37631194664522216,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|ml|CGY|nan|yes,CGY@NYI,0.37,0.38,0.375,candle,0.0,0.3763119466452223,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|matthew schaefer|2.5|no,CGY@NYI,,,,,,0.4045224464881515,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|total||5.5|no,CGY@NYI,0.46,0.47,0.46499999999999997,candle,0.0,0.4568758697262282,consensus,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|bo horvat|2.5|no,CGY@NYI,,,,,,0.42007778585515265,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|joel farabee|2.5|yes,CGY@NYI,,,,,,0.4148934804922928,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|mathew barzal|2.5|yes,CGY@NYI,,,,,,0.3807086475713989,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|matt coronato|2.5|yes,CGY@NYI,,,,,,0.4663164946059027,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|p1_total||1.5|no,CGY@NYI,0.46,0.48,0.47,candle,0.0,0.4598870430277069,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|p1_total||1.5|yes,CGY@NYI,0.52,0.54,0.53,candle,0.0,0.5401129569722931,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|total||5.5|yes,CGY@NYI,0.53,0.54,0.535,candle,0.0,0.5431241302737718,consensus,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|matt coronato|2.5|no,CGY@NYI,,,,,,0.5336835053940974,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|ml|CGY|nan|no,CGY@NYI,0.62,0.63,0.625,candle,0.0,0.6236880533547777,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|joel farabee|2.5|no,CGY@NYI,,,,,,0.5851065195077072,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|ml|NYI|nan|yes,CGY@NYI,0.62,0.63,0.625,candle,0.0,0.6236880533547778,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CGY@NYI|spread|NYI|1.5|no,CGY@NYI,0.6,0.61,0.605,candle,0.0,0.6118976162739522,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|bo horvat|2.5|yes,CGY@NYI,,,,,,0.5799222141448473,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|mathew barzal|2.5|no,CGY@NYI,,,,,,0.6192913524286011,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CGY@NYI|player_sog|matthew schaefer|2.5|yes,CGY@NYI,,,,,,0.5954775535118485,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|ml|WPG|nan|no,CHI@WPG,0.33,0.34,0.335,candle,0.0,0.3312332309787903,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|ml|CHI|nan|yes,CHI@WPG,0.33,0.34,0.335,candle,0.0,0.3312332309787903,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|total||6.5|yes,CHI@WPG,0.45,0.46,0.455,candle,0.0,0.4541241083888899,consensus,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|spread|WPG|1.5|yes,CHI@WPG,0.44,0.45,0.445,candle,0.0,0.4343832947854121,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|sam rinzel|1.5|no,CHI@WPG,,,,,,0.4045224464881515,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|roman kantserov|1.5|no,CHI@WPG,,,,,,0.423053167100226,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|cole perfetti|2.5|yes,CHI@WPG,,,,,,0.45357916385292496,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|kyle connor|3.5|no,CHI@WPG,,,,,,0.4665480264556696,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|p1_total||1.5|no,CHI@WPG,0.44,0.45,0.445,candle,1.0,0.4556086673083062,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|mark scheifele|2.5|yes,CHI@WPG,,,,,,0.43527724698320036,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|gabriel vilardi|1.5|no,CHI@WPG,,,,,,0.4140649548636217,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|josh morrissey|1.5|no,CHI@WPG,,,,,,0.3807086475713988,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|p1_total||1.5|yes,CHI@WPG,0.55,0.56,0.555,candle,1.0,0.5443913326916938,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|total||6.5|no,CHI@WPG,0.54,0.55,0.545,candle,0.0,0.5458758916111102,consensus,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|spread|WPG|1.5|no,CHI@WPG,0.55,0.56,0.555,candle,0.0,0.565616705214588,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|mark scheifele|2.5|no,CHI@WPG,,,,,,0.5647227530167996,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|kyle connor|3.5|yes,CHI@WPG,,,,,,0.5334519735443304,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|cole perfetti|2.5|no,CHI@WPG,,,,,,0.546420836147075,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|roman kantserov|1.5|yes,CHI@WPG,,,,,,0.576946832899774,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|sam rinzel|1.5|yes,CHI@WPG,,,,,,0.5954775535118485,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|josh morrissey|1.5|yes,CHI@WPG,,,,,,0.6192913524286012,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|CHI@WPG|player_sog|gabriel vilardi|1.5|yes,CHI@WPG,,,,,,0.5859350451363783,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|ml|WPG|nan|yes,CHI@WPG,0.66,0.67,0.665,candle,0.0,0.6687667690212097,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|CHI@WPG|ml|CHI|nan|no,CHI@WPG,0.66,0.67,0.665,candle,0.0,0.6687667690212097,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|spread|EDM|1.5|yes,EDM@BUF,0.32,0.33,0.325,candle,0.0,0.3254751595576738,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|p1_total||1.5|no,EDM@BUF,0.42,0.43,0.425,candle,0.0,0.4363689545432198,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|tage thompson|3.5|yes,EDM@BUF,,,,,,0.4087720613950305,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|evan bouchard|2.5|yes,EDM@BUF,,,,,,0.4470574861947942,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|leon draisaitl|3.5|yes,EDM@BUF,,,,,,0.3993816401657839,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|connor mcdavid|2.5|no,EDM@BUF,,,,,,0.3995765306992204,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|ml|EDM|nan|no,EDM@BUF,0.44,0.45,0.445,candle,0.0,0.4481784831306024,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|ml|BUF|nan|yes,EDM@BUF,0.46,0.47,0.46499999999999997,candle,0.0,0.44817848313060243,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|total||6.5|yes,EDM@BUF,0.51,0.52,0.515,candle,0.0,0.5047777130839807,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|vasily podkolzin|1.5|no,EDM@BUF,,,,,,0.4087720613950304,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|rasmus dahlin|2.5|yes,EDM@BUF,,,,,,0.45124352919264177,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|jack quinn|2.5|yes,EDM@BUF,,,,,,0.5000000000000001,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|jack quinn|2.5|no,EDM@BUF,,,,,,0.4999999999999999,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|total||6.5|no,EDM@BUF,0.48,0.49,0.485,candle,0.0,0.4952222869160193,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|ml|BUF|nan|no,EDM@BUF,0.53,0.54,0.535,candle,0.0,0.5518215168693976,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|ml|EDM|nan|yes,EDM@BUF,0.55,0.56,0.555,candle,0.0,0.5518215168693976,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|rasmus dahlin|2.5|no,EDM@BUF,,,,,,0.5487564708073582,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|p1_total||1.5|yes,EDM@BUF,0.57,0.58,0.575,candle,0.0,0.5636310454567802,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|EDM@BUF|player_sog|jack quinn|2.5|no,EDM@BUF,,,,,,0.4999999999999999,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|EDM@BUF|player_sog|jack quinn|2.5|yes,EDM@BUF,,,,,,0.5000000000000001,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|leon draisaitl|3.5|no,EDM@BUF,,,,,,0.6006183598342161,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|evan bouchard|2.5|no,EDM@BUF,,,,,,0.5529425138052058,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|tage thompson|3.5|no,EDM@BUF,,,,,,0.5912279386049695,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|connor mcdavid|2.5|yes,EDM@BUF,,,,,,0.6004234693007796,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|EDM@BUF|player_sog|vasily podkolzin|1.5|yes,EDM@BUF,,,,,,0.5912279386049696,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|EDM@BUF|spread|EDM|1.5|no,EDM@BUF,0.67,0.68,0.675,candle,0.0,0.6745248404423262,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|spread|MIN|1.5|yes,MIN@CBJ,0.33,0.34,0.335,candle,0.0,0.32984511367100733,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|ml|MIN|nan|no,MIN@CBJ,0.45,0.46,0.455,candle,0.0,0.4502204821366338,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|ml|CBJ|nan|yes,MIN@CBJ,0.45,0.46,0.455,candle,0.0,0.45022048213663407,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|zach werenski|3.5|yes,MIN@CBJ,,,,,,0.4097069317564287,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|matthew knies|1.5|no,MIN@CBJ,,,,,,0.4276888822659408,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|total||5.5|no,MIN@CBJ,0.46,0.47,0.46499999999999997,candle,0.0,0.47289457232571086,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|joel eriksson ek|2.5|no,MIN@CBJ,,,,,,0.47082505196940383,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|kirill kaprizov|2.5|no,MIN@CBJ,,,,,,0.4392579960949785,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|quinn hughes|2.5|yes,MIN@CBJ,,,,,,0.4211964089256497,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|matt boldy|3.5|yes,MIN@CBJ,,,,,,0.41935657191378245,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|p1_total||1.5|no,MIN@CBJ,0.46,0.49,0.475,candle,0.0,0.4708254439234525,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|blake coleman|1.5|no,MIN@CBJ,,,,,,0.39134246336195866,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|adam fantilli|2.5|yes,MIN@CBJ,,,,,,0.3805729347811268,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|p1_total||1.5|yes,MIN@CBJ,0.51,0.54,0.525,candle,0.0,0.5291745560765475,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|total||5.5|yes,MIN@CBJ,0.53,0.54,0.535,candle,0.0,0.5271054276742891,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|MIN@CBJ|player_sog|joel eriksson ek|2.5|no,MIN@CBJ,,,,,,0.47082505196940383,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|MIN@CBJ|player_sog|joel eriksson ek|2.5|yes,MIN@CBJ,,,,,,0.5291749480305962,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|matt boldy|3.5|no,MIN@CBJ,,,,,,0.5806434280862176,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|quinn hughes|2.5|no,MIN@CBJ,,,,,,0.5788035910743503,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|ml|MIN|nan|yes,MIN@CBJ,0.54,0.55,0.545,candle,0.0,0.5497795178633662,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|ml|CBJ|nan|no,MIN@CBJ,0.54,0.55,0.545,candle,0.0,0.549779517863366,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|kirill kaprizov|2.5|yes,MIN@CBJ,,,,,,0.5607420039050215,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|matthew knies|1.5|yes,MIN@CBJ,,,,,,0.5723111177340592,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|joel eriksson ek|2.5|yes,MIN@CBJ,,,,,,0.5291749480305962,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|zach werenski|3.5|no,MIN@CBJ,,,,,,0.5902930682435713,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|MIN@CBJ|spread|MIN|1.5|no,MIN@CBJ,0.66,0.67,0.665,candle,0.0,0.6701548863289927,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|blake coleman|1.5|yes,MIN@CBJ,,,,,,0.6086575366380413,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|MIN@CBJ|player_sog|adam fantilli|2.5|no,MIN@CBJ,,,,,,0.6194270652188731,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|NSH@VAN|ml|NSH|nan|no,NSH@VAN,0.3,0.31,0.305,candle,0.0,0.29511067953653225,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|ml|VAN|nan|yes,NSH@VAN,0.3,0.31,0.305,candle,0.0,0.29511067953653236,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|spread|NSH|1.5|yes,NSH@VAN,0.47,0.48,0.475,candle,0.0,0.48566116403207604,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|roman josi|2.5|no,NSH@VAN,,,,,,0.47877089286156227,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|p1_total||1.5|no,NSH@VAN,0.41,0.43,0.42,candle,0.0,0.4222883032564191,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|filip hronek|1.5|no,NSH@VAN,,,,,,0.45357916385292485,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|filip forsberg|3.5|yes,NSH@VAN,,,,,,0.4514472515969499,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|brock boeser|2.5|yes,NSH@VAN,,,,,,0.4105398694744379,consensus,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|linus karlsson|1.5|no,NSH@VAN,,,,,,0.5022402345832417,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|jonathan marchessault|2.5|yes,NSH@VAN,,,,,,0.4470574861947942,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|steven stamkos|2.5|yes,NSH@VAN,,,,,,0.4663164946059027,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|total||6.5|yes,NSH@VAN,0.5,0.51,0.505,candle,0.0,0.5023887676482245,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|ryan o reilly|1.5|no,NSH@VAN,,,,,,0.41669493857595097,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|total||6.5|no,NSH@VAN,0.49,0.5,0.495,candle,0.0,0.4976112323517755,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|jonathan marchessault|2.5|no,NSH@VAN,,,,,,0.5529425138052058,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|spread|NSH|1.5|no,NSH@VAN,0.52,0.53,0.525,candle,0.0,0.514338835967924,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+prizepicks|NSH@VAN|player_sog|filip forsberg|3.5|yes,NSH@VAN,,,,,,0.4514472515969499,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+prizepicks|NSH@VAN|player_sog|brock boeser|2.5|no,NSH@VAN,,,,,,0.5894601305255621,consensus,archive,2026-12-11T01:55:36Z,4.4
+prizepicks|NSH@VAN|player_sog|brock boeser|2.5|yes,NSH@VAN,,,,,,0.4105398694744379,consensus,archive,2026-12-11T01:55:36Z,4.4
+prizepicks|NSH@VAN|player_sog|filip forsberg|3.5|no,NSH@VAN,,,,,,0.5485527484030501,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+prizepicks|NSH@VAN|player_sog|linus karlsson|1.5|yes,NSH@VAN,,,,,,0.4977597654167582,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+prizepicks|NSH@VAN|player_sog|linus karlsson|1.5|no,NSH@VAN,,,,,,0.5022402345832417,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|steven stamkos|2.5|no,NSH@VAN,,,,,,0.5336835053940974,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|p1_total||1.5|yes,NSH@VAN,0.57,0.59,0.58,candle,0.0,0.5777116967435809,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|linus karlsson|1.5|yes,NSH@VAN,,,,,,0.4977597654167582,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|brock boeser|2.5|no,NSH@VAN,,,,,,0.5894601305255621,consensus,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|filip forsberg|3.5|no,NSH@VAN,,,,,,0.5485527484030501,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|filip hronek|1.5|yes,NSH@VAN,,,,,,0.5464208361470752,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|roman josi|2.5|yes,NSH@VAN,,,,,,0.5212291071384377,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|NSH@VAN|player_sog|ryan o reilly|1.5|yes,NSH@VAN,,,,,,0.583305061424049,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|ml|VAN|nan|no,NSH@VAN,0.69,0.7,0.695,candle,0.0,0.7048893204634676,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|NSH@VAN|ml|NSH|nan|yes,NSH@VAN,0.69,0.7,0.695,candle,0.0,0.7048893204634678,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|PIT@FLA|ml|PIT|nan|yes,PIT@FLA,0.35,0.36,0.355,candle,0.0,0.36108184637851737,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|ml|FLA|nan|no,PIT@FLA,0.35,0.36,0.355,candle,0.0,0.36108184637851726,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|spread|FLA|1.5|yes,PIT@FLA,0.42,0.43,0.425,candle,0.0,0.4324758054332559,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|sam bennett|2.5|yes,PIT@FLA,,,,,,0.4020351291037719,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|sidney crosby|1.5|no,PIT@FLA,,,,,,0.39464238800807416,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|p1_total||1.5|no,PIT@FLA,0.41,0.43,0.42,candle,0.0,0.43061981528038407,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|seth jones|1.5|no,PIT@FLA,,,,,,0.42007778585515265,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|brady tkachuk|3.5|yes,PIT@FLA,,,,,,0.4514472515969499,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|rickard rakell|2.5|yes,PIT@FLA,,,,,,0.4275370112309486,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|bryan rust|2.5|yes,PIT@FLA,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|sam reinhart|2.5|yes,PIT@FLA,,,,,,0.46878765056355093,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|total||6.5|no,PIT@FLA,0.48,0.49,0.485,candle,0.0,0.5023887676482244,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|erik karlsson|2.5|yes,PIT@FLA,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|total||6.5|yes,PIT@FLA,0.51,0.52,0.515,candle,0.0,0.49761123235177557,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|matthew tkachuk|2.5|no,PIT@FLA,,,,,,0.5122828000370443,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|matthew tkachuk|2.5|yes,PIT@FLA,,,,,,0.48771719996295576,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|sam reinhart|2.5|no,PIT@FLA,,,,,,0.5312123494364491,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|PIT@FLA|player_sog|matthew tkachuk|2.5|no,PIT@FLA,,,,,,0.5122828000370443,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|PIT@FLA|player_sog|sam reinhart|2.5|yes,PIT@FLA,,,,,,0.46878765056355093,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|PIT@FLA|player_sog|sam reinhart|2.5|no,PIT@FLA,,,,,,0.5312123494364491,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|PIT@FLA|player_sog|matthew tkachuk|2.5|yes,PIT@FLA,,,,,,0.48771719996295576,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|p1_total||1.5|yes,PIT@FLA,0.57,0.59,0.58,candle,0.0,0.5693801847196159,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|spread|FLA|1.5|no,PIT@FLA,0.57,0.58,0.575,candle,0.0,0.5675241945667441,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|rickard rakell|2.5|no,PIT@FLA,,,,,,0.5724629887690513,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|brady tkachuk|3.5|no,PIT@FLA,,,,,,0.5485527484030501,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|seth jones|1.5|yes,PIT@FLA,,,,,,0.5799222141448473,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|ml|FLA|nan|yes,PIT@FLA,0.64,0.65,0.645,candle,0.0,0.6389181536214827,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|sidney crosby|1.5|yes,PIT@FLA,,,,,,0.6053576119919258,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|PIT@FLA|ml|PIT|nan|no,PIT@FLA,0.64,0.65,0.645,candle,0.0,0.6389181536214826,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|sam bennett|2.5|no,PIT@FLA,,,,,,0.5979648708962281,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|erik karlsson|2.5|no,PIT@FLA,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+underdog|PIT@FLA|player_sog|bryan rust|2.5|no,PIT@FLA,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+kalshi|STL@UTA|spread|UTA|1.5|yes,STL@UTA,0.36,0.37,0.365,candle,0.0,0.3656590262104826,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|ml|UTA|nan|no,STL@UTA,0.38,0.4,0.39,candle,0.0,0.39285525580972713,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|ml|STL|nan|yes,STL@UTA,0.38,0.39,0.385,candle,0.0,0.3928552558097273,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|p1_total||1.5|no,STL@UTA,0.44,0.45,0.445,candle,0.0,0.4556086673083062,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|total||6.5|yes,STL@UTA,0.48,0.49,0.485,candle,0.0,0.49044315072748834,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|STL@UTA|player_sog|mason mctavish|1.5|no,STL@UTA,,,,,,0.39791756705889336,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|STL@UTA|player_sog|dylan holloway|2.5|yes,STL@UTA,,,,,,0.3732422181061046,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|STL@UTA|player_sog|jimmy snuggerud|2.5|yes,STL@UTA,,,,,,0.4504960980130702,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|total||6.5|no,STL@UTA,0.51,0.52,0.515,candle,0.0,0.5095568492725117,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|ml|STL|nan|no,STL@UTA,0.61,0.62,0.615,candle,0.0,0.6071447441902726,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|ml|UTA|nan|yes,STL@UTA,0.6,0.62,0.61,candle,0.0,0.6071447441902729,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|p1_total||1.5|yes,STL@UTA,0.55,0.56,0.555,candle,0.0,0.5443913326916938,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|STL@UTA|player_sog|jimmy snuggerud|2.5|no,STL@UTA,,,,,,0.5495039019869298,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|STL@UTA|player_sog|mason mctavish|1.5|yes,STL@UTA,,,,,,0.6020824329411066,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+underdog|STL@UTA|player_sog|dylan holloway|2.5|no,STL@UTA,,,,,,0.6267577818938954,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|STL@UTA|spread|UTA|1.5|no,STL@UTA,0.63,0.64,0.635,candle,0.0,0.6343409737895174,pinnacle,archive,2026-12-11T01:55:36Z,4.4
+kalshi|VGK@OTT|spread|OTT|1.5|yes,VGK@OTT,0.32,0.33,0.325,candle,0.0,0.3169867083257894,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|trevor connelly|1.5|no,VGK@OTT,,,,,,0.40623533228704123,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|dylan cozens|2.5|yes,VGK@OTT,,,,,,0.3993816401657839,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|shane pinto|1.5|no,VGK@OTT,,,,,,0.40282455649984195,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|drake batherson|1.5|no,VGK@OTT,,,,,,0.4148934804922927,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|jake sanderson|1.5|no,VGK@OTT,,,,,,0.4285644140918865,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|victor olofsson|1.5|no,VGK@OTT,,,,,,0.40796342297849086,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|ml|OTT|nan|no,VGK@OTT,0.44,0.45,0.445,candle,0.0,0.4451534572054462,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|ml|VGK|nan|yes,VGK@OTT,0.43,0.44,0.435,candle,0.0,0.4451534572054464,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|mitch marner|2.5|yes,VGK@OTT,,,,,,0.3634099567318318,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|tomas hertl|2.5|yes,VGK@OTT,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|total||5.5|no,VGK@OTT,0.47,0.48,0.475,candle,0.0,0.4762808494850358,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|p1_total||1.5|no,VGK@OTT,0.48,0.5,0.49,candle,0.0,0.4800468189911459,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|jack eichel|2.5|no,VGK@OTT,,,,,,0.48100912698938614,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|jack eichel|2.5|yes,VGK@OTT,,,,,,0.5189908730106139,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|p1_total||1.5|yes,VGK@OTT,0.5,0.52,0.51,candle,0.0,0.5199531810088541,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|total||5.5|yes,VGK@OTT,0.52,0.53,0.525,candle,0.0,0.5237191505149642,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|ml|VGK|nan|no,VGK@OTT,0.56,0.57,0.565,candle,0.0,0.5548465427945536,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|ml|OTT|nan|yes,VGK@OTT,0.55,0.56,0.555,candle,0.0,0.5548465427945538,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|VGK@OTT|player_sog|jack eichel|2.5|yes,VGK@OTT,,,,,,0.5189908730106139,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+prizepicks|VGK@OTT|player_sog|jack eichel|2.5|no,VGK@OTT,,,,,,0.48100912698938614,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|victor olofsson|1.5|yes,VGK@OTT,,,,,,0.5920365770215091,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|drake batherson|1.5|yes,VGK@OTT,,,,,,0.5851065195077073,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|jake sanderson|1.5|yes,VGK@OTT,,,,,,0.5714355859081135,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|shane pinto|1.5|yes,VGK@OTT,,,,,,0.597175443500158,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|dylan cozens|2.5|no,VGK@OTT,,,,,,0.6006183598342161,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|trevor connelly|1.5|yes,VGK@OTT,,,,,,0.5937646677129588,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|tomas hertl|2.5|no,VGK@OTT,,,,,,,,none,2026-12-10T23:55:37Z,4.4
+underdog|VGK@OTT|player_sog|mitch marner|2.5|no,VGK@OTT,,,,,,0.6365900432681681,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|VGK@OTT|spread|OTT|1.5|no,VGK@OTT,0.67,0.68,0.675,candle,0.0,0.6830132916742107,pinnacle,archive,2026-12-10T23:55:37Z,4.4
+kalshi|WSH@SEA|ml|WSH|nan|no,WSH@SEA,0.35,0.36,0.355,candle,0.0,0.35139002462778035,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|ml|SEA|nan|yes,WSH@SEA,0.35,0.36,0.355,candle,0.0,0.35139002462778046,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|spread|WSH|1.5|yes,WSH@SEA,0.43,0.44,0.435,candle,0.0,0.430585248058007,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|p1_total||1.5|no,WSH@SEA,0.39,0.41,0.4,candle,0.0,0.4108614054573515,consensus,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|vince dunn|2.5|yes,WSH@SEA,,,,,,,,none,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|tom wilson|1.5|no,WSH@SEA,,,,,,0.4193565719137823,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|cole hutson|2.5|yes,WSH@SEA,,,,,,0.44630677582075434,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|pierre luc dubois|1.5|no,WSH@SEA,,,,,,0.43834847357823914,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|jordan eberle|1.5|no,WSH@SEA,,,,,,0.4239126061707226,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|brandon montour|2.5|yes,WSH@SEA,,,,,,0.3930257901570087,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|dylan strome|1.5|no,WSH@SEA,,,,,,0.46878765056355076,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|total||6.5|no,WSH@SEA,0.46,0.47,0.46499999999999997,candle,0.0,0.4564978004260314,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|ryan leonard|2.5|no,WSH@SEA,,,,,,0.4854821379130875,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|matty beniers|1.5|no,WSH@SEA,,,,,,0.4020351291037719,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|alex tuch|2.5|no,WSH@SEA,,,,,,0.4710252962748882,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|alex tuch|2.5|yes,WSH@SEA,,,,,,0.5289747037251118,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|total||6.5|yes,WSH@SEA,0.53,0.54,0.535,candle,0.0,0.5435021995739686,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+prizepicks|WSH@SEA|player_sog|alex tuch|2.5|no,WSH@SEA,,,,,,0.4710252962748882,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+prizepicks|WSH@SEA|player_sog|dylan strome|1.5|yes,WSH@SEA,,,,,,0.5312123494364492,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+prizepicks|WSH@SEA|player_sog|alex tuch|2.5|yes,WSH@SEA,,,,,,0.5289747037251118,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+prizepicks|WSH@SEA|player_sog|ryan leonard|2.5|no,WSH@SEA,,,,,,0.4854821379130875,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+prizepicks|WSH@SEA|player_sog|ryan leonard|2.5|yes,WSH@SEA,,,,,,0.5145178620869125,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+prizepicks|WSH@SEA|player_sog|dylan strome|1.5|no,WSH@SEA,,,,,,0.46878765056355076,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|p1_total||1.5|yes,WSH@SEA,0.59,0.61,0.6,candle,0.0,0.5891385945426485,consensus,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|ryan leonard|2.5|yes,WSH@SEA,,,,,,0.5145178620869125,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|dylan strome|1.5|yes,WSH@SEA,,,,,,0.5312123494364492,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|spread|WSH|1.5|no,WSH@SEA,0.56,0.57,0.565,candle,0.0,0.569414751941993,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|tom wilson|1.5|yes,WSH@SEA,,,,,,0.5806434280862177,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|jordan eberle|1.5|yes,WSH@SEA,,,,,,0.5760873938292774,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|pierre luc dubois|1.5|yes,WSH@SEA,,,,,,0.5616515264217609,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|cole hutson|2.5|no,WSH@SEA,,,,,,0.5536932241792456,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|ml|SEA|nan|no,WSH@SEA,0.64,0.65,0.645,candle,0.0,0.6486099753722195,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+kalshi|WSH@SEA|ml|WSH|nan|yes,WSH@SEA,0.64,0.65,0.645,candle,0.0,0.6486099753722196,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|matty beniers|1.5|yes,WSH@SEA,,,,,,0.5979648708962281,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|brandon montour|2.5|no,WSH@SEA,,,,,,0.6069742098429913,pinnacle,archive,2026-12-11T02:25:36Z,4.4
+underdog|WSH@SEA|player_sog|vince dunn|2.5|no,WSH@SEA,,,,,,,,none,2026-12-11T02:25:36Z,4.4
