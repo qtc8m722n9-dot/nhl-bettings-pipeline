@@ -1,0 +1,882 @@
+[
+ {
+  "team_name": "Anaheim Ducks",
+  "player": "Troy Terry",
+  "position": "RW",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-10T19:18Z"
+ },
+ {
+  "team_name": "Anaheim Ducks",
+  "player": "Tim Washe",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-09T21:09Z"
+ },
+ {
+  "team_name": "Boston Bruins",
+  "player": "Nikita Zadorov",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-11T01:18Z"
+ },
+ {
+  "team_name": "Boston Bruins",
+  "player": "Will Borgen",
+  "position": "D",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-10T17:16Z"
+ },
+ {
+  "team_name": "Boston Bruins",
+  "player": "Tanner Jeannot",
+  "position": "LW",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-10T17:14Z"
+ },
+ {
+  "team_name": "Boston Bruins",
+  "player": "David Pastrnak",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-09T21:36Z"
+ },
+ {
+  "team_name": "Boston Bruins",
+  "player": "Elias Lindholm",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
+  "date": "2026-12-01T19:48Z"
+ },
+ {
+  "team_name": "Buffalo Sabres",
+  "player": "Josh Norris",
+  "position": "C",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-10T16:53Z"
+ },
+ {
+  "team_name": "Buffalo Sabres",
+  "player": "Mattias Samuelsson",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-05T22:30Z"
+ },
+ {
+  "team_name": "Buffalo Sabres",
+  "player": "Noah Ostlund",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",
+  "date": "2026-11-28T04:27Z"
+ },
+ {
+  "team_name": "Calgary Flames",
+  "player": "Jonathan Huberdeau",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM reports.",
+  "date": "2026-12-09T23:29Z"
+ },
+ {
+  "team_name": "Calgary Flames",
+  "player": "Brennan Othmann",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-07T19:33Z"
+ },
+ {
+  "team_name": "Calgary Flames",
+  "player": "Kevin Bahl",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday.",
+  "date": "2026-11-08T16:17Z"
+ },
+ {
+  "team_name": "Carolina Hurricanes",
+  "player": "Nikolaj Ehlers",
+  "position": "LW",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-09T04:08Z"
+ },
+ {
+  "team_name": "Carolina Hurricanes",
+  "player": "William Carrier",
+  "position": "LW",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-09T03:37Z"
+ },
+ {
+  "team_name": "Chicago Blackhawks",
+  "player": "Kevin Korchinski",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-08T16:57Z"
+ },
+ {
+  "team_name": "Chicago Blackhawks",
+  "player": "Bowen Byram",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",
+  "date": "2026-12-07T18:26Z"
+ },
+ {
+  "team_name": "Chicago Blackhawks",
+  "player": "Patrick Kane",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
+  "date": "2026-12-07T17:37Z"
+ },
+ {
+  "team_name": "Chicago Blackhawks",
+  "player": "Connor Bedard",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
+  "date": "2026-11-24T02:56Z"
+ },
+ {
+  "team_name": "Colorado Avalanche",
+  "player": "Scott Wedgewood",
+  "position": "G",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-10T19:28Z"
+ },
+ {
+  "team_name": "Colorado Avalanche",
+  "player": "Nathan MacKinnon",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday.",
+  "date": "2026-12-09T16:02Z"
+ },
+ {
+  "team_name": "Colorado Avalanche",
+  "player": "Josh Manson",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
+  "date": "2026-12-09T01:59Z"
+ },
+ {
+  "team_name": "Colorado Avalanche",
+  "player": "Zachary L'Heureux",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.",
+  "date": "2026-12-08T18:51Z"
+ },
+ {
+  "team_name": "Colorado Avalanche",
+  "player": "Mackenzie Blackwood",
+  "position": "G",
+  "status": "Out",
+  "detail": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
+  "date": "2026-12-05T22:05Z"
+ },
+ {
+  "team_name": "Dallas Stars",
+  "player": "Kyle Capobianco",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Capobianco (leg) won't play in the Stars' next two games, but is expected to make his return in the near future, per Robert Tiffin of NHL.com.",
+  "date": "2026-12-08T18:41Z"
+ },
+ {
+  "team_name": "Dallas Stars",
+  "player": "Radek Faksa",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
+  "date": "2026-12-07T18:34Z"
+ },
+ {
+  "team_name": "Dallas Stars",
+  "player": "Matt Duchene",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
+  "date": "2026-12-07T18:34Z"
+ },
+ {
+  "team_name": "Dallas Stars",
+  "player": "Lian Bichsel",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
+  "date": "2026-12-07T18:32Z"
+ },
+ {
+  "team_name": "Detroit Red Wings",
+  "player": "Michael Rasmussen",
+  "position": "C",
+  "status": "Out",
+  "detail": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
+  "date": "2026-12-07T17:30Z"
+ },
+ {
+  "team_name": "Detroit Red Wings",
+  "player": "Mason Appleton",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Appleton (undisclosed) was placed on injured reserve Friday.",
+  "date": "2026-12-05T03:26Z"
+ },
+ {
+  "team_name": "Detroit Red Wings",
+  "player": "Sam Montembeault",
+  "position": "G",
+  "status": "Injured Reserve",
+  "detail": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick were traded to the Red Wings from the Canadiens on Sunday in exchange for Dylan Larkin, a 2028 second-round pick and a 2027 third-round pick.",
+  "date": "2026-11-23T02:02Z"
+ },
+ {
+  "team_name": "Edmonton Oilers",
+  "player": "Connor Murphy",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-11T03:51Z"
+ },
+ {
+  "team_name": "Edmonton Oilers",
+  "player": "Mattias Janmark",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
+  "date": "2026-12-06T20:47Z"
+ },
+ {
+  "team_name": "Edmonton Oilers",
+  "player": "Zach Hyman",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-05T16:23Z"
+ },
+ {
+  "team_name": "Edmonton Oilers",
+  "player": "Filip Hallander",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",
+  "date": "2026-11-28T22:36Z"
+ },
+ {
+  "team_name": "Edmonton Oilers",
+  "player": "Alec Regula",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Regula (undisclosed) was designated for long-term injured reserve Thursday.",
+  "date": "2026-10-01T14:11Z"
+ },
+ {
+  "team_name": "Edmonton Oilers",
+  "player": "Frederik Andersen",
+  "position": "G",
+  "status": "Injured Reserve",
+  "detail": "Andersen (knee) isn't expected back until \"maybe\" December, head coach Mike Babcock told NHL.com on Tuesday.",
+  "date": "2026-09-29T17:53Z"
+ },
+ {
+  "team_name": "Florida Panthers",
+  "player": "Lars Eller",
+  "position": "C",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-10T15:51Z"
+ },
+ {
+  "team_name": "Florida Panthers",
+  "player": "Garnet Hathaway",
+  "position": "RW",
+  "status": "Out",
+  "detail": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports.",
+  "date": "2026-12-07T17:30Z"
+ },
+ {
+  "team_name": "Los Angeles Kings",
+  "player": "Erik Gustafsson",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
+  "date": "2026-11-23T22:00Z"
+ },
+ {
+  "team_name": "Minnesota Wild",
+  "player": "Jonas Brodin",
+  "position": "D",
+  "status": "Out",
+  "detail": "Brodin (lower body) isn't expected to play Saturday versus the Jets, Michael Russo of The Athletic reports.",
+  "date": "2026-12-11T03:34Z"
+ },
+ {
+  "team_name": "Minnesota Wild",
+  "player": "Olli Maatta",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Maatta (upper body) probably won't return Saturday versus the Jets but could return during the Wild's upcoming homestand, Michael Russo of The Athletic reports.",
+  "date": "2026-12-11T03:32Z"
+ },
+ {
+  "team_name": "Minnesota Wild",
+  "player": "Yakov Trenin",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-08T18:48Z"
+ },
+ {
+  "team_name": "Minnesota Wild",
+  "player": "Danila Yurov",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Yurov (upper body) could be ready to return as early as Saturday against Winnipeg, Michael Russo of The Athletic reports.",
+  "date": "2026-12-08T17:52Z"
+ },
+ {
+  "team_name": "Montreal Canadiens",
+  "player": "Kaiden Guhle",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "Guhle (undisclosed) is getting evaluated for an injury after leaving Thursday's game versus the Ducks, Eric Engels of Sportsnet reports.",
+  "date": "2026-12-11T02:03Z"
+ },
+ {
+  "team_name": "Montreal Canadiens",
+  "player": "Ivan Demidov",
+  "position": "RW",
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-10T23:50Z"
+ },
+ {
+  "team_name": "Montreal Canadiens",
+  "player": "Zack Bolduc",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Bolduc (undisclosed) was placed on injured reserve Thursday, per the NHL Media Site.",
+  "date": "2026-12-10T18:48Z"
+ },
+ {
+  "team_name": "Montreal Canadiens",
+  "player": "Chris Kreider",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",
+  "date": "2026-12-10T17:02Z"
+ },
+ {
+  "team_name": "Montreal Canadiens",
+  "player": "David Reinbacher",
+  "position": "D",
+  "status": "Out",
+  "detail": "Reinbacher is slated to miss Thursday's game against Anaheim due to an illness, Marc Antoine Godin of Radio-Canada reports.",
+  "date": "2026-12-10T16:21Z"
+ },
+ {
+  "team_name": "New Jersey Devils",
+  "player": "Evan Rodrigues",
+  "position": "C",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-10T18:18Z"
+ },
+ {
+  "team_name": "New Jersey Devils",
+  "player": "Cody Glass",
+  "position": "C",
+  "status": "Out",
+  "detail": "Glass (lower body) was labeled week-to-week by the Devils on Wednesday.",
+  "date": "2026-12-09T16:34Z"
+ },
+ {
+  "team_name": "New Jersey Devils",
+  "player": "Brett Pesce",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Pesce (throat) was placed on injured reserve Tuesday.",
+  "date": "2026-12-08T22:28Z"
+ },
+ {
+  "team_name": "New Jersey Devils",
+  "player": "Amadeus Lombardi",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Lombardi (concussion) was placed on injured reserve Tuesday.",
+  "date": "2026-12-08T22:23Z"
+ },
+ {
+  "team_name": "New Jersey Devils",
+  "player": "Jesper Bratt",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1.",
+  "date": "2026-12-04T17:07Z"
+ },
+ {
+  "team_name": "New Jersey Devils",
+  "player": "Johnathan Kovacevic",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
+  "date": "2026-12-04T17:06Z"
+ },
+ {
+  "team_name": "New York Islanders",
+  "player": "Ryan Pulock",
+  "position": "D",
+  "status": "Out",
+  "detail": "Pulock (shoulder) will not play in each of the Islanders' next two games, Stefen Rosner of NHL.com reports Thursday.",
+  "date": "2026-12-10T16:19Z"
+ },
+ {
+  "team_name": "New York Islanders",
+  "player": "Anthony Duclair",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks.",
+  "date": "2026-11-30T00:38Z"
+ },
+ {
+  "team_name": "New York Islanders",
+  "player": "Kyle Palmieri",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
+  "date": "2026-11-27T15:49Z"
+ },
+ {
+  "team_name": "New York Rangers",
+  "player": "Eeli Tolvanen",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
+  "date": "2026-12-10T18:18Z"
+ },
+ {
+  "team_name": "New York Rangers",
+  "player": "Pavel Dorofeyev",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
+  "date": "2026-12-05T21:53Z"
+ },
+ {
+  "team_name": "New York Rangers",
+  "player": "Gabe Perreault",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post.",
+  "date": "2026-11-26T19:38Z"
+ },
+ {
+  "team_name": "New York Rangers",
+  "player": "Alberts Smits",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
+  "date": "2026-11-21T16:18Z"
+ },
+ {
+  "team_name": "New York Rangers",
+  "player": "Aidan Thompson",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "ir-nr",
+  "date": "2026-09-29T16:39Z"
+ },
+ {
+  "team_name": "New York Rangers",
+  "player": "Adam Sykora",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-09-29T01:35Z"
+ },
+ {
+  "team_name": "Ottawa Senators",
+  "player": "Warren Foegele",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-07T22:09Z"
+ },
+ {
+  "team_name": "Ottawa Senators",
+  "player": "William Eklund",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,\" Andrew Wilimek of the Senators' official site reports.",
+  "date": "2026-12-02T17:56Z"
+ },
+ {
+  "team_name": "Philadelphia Flyers",
+  "player": "Porter Martone",
+  "position": "RW",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-09T04:07Z"
+ },
+ {
+  "team_name": "Philadelphia Flyers",
+  "player": "Dan Vladar",
+  "position": "G",
+  "status": "Injured Reserve",
+  "detail": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday.",
+  "date": "2026-12-07T16:44Z"
+ },
+ {
+  "team_name": "Pittsburgh Penguins",
+  "player": "Elmer Soderblom",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
+  "date": "2026-12-04T16:08Z"
+ },
+ {
+  "team_name": "Pittsburgh Penguins",
+  "player": "Egor Chinakhov",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-11-26T03:11Z"
+ },
+ {
+  "team_name": "San Jose Sharks",
+  "player": "Igor Chernyshov",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
+  "date": "2026-11-15T23:51Z"
+ },
+ {
+  "team_name": "San Jose Sharks",
+  "player": "Quentin Musty",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",
+  "date": "2026-11-15T23:51Z"
+ },
+ {
+  "team_name": "San Jose Sharks",
+  "player": "Kyle Keyser",
+  "position": "G",
+  "status": "Injured Reserve",
+  "detail": "Keyser (upper body) was placed on non-roster injured reserve by the Sharks on Monday, Curtis Pashelka of The San Jose Mercury News reports.",
+  "date": "2026-09-28T22:10Z"
+ },
+ {
+  "team_name": "Seattle Kraken",
+  "player": "Mackie Samoskevich",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-10T17:02Z"
+ },
+ {
+  "team_name": "Seattle Kraken",
+  "player": "Berkly Catton",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
+  "date": "2026-12-02T19:01Z"
+ },
+ {
+  "team_name": "Seattle Kraken",
+  "player": "Philipp Grubauer",
+  "position": "G",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-11-28T17:09Z"
+ },
+ {
+  "team_name": "St. Louis Blues",
+  "player": "Robert Thomas",
+  "position": "C",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-11T03:00Z"
+ },
+ {
+  "team_name": "St. Louis Blues",
+  "player": "Tyler Tucker",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
+  "date": "2026-12-10T17:10Z"
+ },
+ {
+  "team_name": "St. Louis Blues",
+  "player": "Dillon Dube",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
+  "date": "2026-12-07T18:05Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Sam O'Reilly",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-11T00:36Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Nikita Kucherov",
+  "position": "RW",
+  "status": "Out",
+  "detail": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times.",
+  "date": "2026-12-09T17:31Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Anthony Cirelli",
+  "position": "C",
+  "status": "Out",
+  "detail": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports.",
+  "date": "2026-12-09T17:31Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Emil Lilleberg",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-07T15:54Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Brandon Hagel",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
+  "date": "2026-12-05T16:12Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Pontus Holmberg",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-11-27T19:34Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Conor Geekie",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
+  "date": "2026-11-24T15:34Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "Oliver Ekman-Larsson",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-10T18:18Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "Cole McWard",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "McWard (lower body) was on the ice for Tuesday's practice session, Mark Masters of TSN reports.",
+  "date": "2026-12-08T17:43Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "Gavin McKenna",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-08T15:43Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "Chris Tanev",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
+  "date": "2026-11-30T16:35Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "Marshall Rifai",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-10-23T02:22Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "Cade Webber",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir-nr",
+  "date": "2026-09-29T14:55Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "Elvis Merzlikins",
+  "position": "G",
+  "status": "Injured Reserve",
+  "detail": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",
+  "date": "2026-09-29T14:24Z"
+ },
+ {
+  "team_name": "Toronto Maple Leafs",
+  "player": "William Villeneuve",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir-nr",
+  "date": "2026-09-29T04:30Z"
+ },
+ {
+  "team_name": "Utah Mammoth",
+  "player": "Mikhail Sergachev",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
+  "date": "2026-11-30T23:23Z"
+ },
+ {
+  "team_name": "Utah Mammoth",
+  "player": "Michael Carcone",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-11-25T22:58Z"
+ },
+ {
+  "team_name": "Utah Mammoth",
+  "player": "Maveric Lamoureux",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-09-28T21:02Z"
+ },
+ {
+  "team_name": "Vancouver Canucks",
+  "player": "Jake DeBrusk",
+  "position": "LW",
+  "status": "Out",
+  "detail": "DeBrusk (upper body) won't play Thursday versus the Predators, Canucks play-by-play announcer Brendan Batchelor reports.",
+  "date": "2026-12-11T01:41Z"
+ },
+ {
+  "team_name": "Vancouver Canucks",
+  "player": "Elias Pettersson",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
+  "date": "2026-12-07T18:50Z"
+ },
+ {
+  "team_name": "Vancouver Canucks",
+  "player": "Brendan Gallagher",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
+  "date": "2026-12-07T18:39Z"
+ },
+ {
+  "team_name": "Vancouver Canucks",
+  "player": "Zeev Buium",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports.",
+  "date": "2026-12-07T18:39Z"
+ },
+ {
+  "team_name": "Vancouver Canucks",
+  "player": "Filip Chytil",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
+  "date": "2026-12-03T18:32Z"
+ },
+ {
+  "team_name": "Vancouver Canucks",
+  "player": "Guillaume Brisebois",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-11-13T22:59Z"
+ },
+ {
+  "team_name": "Vancouver Canucks",
+  "player": "Mackenzie MacEachern",
+  "position": "LW",
+  "status": "Injured Reserve",
+  "detail": "ir-nr",
+  "date": "2026-09-29T17:03Z"
+ },
+ {
+  "team_name": "Vegas Golden Knights",
+  "player": "Tomas Hertl",
+  "position": "C",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-11T03:02Z"
+ },
+ {
+  "team_name": "Washington Capitals",
+  "player": "Jakob Chychrun",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "Chychrun (upper body) was placed on injured reserve Monday.",
+  "date": "2026-11-30T15:11Z"
+ },
+ {
+  "team_name": "Washington Capitals",
+  "player": "Jordan Kyrou",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "Kyrou (upper body) was put on injured reserve Friday.",
+  "date": "2026-11-27T15:11Z"
+ },
+ {
+  "team_name": "Winnipeg Jets",
+  "player": "Mario Ferraro",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-11T03:50Z"
+ },
+ {
+  "team_name": "Winnipeg Jets",
+  "player": "Alex Iafallo",
+  "position": "LW",
+  "status": "Out",
+  "detail": "Iafallo (lower body) will not play in Thursday's home clash against the Blackhawks, per Ken Wiebe of The Winnipeg Free Press.",
+  "date": "2026-12-10T16:40Z"
+ },
+ {
+  "team_name": "Winnipeg Jets",
+  "player": "Dylan DeMelo",
+  "position": "D",
+  "status": "Injured Reserve",
+  "detail": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",
+  "date": "2026-12-10T16:38Z"
+ }
+]
