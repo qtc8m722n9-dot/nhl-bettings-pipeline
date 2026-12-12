@@ -1,0 +1,108 @@
+team_name,player,position,status,detail,date,team,is_out
+Anaheim Ducks,Troy Terry,RW,Out,out,2026-12-10T19:18Z,ANA,True
+Anaheim Ducks,Tim Washe,C,Injured Reserve,ir,2026-12-09T21:09Z,ANA,True
+Boston Bruins,Will Borgen,D,Day-To-Day,day-to-day,2026-12-11T14:28Z,BOS,False
+Boston Bruins,Tanner Jeannot,LW,Day-To-Day,day-to-day,2026-12-11T14:28Z,BOS,False
+Boston Bruins,Nikita Zadorov,D,Day-To-Day,day-to-day,2026-12-11T01:18Z,BOS,False
+Boston Bruins,David Pastrnak,RW,Injured Reserve,ir,2026-12-09T21:36Z,BOS,True
+Boston Bruins,Elias Lindholm,C,Injured Reserve,"Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",2026-12-01T19:48Z,BOS,True
+Buffalo Sabres,Josh Norris,C,Day-To-Day,day-to-day,2026-12-11T14:28Z,BUF,False
+Buffalo Sabres,Mattias Samuelsson,D,Injured Reserve,ir,2026-12-05T22:30Z,BUF,True
+Buffalo Sabres,Noah Ostlund,C,Injured Reserve,"Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",2026-11-28T04:27Z,BUF,True
+Calgary Flames,Jonathan Huberdeau,LW,Injured Reserve,"Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM reports.",2026-12-09T23:29Z,CGY,True
+Calgary Flames,Brennan Othmann,LW,Injured Reserve,ir,2026-12-07T19:33Z,CGY,True
+Calgary Flames,Kevin Bahl,D,Injured Reserve,"Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday.",2026-11-08T16:17Z,CGY,True
+Carolina Hurricanes,Nikolaj Ehlers,LW,Out,out,2026-12-11T21:54Z,CAR,True
+Chicago Blackhawks,Tyler Bertuzzi,LW,Day-To-Day,day-to-day,2026-12-11T19:00Z,CHI,False
+Chicago Blackhawks,Kevin Korchinski,D,Injured Reserve,ir,2026-12-08T16:57Z,CHI,True
+Chicago Blackhawks,Bowen Byram,D,Injured Reserve,"Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",2026-12-07T18:26Z,CHI,True
+Chicago Blackhawks,Patrick Kane,RW,Injured Reserve,"Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",2026-12-07T17:37Z,CHI,True
+Chicago Blackhawks,Connor Bedard,C,Injured Reserve,"Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",2026-11-24T02:56Z,CHI,True
+Colorado Avalanche,Scott Wedgewood,G,Out,out,2026-12-10T19:28Z,COL,True
+Colorado Avalanche,Nathan MacKinnon,C,Injured Reserve,"MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday.",2026-12-09T16:02Z,COL,True
+Colorado Avalanche,Josh Manson,D,Injured Reserve,"Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",2026-12-09T01:59Z,COL,True
+Colorado Avalanche,Zachary L'Heureux,LW,Injured Reserve,L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.,2026-12-08T18:51Z,COL,True
+Colorado Avalanche,Mackenzie Blackwood,G,Out,"Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",2026-12-05T22:05Z,COL,True
+Dallas Stars,Kyle Capobianco,D,Injured Reserve,"Capobianco (leg) won't play in the Stars' next two games, but is expected to make his return in the near future, per Robert Tiffin of NHL.com.",2026-12-08T18:41Z,DAL,True
+Dallas Stars,Radek Faksa,C,Injured Reserve,"Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",2026-12-07T18:34Z,DAL,True
+Dallas Stars,Matt Duchene,C,Injured Reserve,"Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",2026-12-07T18:34Z,DAL,True
+Dallas Stars,Lian Bichsel,D,Injured Reserve,"Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",2026-12-07T18:32Z,DAL,True
+Detroit Red Wings,Michael Rasmussen,C,Out,"Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",2026-12-07T17:30Z,DET,True
+Detroit Red Wings,Mason Appleton,C,Injured Reserve,Appleton (undisclosed) was placed on injured reserve Friday.,2026-12-05T03:26Z,DET,True
+Detroit Red Wings,Sam Montembeault,G,Injured Reserve,"Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick were traded to the Red Wings from the Canadiens on Sunday in exchange for Dylan Larkin, a 2028 second-round pick and a 2027 third-round pick.",2026-11-23T02:02Z,DET,True
+Edmonton Oilers,Connor Murphy,D,Day-To-Day,day-to-day,2026-12-11T03:51Z,EDM,False
+Edmonton Oilers,Mattias Janmark,C,Injured Reserve,Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.,2026-12-06T20:47Z,EDM,True
+Edmonton Oilers,Zach Hyman,LW,Injured Reserve,ir,2026-12-05T16:23Z,EDM,True
+Edmonton Oilers,Filip Hallander,C,Injured Reserve,"Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",2026-11-28T22:36Z,EDM,True
+Edmonton Oilers,Frederik Andersen,G,Injured Reserve,"Andersen (knee) isn't expected back until ""maybe"" December, head coach Mike Babcock told NHL.com on Tuesday.",2026-09-29T17:53Z,EDM,True
+Florida Panthers,Lars Eller,C,Day-To-Day,day-to-day,2026-12-11T14:28Z,FLA,False
+Florida Panthers,Garnet Hathaway,RW,Day-To-Day,day-to-day,2026-12-11T14:28Z,FLA,False
+Los Angeles Kings,Quinton Byfield,RW,Out,out,2026-12-12T02:48Z,LAK,True
+Minnesota Wild,Nick Foligno,LW,Out,out,2026-12-11T19:08Z,MIN,True
+Minnesota Wild,Jonas Brodin,D,Out,"Brodin (lower body) isn't expected to play Saturday versus the Jets, Michael Russo of The Athletic reports.",2026-12-11T03:34Z,MIN,True
+Minnesota Wild,Olli Maatta,D,Injured Reserve,"Maatta (upper body) probably won't return Saturday versus the Jets but could return during the Wild's upcoming homestand, Michael Russo of The Athletic reports.",2026-12-11T03:32Z,MIN,True
+Minnesota Wild,Yakov Trenin,C,Injured Reserve,ir,2026-12-08T18:48Z,MIN,True
+Montreal Canadiens,Ivan Demidov,RW,Out,out,2026-12-11T18:18Z,MTL,True
+Montreal Canadiens,Kaiden Guhle,D,Out,out,2026-12-11T17:15Z,MTL,True
+Montreal Canadiens,Alexandre Texier,LW,Day-To-Day,day-to-day,2026-12-11T16:33Z,MTL,False
+Montreal Canadiens,David Reinbacher,D,Day-To-Day,day-to-day,2026-12-11T14:28Z,MTL,False
+Montreal Canadiens,Zack Bolduc,RW,Injured Reserve,"Bolduc (undisclosed) was placed on injured reserve Thursday, per the NHL Media Site.",2026-12-10T18:48Z,MTL,True
+Montreal Canadiens,Chris Kreider,LW,Injured Reserve,"Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",2026-12-10T17:02Z,MTL,True
+New Jersey Devils,Brett Pesce,D,Injured Reserve,Pesce (throat) was moved from regular IR to long-term injured reserve Friday.,2026-12-11T22:30Z,NJD,True
+New Jersey Devils,Cody Glass,C,Injured Reserve,ir,2026-12-11T22:28Z,NJD,True
+New Jersey Devils,Evan Rodrigues,C,Out,out,2026-12-11T17:44Z,NJD,True
+New Jersey Devils,Jesper Bratt,LW,Injured Reserve,"Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1.",2026-12-04T17:07Z,NJD,True
+New Jersey Devils,Johnathan Kovacevic,D,Injured Reserve,Kovacevic (ankle) was moved to long-term injured reserve Friday.,2026-12-04T17:06Z,NJD,True
+New York Islanders,Ryan Pulock,D,Out,"Pulock (shoulder) will not play in each of the Islanders' next two games, Stefen Rosner of NHL.com reports Thursday.",2026-12-10T16:19Z,NYI,True
+New York Islanders,Anthony Duclair,LW,Injured Reserve,Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks.,2026-11-30T00:38Z,NYI,True
+New York Islanders,Kyle Palmieri,C,Injured Reserve,"Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",2026-11-27T15:49Z,NYI,True
+New York Rangers,Eeli Tolvanen,RW,Injured Reserve,"Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",2026-12-10T18:18Z,NYR,True
+New York Rangers,Pavel Dorofeyev,RW,Injured Reserve,"Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",2026-12-05T21:53Z,NYR,True
+New York Rangers,Gabe Perreault,RW,Injured Reserve,"Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post.",2026-11-26T19:38Z,NYR,True
+New York Rangers,Alberts Smits,D,Injured Reserve,"Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",2026-11-21T16:18Z,NYR,True
+New York Rangers,Aidan Thompson,C,Injured Reserve,ir-nr,2026-09-29T16:39Z,NYR,True
+New York Rangers,Adam Sykora,LW,Injured Reserve,ir,2026-09-29T01:35Z,NYR,True
+Ottawa Senators,Warren Foegele,LW,Injured Reserve,ir,2026-12-07T22:09Z,OTT,True
+Ottawa Senators,William Eklund,LW,Injured Reserve,"Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, ""Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,"" Andrew Wilimek of the Senators' official site reports.",2026-12-02T17:56Z,OTT,True
+Philadelphia Flyers,Porter Martone,RW,Out,out,2026-12-11T20:09Z,PHI,True
+Philadelphia Flyers,Dan Vladar,G,Injured Reserve,"Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday.",2026-12-07T16:44Z,PHI,True
+Pittsburgh Penguins,Trevor van Riemsdyk,D,Day-To-Day,Van Riemsdyk will not practice Friday due to an upper-body injury.,2026-12-11T18:28Z,PIT,False
+Pittsburgh Penguins,Elmer Soderblom,LW,Injured Reserve,"Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",2026-12-04T16:08Z,PIT,True
+Pittsburgh Penguins,Egor Chinakhov,RW,Injured Reserve,ir,2026-11-26T03:11Z,PIT,True
+San Jose Sharks,Igor Chernyshov,LW,Injured Reserve,"Chernyshov (upper body) might participate in Saturday's practice, per Curtis Pashelka of The San Jose Mercury News.",2026-12-11T20:16Z,SJS,True
+San Jose Sharks,Quentin Musty,LW,Injured Reserve,"Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",2026-11-15T23:51Z,SJS,True
+San Jose Sharks,Kyle Keyser,G,Injured Reserve,"Keyser (upper body) was placed on non-roster injured reserve by the Sharks on Monday, Curtis Pashelka of The San Jose Mercury News reports.",2026-09-28T22:10Z,SJS,True
+Seattle Kraken,Mackie Samoskevich,RW,Injured Reserve,ir,2026-12-10T17:02Z,SEA,True
+Seattle Kraken,Berkly Catton,C,Injured Reserve,Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.,2026-12-02T19:01Z,SEA,True
+St. Louis Blues,Robert Thomas,C,Day-To-Day,"Thomas (lower body) is considered day-to-day, the team announced Friday.",2026-12-11T22:08Z,STL,False
+St. Louis Blues,Tyler Tucker,D,Injured Reserve,Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.,2026-12-10T17:10Z,STL,True
+St. Louis Blues,Dillon Dube,C,Injured Reserve,"General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",2026-12-07T18:05Z,STL,True
+Tampa Bay Lightning,Nikita Kucherov,RW,Out,out,2026-12-11T18:13Z,TBL,True
+Tampa Bay Lightning,Anthony Cirelli,C,Out,out,2026-12-11T18:05Z,TBL,True
+Tampa Bay Lightning,Sam O'Reilly,RW,Injured Reserve,ir,2026-12-11T00:36Z,TBL,True
+Tampa Bay Lightning,Emil Lilleberg,D,Injured Reserve,ir,2026-12-07T15:54Z,TBL,True
+Tampa Bay Lightning,Brandon Hagel,LW,Injured Reserve,"Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",2026-12-05T16:12Z,TBL,True
+Tampa Bay Lightning,Pontus Holmberg,RW,Injured Reserve,ir,2026-11-27T19:34Z,TBL,True
+Tampa Bay Lightning,Conor Geekie,C,Injured Reserve,Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.,2026-11-24T15:34Z,TBL,True
+Toronto Maple Leafs,Oliver Ekman-Larsson,D,Day-To-Day,day-to-day,2026-12-10T18:18Z,TOR,False
+Toronto Maple Leafs,Chris Tanev,D,Injured Reserve,"Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",2026-11-30T16:35Z,TOR,True
+Toronto Maple Leafs,Marshall Rifai,D,Injured Reserve,ir,2026-10-23T02:22Z,TOR,True
+Toronto Maple Leafs,Cade Webber,D,Injured Reserve,ir-nr,2026-09-29T14:55Z,TOR,True
+Toronto Maple Leafs,Elvis Merzlikins,G,Injured Reserve,"Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",2026-09-29T14:24Z,TOR,True
+Toronto Maple Leafs,William Villeneuve,D,Injured Reserve,ir-nr,2026-09-29T04:30Z,TOR,True
+Utah Mammoth,Mikhail Sergachev,D,Injured Reserve,"Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",2026-11-30T23:23Z,UTA,True
+Utah Mammoth,Michael Carcone,LW,Injured Reserve,ir,2026-11-25T22:58Z,UTA,True
+Utah Mammoth,Maveric Lamoureux,D,Injured Reserve,ir,2026-09-28T21:02Z,UTA,True
+Vancouver Canucks,Jake DeBrusk,LW,Day-To-Day,day-to-day,2026-12-11T14:28Z,VAN,False
+Vancouver Canucks,Elias Pettersson,C,Injured Reserve,"Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday.",2026-12-07T18:50Z,VAN,True
+Vancouver Canucks,Brendan Gallagher,RW,Injured Reserve,"Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",2026-12-07T18:39Z,VAN,True
+Vancouver Canucks,Zeev Buium,D,Injured Reserve,"General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports.",2026-12-07T18:39Z,VAN,True
+Vancouver Canucks,Filip Chytil,C,Injured Reserve,"Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",2026-12-03T18:32Z,VAN,True
+Vancouver Canucks,Guillaume Brisebois,D,Injured Reserve,ir,2026-11-13T22:59Z,VAN,True
+Vancouver Canucks,Mackenzie MacEachern,LW,Injured Reserve,ir-nr,2026-09-29T17:03Z,VAN,True
+Vegas Golden Knights,Tomas Hertl,C,Day-To-Day,day-to-day,2026-12-11T03:02Z,VGK,False
+Washington Capitals,Jakob Chychrun,D,Injured Reserve,Chychrun (upper body) was placed on injured reserve Monday.,2026-11-30T15:11Z,WSH,True
+Washington Capitals,Jordan Kyrou,RW,Injured Reserve,Kyrou (upper body) was put on injured reserve Friday.,2026-11-27T15:11Z,WSH,True
+Winnipeg Jets,Alex Iafallo,LW,Day-To-Day,day-to-day,2026-12-11T14:28Z,WPG,False
+Winnipeg Jets,Mario Ferraro,D,Day-To-Day,day-to-day,2026-12-11T03:50Z,WPG,False
+Winnipeg Jets,Dylan DeMelo,D,Injured Reserve,"DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still ""a ways away"" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",2026-12-10T16:38Z,WPG,True
