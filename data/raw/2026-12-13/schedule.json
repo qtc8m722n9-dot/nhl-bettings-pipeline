@@ -1,0 +1,46 @@
+[
+ {
+  "game_id": 2026020527,
+  "start_utc": "2026-12-13T18:00:00Z",
+  "game_state": "FUT",
+  "home": "CAR",
+  "away": "BOS",
+  "home_name": "Carolina Hurricanes",
+  "away_name": "Boston Bruins",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020528,
+  "start_utc": "2026-12-13T23:00:00Z",
+  "game_state": "FUT",
+  "home": "NYR",
+  "away": "CBJ",
+  "home_name": "New York Rangers",
+  "away_name": "Columbus Blue Jackets",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020529,
+  "start_utc": "2026-12-14T00:00:00Z",
+  "game_state": "FUT",
+  "home": "TOR",
+  "away": "ANA",
+  "home_name": "Toronto Maple Leafs",
+  "away_name": "Anaheim Ducks",
+  "home_b2b": true,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020530,
+  "start_utc": "2026-12-14T01:00:00Z",
+  "game_state": "FUT",
+  "home": "STL",
+  "away": "TBL",
+  "home_name": "St. Louis Blues",
+  "away_name": "Tampa Bay Lightning",
+  "home_b2b": true,
+  "away_b2b": true
+ }
+]
