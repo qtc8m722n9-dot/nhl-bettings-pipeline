@@ -1,0 +1,516 @@
+cand_id,game_key,venue,market,team,player,line,side,price,cost,fair_prob,fair_source,model_raw,model_prob,sog_prob,multiplier,result,detail,close_fair,close_mid,close_bid,close_ask,date,y
+kalshi|TBL@STL|total||1.5|no,TBL@STL,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.013000000000000012,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||1.5|no,BOS@CAR,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.00770000000000004,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||1.5|no,CBJ@NYR,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.010000000000000009,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||1.5|no,ANA@TOR,kalshi,total,,,1.5,no,0.03,0.03203720372037203,,,0.011499999999999955,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||2.5|no,BOS@CAR,kalshi,total,,,2.5,no,0.03,0.03203720372037203,,,0.024399999999999977,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|BOS|5.5|yes,BOS@CAR,kalshi,team_total,BOS,,5.5,yes,0.03,0.03203720372037203,,,0.04575,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|TBL@STL|total||2.5|no,TBL@STL,kalshi,total,,,2.5,no,0.04,0.042688000000000004,,,0.03474999999999995,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||2.5|no,CBJ@NYR,kalshi,total,,,2.5,no,0.04,0.042688000000000004,,,0.029449999999999976,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||2.5|no,ANA@TOR,kalshi,total,,,2.5,no,0.04,0.042688000000000004,,,0.032950000000000035,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|BOS@CAR|spread|BOS|2.5|yes,BOS@CAR,kalshi,spread,BOS,,2.5,yes,0.06,0.06394957983193277,,,0.0731,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||3.5|no,ANA@TOR,kalshi,total,,,3.5,no,0.07,0.07455882352941177,,,0.13749999999999996,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|CAR|1.5|no,BOS@CAR,kalshi,team_total,CAR,,1.5,no,0.08,0.085152,,,0.08679999999999999,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|TBL|5.5|yes,TBL@STL,kalshi,team_total,TBL,,5.5,yes,0.09,0.09573357335733573,,,0.09245,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|TBL@STL|total||9.5|yes,TBL@STL,kalshi,total,,,9.5,yes,0.09,0.09573357335733573,,,0.07575,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||9.5|yes,CBJ@NYR,kalshi,total,,,9.5,yes,0.09,0.09573357335733573,,,0.08825,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||9.5|yes,BOS@CAR,kalshi,total,,,9.5,yes,0.09,0.09573357335733573,,,0.1067,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|CBJ|5.5|yes,CBJ@NYR,kalshi,team_total,CBJ,,5.5,yes,0.09,0.09573357335733573,,,0.07185,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|BOS|4.5|yes,BOS@CAR,kalshi,team_total,BOS,,4.5,yes,0.09,0.09573357335733573,,,0.1179,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|STL|5.5|yes,TBL@STL,kalshi,team_total,STL,,5.5,yes,0.1,0.1063,,,0.07815,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|spread|BOS|1.5|yes,BOS@CAR,kalshi,spread,BOS,,1.5,yes,0.11,0.11685368536853685,,,0.13805,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||3.5|no,BOS@CAR,kalshi,total,,,3.5,no,0.13,0.13791937581274383,,,0.10729999999999995,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|NYR|5.5|yes,CBJ@NYR,kalshi,team_total,NYR,,5.5,yes,0.13,0.13791937581274383,,,0.12565,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|ANA|5.5|yes,ANA@TOR,kalshi,team_total,ANA,,5.5,yes,0.14,0.1484313725490196,,,0.07215,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||3.5|no,CBJ@NYR,kalshi,total,,,3.5,no,0.14,0.1484313725490196,,,0.12680000000000002,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||9.5|yes,ANA@TOR,kalshi,total,,,9.5,yes,0.15,0.15893393393393393,,,0.0827,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|TBL@STL|total||3.5|no,TBL@STL,kalshi,total,,,3.5,no,0.15,0.15893393393393393,,,0.14949999999999997,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||4.5|no,ANA@TOR,kalshi,total,,,4.5,no,0.16,0.169408,,,0.21994999999999998,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|spread|CBJ|2.5|yes,CBJ@NYR,kalshi,spread,CBJ,,2.5,yes,0.16,0.169408,,,0.14095,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||8.5|yes,CBJ@NYR,kalshi,total,,,8.5,yes,0.17,0.1798809523809524,,,0.1915,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|TOR|1.5|no,ANA@TOR,kalshi,team_total,TOR,,1.5,no,0.17,0.1798809523809524,,,0.16354999999999997,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|TBL@STL|spread|STL|2.5|yes,TBL@STL,kalshi,spread,STL,,2.5,yes,0.17,0.1798809523809524,,,0.1682,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|TOR|5.5|yes,ANA@TOR,kalshi,team_total,TOR,,5.5,yes,0.17,0.1798809523809524,,,0.116,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|ANA@TOR|p1_total||0.5|no,ANA@TOR,kalshi,p1_total,,,0.5,no,0.17,0.1798809523809524,,,0.16385000000000005,,,,loss,1P 1-1,,,,,2026-12-13,0
+kalshi|BOS@CAR|p1_total||0.5|no,BOS@CAR,kalshi,p1_total,,,0.5,no,0.18,0.19034234234234235,,,0.14649999999999996,,,,loss,1P 1-1,,,,,2026-12-13,0
+kalshi|TBL@STL|total||8.5|yes,TBL@STL,kalshi,total,,,8.5,yes,0.18,0.19034234234234235,,,0.1696,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|NYR|1.5|no,CBJ@NYR,kalshi,team_total,NYR,,1.5,no,0.19,0.20077946768060836,,,0.1523,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|spread|ANA|2.5|yes,ANA@TOR,kalshi,spread,ANA,,2.5,yes,0.19,0.20077946768060836,,,0.1503,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|p1_total||0.5|no,CBJ@NYR,kalshi,p1_total,,,0.5,no,0.19,0.20077946768060836,,,0.16235,,,,loss,1P 1-0,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|adam fantilli|1.5|yes,CBJ@NYR,underdog,player_points,,Adam Fantilli,1.5,yes,0.2024706378124427,0.2024706378124427,,,,,,2.64,loss,Adam Fantilli 0 points,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|CBJ|4.5|yes,CBJ@NYR,kalshi,team_total,CBJ,,4.5,yes,0.2,0.2112,,,0.1781,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|TBL|1.5|no,TBL@STL,kalshi,team_total,TBL,,1.5,no,0.2,0.2112,,,0.18735000000000002,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||4.5|no,BOS@CAR,kalshi,total,,,4.5,no,0.2,0.2112,,,0.18479999999999996,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|matthew knies|1.5|yes,CBJ@NYR,underdog,player_points,,Matthew Knies,1.5,yes,0.21466766418668623,0.21466766418668623,,,,,,2.49,loss,Matthew Knies 1 points,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|ANA|1.5|no,ANA@TOR,kalshi,team_total,ANA,,1.5,no,0.21,0.22161764705882353,,,0.23014999999999997,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|TBL@STL|p1_total||0.5|no,TBL@STL,kalshi,p1_total,,,0.5,no,0.21,0.22161764705882353,,,0.17100000000000004,,,,loss,1P 1-2,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|CAR|2.5|no,BOS@CAR,kalshi,team_total,CAR,,2.5,no,0.21,0.22161764705882353,,,0.21175,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||8.5|yes,BOS@CAR,kalshi,total,,,8.5,yes,0.21,0.22161764705882353,,,0.21655,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|BOS@CAR|p1_result|BOS|nan|yes,BOS@CAR,kalshi,p1_result,BOS,,,yes,0.21,0.22161764705882353,,,0.2222,,,,loss,1P BOS 1-1 CAR,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|STL|1.5|no,TBL@STL,kalshi,team_total,STL,,1.5,no,0.22,0.23202643171806167,,,0.21889999999999998,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|BOS|3.5|yes,BOS@CAR,kalshi,team_total,BOS,,3.5,yes,0.22,0.23202643171806167,,,0.2572,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|CAR|5.5|yes,BOS@CAR,kalshi,team_total,CAR,,5.5,yes,0.22,0.23202643171806167,,,0.2133,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|STL|4.5|yes,TBL@STL,kalshi,team_total,STL,,4.5,yes,0.22,0.23202643171806167,,,0.1855,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|ml|CAR|nan|no,BOS@CAR,kalshi,ml,CAR,,,no,0.23,0.2424193548387097,0.2115704165140374,pinnacle,0.27425,0.25350493804659785,,,loss,BOS 1-4 CAR,0.19840369929377677,0.195,0.19,0.2,2026-12-13,0
+kalshi|TBL@STL|total||4.5|no,TBL@STL,kalshi,total,,,4.5,no,0.23,0.2424193548387097,,,0.23745000000000005,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|TBL@STL|spread|TBL|2.5|yes,TBL@STL,kalshi,spread,TBL,,2.5,yes,0.23,0.2424193548387097,,,0.2088,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|spread|NYR|2.5|yes,CBJ@NYR,kalshi,spread,NYR,,2.5,yes,0.23,0.2424193548387097,,,0.2497,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|BOS@CAR|ml|BOS|nan|yes,BOS@CAR,kalshi,ml,BOS,,,yes,0.23,0.2424193548387097,0.21157041651403746,pinnacle,0.27425,0.2535049380465979,,,loss,BOS 1-4 CAR,0.19840369929377696,0.195,0.19,0.2,2026-12-13,0
+kalshi|ANA@TOR|spread|TOR|2.5|yes,ANA@TOR,kalshi,spread,TOR,,2.5,yes,0.24,0.2527884615384615,,,0.23855,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|spread|CBJ|1.5|yes,CBJ@NYR,kalshi,spread,CBJ,,1.5,yes,0.24,0.2527884615384615,,,0.24215,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||4.5|no,CBJ@NYR,kalshi,total,,,4.5,no,0.24,0.2527884615384615,,,0.20725000000000005,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|CBJ|1.5|no,CBJ@NYR,kalshi,team_total,CBJ,,1.5,no,0.24,0.2527884615384615,,,0.22535000000000005,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|TBL@STL|team_total|TBL|4.5|yes,TBL@STL,kalshi,team_total,TBL,,4.5,yes,0.25,0.263125,,,0.21595,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|TBL@STL|spread|STL|1.5|yes,TBL@STL,kalshi,spread,STL,,1.5,yes,0.26,0.27348958333333334,,,0.28,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||7.5|yes,CBJ@NYR,kalshi,total,,,7.5,yes,0.26,0.27348958333333334,,,0.27,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|NYR|4.5|yes,CBJ@NYR,kalshi,team_total,NYR,,4.5,yes,0.26,0.27348958333333334,,,0.26805,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|adam fox|1.5|yes,CBJ@NYR,underdog,player_points,,Adam Fox,1.5,yes,0.2828161290078565,0.2828161290078565,,,,,,1.89,loss,Adam Fox 0 points,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|ANA|4.5|yes,ANA@TOR,kalshi,team_total,ANA,,4.5,yes,0.27,0.28381081081081083,,,0.1769,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|TBL@STL|total||7.5|yes,TBL@STL,kalshi,total,,,7.5,yes,0.27,0.28381081081081083,,,0.2401,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|p1_total||2.5|yes,CBJ@NYR,kalshi,p1_total,,,2.5,yes,0.27,0.28381081081081083,,,0.28055,,,,loss,1P 1-0,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||8.5|yes,ANA@TOR,kalshi,total,,,8.5,yes,0.28,0.29411764705882354,,,0.17935,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|ANA@TOR|spread|ANA|1.5|yes,ANA@TOR,kalshi,spread,ANA,,1.5,yes,0.28,0.29411764705882354,,,0.25675,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|TBL@STL|p1_total||2.5|yes,TBL@STL,kalshi,p1_total,,,2.5,yes,0.28,0.29411764705882354,,,0.26115,,,,win,1P 1-2,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||7.5|yes,BOS@CAR,kalshi,total,,,7.5,yes,0.29,0.30441860465116277,,,0.30425,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|BOS@CAR|p1_total||2.5|yes,BOS@CAR,kalshi,p1_total,,,2.5,yes,0.29,0.30441860465116277,,,0.30295,,,,loss,1P 1-1,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|zach werenski|1.5|yes,CBJ@NYR,underdog,player_points,,Zach Werenski,1.5,yes,0.31628549338748446,0.31628549338748446,,,,,,1.69,loss,Zach Werenski 0 points,,,,,2026-12-13,0
+kalshi|CBJ@NYR|p1_result|CBJ|nan|yes,CBJ@NYR,kalshi,p1_result,CBJ,,,yes,0.32,0.3352564102564103,,,0.30075,,,,win,1P CBJ 1-0 NYR,,,,,2026-12-13,1
+kalshi|ANA@TOR|team_total|TOR|2.5|no,ANA@TOR,kalshi,team_total,TOR,,2.5,no,0.32,0.3352564102564103,,,0.34704999999999997,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||5.5|no,ANA@TOR,kalshi,total,,,5.5,no,0.32,0.3352564102564103,,,0.43289999999999995,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|TOR|4.5|yes,ANA@TOR,kalshi,team_total,TOR,,4.5,yes,0.32,0.3352564102564103,,,0.2458,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|TBL@STL|p1_result|STL|nan|yes,TBL@STL,kalshi,p1_result,STL,,,yes,0.32,0.3352564102564103,,,0.3244,,,,win,1P TBL 1-2 STL,,,,,2026-12-13,1
+kalshi|BOS@CAR|p1_result|TIE|nan|yes,BOS@CAR,kalshi,p1_result,TIE,,,yes,0.33,0.3454785478547855,,,0.29915,,,,win,1P BOS 1-1 CAR,,,,,2026-12-13,1
+kalshi|ANA@TOR|p1_result|TIE|nan|yes,ANA@TOR,kalshi,p1_result,TIE,,,yes,0.33,0.3454785478547855,,,0.32585,,,,win,1P ANA 1-1 TOR,,,,,2026-12-13,1
+kalshi|TBL@STL|spread|TBL|1.5|yes,TBL@STL,kalshi,spread,TBL,,1.5,yes,0.33,0.3454785478547855,0.3169867083257894,pinnacle,0.3305,0.28180766524956724,,,win,TBL 7-2 STL,0.3211323091456609,0.325,0.32,0.33,2026-12-13,1
+kalshi|TBL@STL|p1_result|TIE|nan|yes,TBL@STL,kalshi,p1_result,TIE,,,yes,0.34,0.35571428571428576,,,0.3337,,,,loss,1P TBL 1-2 STL,,,,,2026-12-13,0
+kalshi|CBJ@NYR|spread|NYR|1.5|yes,CBJ@NYR,kalshi,spread,NYR,,1.5,yes,0.34,0.35571428571428576,0.33095630654042585,pinnacle,0.37515,0.30550646462937653,,,loss,CBJ 1-2 NYR,0.3154152876872026,0.325,0.32,0.33,2026-12-13,0
+kalshi|ANA@TOR|p1_total||2.5|yes,ANA@TOR,kalshi,p1_total,,,2.5,yes,0.34,0.35571428571428576,,,0.26705,,,,loss,1P 1-1,,,,,2026-12-13,0
+kalshi|ANA@TOR|p1_result|ANA|nan|yes,ANA@TOR,kalshi,p1_result,ANA,,,yes,0.34,0.35571428571428576,,,0.30585,,,,loss,1P ANA 1-1 TOR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|p1_result|TIE|nan|yes,CBJ@NYR,kalshi,p1_result,TIE,,,yes,0.35,0.3659298245614035,,,0.32515,,,,loss,1P CBJ 1-0 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|spread|TOR|1.5|yes,ANA@TOR,kalshi,spread,TOR,,1.5,yes,0.35,0.3659298245614035,0.32984511367100733,pinnacle,0.3662,0.3023073900076017,,,loss,ANA 4-3 TOR,0.34441746536579093,0.345,0.34,0.35,2026-12-13,0
+kalshi|BOS@CAR|team_total|BOS|1.5|no,BOS@CAR,kalshi,team_total,BOS,,1.5,no,0.35,0.3659298245614035,,,0.3094,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|TBL@STL|p1_result|TBL|nan|yes,TBL@STL,kalshi,p1_result,TBL,,,yes,0.36,0.37613718411552344,,,0.3419,,,,loss,1P TBL 1-2 STL,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|ANA|2.5|no,ANA@TOR,kalshi,team_total,ANA,,2.5,no,0.37,0.3863333333333333,,,0.43965,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|CBJ|3.5|yes,CBJ@NYR,kalshi,team_total,CBJ,,3.5,yes,0.37,0.3863333333333333,,,0.34895,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|p1_result|TOR|nan|yes,ANA@TOR,kalshi,p1_result,TOR,,,yes,0.37,0.3863333333333333,,,0.3683,,,,loss,1P ANA 1-1 TOR,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||7.5|yes,ANA@TOR,kalshi,total,,,7.5,yes,0.37,0.3863333333333333,,,0.2535,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|fraser minten|0.5|yes,BOS@CAR,underdog,player_points,,Fraser Minten,0.5,yes,0.395942580610999,0.395942580610999,,,,,,1.35,loss,Fraser Minten 0 points,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|STL|3.5|yes,TBL@STL,kalshi,team_total,STL,,3.5,yes,0.38,0.3965019011406844,,,0.3606,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|NYR|2.5|no,CBJ@NYR,kalshi,team_total,NYR,,2.5,no,0.38,0.3965019011406844,,,0.3257,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|p1_result|NYR|nan|yes,CBJ@NYR,kalshi,p1_result,NYR,,,yes,0.38,0.3965019011406844,,,0.3741,,,,loss,1P CBJ 1-0 NYR,,,,,2026-12-13,0
+underdog|ANA@TOR|player_sog|cutter gauthier|2.5|no,ANA@TOR,underdog,player_sog,,Cutter Gauthier,2.5,no,0.39889737598869307,0.39889737598869307,,,,,0.28371128021097314,1.34,loss,Cutter Gauthier 3 sog,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|TBL|2.5|no,TBL@STL,kalshi,team_total,TBL,,2.5,no,0.39,0.4066796875,,,0.3791,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|CAR|3.5|no,BOS@CAR,kalshi,team_total,CAR,,3.5,no,0.4,0.4168,,,0.3983,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|CAR|4.5|yes,BOS@CAR,kalshi,team_total,CAR,,4.5,yes,0.4,0.4168,,,0.3877,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|jake guentzel|0.5|no,TBL@STL,underdog,player_points,,Jake Guentzel,0.5,no,0.4175956904881631,0.4175956904881631,,,,,,1.28,loss,Jake Guentzel 2 points,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||5.5|no,BOS@CAR,kalshi,total,,,5.5,no,0.41,0.42695473251028804,,,0.38,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|ANA@TOR|p1_total||1.5|no,ANA@TOR,kalshi,p1_total,,,1.5,no,0.41,0.42695473251028804,0.396916309954938,consensus,0.46614999999999995,,,,loss,1P 1-1,0.3968873684008083,0.395,0.39,0.4,2026-12-13,0
+kalshi|BOS@CAR|team_total|BOS|2.5|yes,BOS@CAR,kalshi,team_total,BOS,,2.5,yes,0.41,0.42695473251028804,,,0.453,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|k andre miller|0.5|yes,BOS@CAR,underdog,player_points,,K'Andre Miller,0.5,yes,0.43457112506085266,0.43457112506085266,,,,,,1.23,loss,K'Andre Miller 0 points,,,,,2026-12-13,0
+kalshi|BOS@CAR|spread|CAR|2.5|yes,BOS@CAR,kalshi,spread,CAR,,2.5,yes,0.42,0.4370588235294117,0.4324758054332559,pinnacle,0.39885,0.40758707923020787,,,win,BOS 1-4 CAR,0.46076709427667223,0.46499999999999997,0.46,0.47,2026-12-13,1
+underdog|CBJ@NYR|player_points|sean monahan|0.5|yes,CBJ@NYR,underdog,player_points,,Sean Monahan,0.5,yes,0.4381331834629908,0.4381331834629908,,,,,,1.22,loss,Sean Monahan 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|alexander nikishin|0.5|yes,BOS@CAR,underdog,player_points,,Alexander Nikishin,0.5,yes,0.44543540318737396,0.44543540318737396,,,,,,1.2,loss,Alexander Nikishin 0 points,,,,,2026-12-13,0
+kalshi|TBL@STL|total||5.5|no,TBL@STL,kalshi,total,,,5.5,no,0.43,0.44719827586206895,,,0.45730000000000004,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|CBJ@NYR|ml|NYR|nan|no,CBJ@NYR,kalshi,ml,NYR,,,no,0.43,0.44719827586206895,0.43534184629854944,pinnacle,0.41935,0.43173209313648014,,,loss,CBJ 1-2 NYR,0.46287938648095184,0.455,0.45,0.46,2026-12-13,0
+kalshi|ANA@TOR|total||6.5|no,ANA@TOR,kalshi,total,,,6.5,no,0.43,0.44719827586206895,0.4271489525583557,consensus,0.55055,,,,loss,ANA 4-3 TOR,0.42527734915606785,0.435,0.43,0.44,2026-12-13,0
+underdog|ANA@TOR|player_points|mikael granlund|0.5|no,ANA@TOR,underdog,player_points,,Mikael Granlund,0.5,no,0.45298515578377013,0.45298515578377013,,,,,,1.18,win,Mikael Granlund 0 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|jordan martinook|0.5|yes,BOS@CAR,underdog,player_points,,Jordan Martinook,0.5,yes,0.45685682378192205,0.45685682378192205,,,,,,1.17,loss,Jordan Martinook 0 points,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|charlie coyle|1.5|no,CBJ@NYR,underdog,player_sog,,Charlie Coyle,1.5,no,0.45685682378192205,0.45685682378192205,,,,,0.358462378730492,1.17,loss,Charlie Coyle 2 sog,,,,,2026-12-13,0
+kalshi|BOS@CAR|spread|CAR|1.5|no,BOS@CAR,kalshi,spread,CAR,,1.5,no,0.44,0.4572687224669604,0.4267284436629065,consensus,0.4576,0.41758337696662123,,,loss,BOS 1-4 CAR,0.397500028144542,0.395,0.39,0.4,2026-12-13,0
+kalshi|CBJ@NYR|ml|CBJ|nan|yes,CBJ@NYR,kalshi,ml,CBJ,,,yes,0.44,0.4572687224669604,0.4353418462985495,pinnacle,0.41935,0.43173209313648014,,,loss,CBJ 1-2 NYR,0.46287938648095184,0.46499999999999997,0.46,0.47,2026-12-13,0
+kalshi|CBJ@NYR|total||5.5|no,CBJ@NYR,kalshi,total,,,5.5,no,0.44,0.4572687224669604,0.4448061342370697,consensus,0.41769999999999996,,,,win,CBJ 1-2 NYR,,0.435,0.43,0.44,2026-12-13,1
+kalshi|TBL@STL|team_total|TBL|3.5|yes,TBL@STL,kalshi,team_total,TBL,,3.5,yes,0.44,0.4572687224669604,,,0.4039,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|dylan holloway|2.5|yes,TBL@STL,underdog,player_sog,,Dylan Holloway,2.5,yes,0.4607952446765938,0.4607952446765938,,,,,0.3652695805072652,1.16,loss,Dylan Holloway 1 sog,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|cutter gauthier|0.5|no,ANA@TOR,underdog,player_points,,Cutter Gauthier,0.5,no,0.4648021598476946,0.4648021598476946,,,,,,1.15,loss,Cutter Gauthier 2 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|casey mittelstadt|1.5|yes,BOS@CAR,underdog,player_sog,,Casey Mittelstadt,1.5,yes,0.4648021598476946,0.4648021598476946,,,,,0.36326908621987264,1.15,loss,Casey Mittelstadt 1 sog,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|STL|2.5|no,TBL@STL,kalshi,team_total,STL,,2.5,no,0.45,0.46734234234234234,,,0.4222,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|total||6.5|yes,CBJ@NYR,kalshi,total,,,6.5,yes,0.45,0.46734234234234234,,,0.469,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|NYR|3.5|yes,CBJ@NYR,kalshi,team_total,NYR,,3.5,yes,0.45,0.46734234234234234,,,0.46565,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|BOS@CAR|p1_total||1.5|no,BOS@CAR,kalshi,p1_total,,,1.5,no,0.45,0.46734234234234234,0.44035402710440863,pinnacle,0.42345,,,,loss,1P 1-1,0.42008192694499114,0.42,0.41,0.43,2026-12-13,0
+underdog|BOS@CAR|player_sog|taylor hall|1.5|no,BOS@CAR,underdog,player_sog,,Taylor Hall,1.5,no,0.46887937177618316,0.46887937177618316,,,,,0.37919717508728956,1.14,win,Taylor Hall 0 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|jimmy snuggerud|2.5|yes,TBL@STL,underdog,player_sog,,Jimmy Snuggerud,2.5,yes,0.47302874674765377,0.47302874674765377,,,,,0.35393306925432744,1.13,loss,Jimmy Snuggerud 1 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|nikolaj ehlers|0.5|no,BOS@CAR,underdog,player_points,,Nikolaj Ehlers,0.5,no,0.47302874674765377,0.47302874674765377,,,,,,1.13,win,Nikolaj Ehlers 0 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|nikolaj ehlers|2.5|yes,BOS@CAR,underdog,player_sog,,Nikolaj Ehlers,2.5,yes,0.47302874674765377,0.47302874674765377,,,,,0.3723438762924677,1.13,win,Nikolaj Ehlers 6 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|mika zibanejad|2.5|yes,CBJ@NYR,underdog,player_sog,,Mika Zibanejad,2.5,yes,0.47302874674765377,0.47302874674765377,0.4275370112309486,pinnacle,,,0.3069021195613246,1.13,win,Mika Zibanejad 3 sog,0.42391260617072263,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|zach werenski|2.5|no,CBJ@NYR,underdog,player_sog,,Zach Werenski,2.5,no,0.47302874674765377,0.47302874674765377,,,,,0.4337157246736344,1.13,loss,Zach Werenski 4 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|jimmy snuggerud|0.5|no,TBL@STL,underdog,player_points,,Jimmy Snuggerud,0.5,no,0.47725221770075776,0.47725221770075776,,,,,,1.12,loss,Jimmy Snuggerud 1 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|anton wahlberg|0.5|yes,ANA@TOR,underdog,player_points,,Anton Wahlberg,0.5,yes,0.47725221770075776,0.47725221770075776,,,,,,1.12,loss,Anton Wahlberg 0 points,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|adam fox|1.5|no,CBJ@NYR,underdog,player_sog,,Adam Fox,1.5,no,0.47725221770075776,0.47725221770075776,,,,,0.5534332400651321,1.12,loss,Adam Fox 3 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|jj peterka|1.5|no,BOS@CAR,underdog,player_sog,,JJ Peterka,1.5,no,0.47725221770075776,0.47725221770075776,0.42377328038959317,pinnacle,,,0.42152715126958407,1.12,loss,JJ Peterka 2 sog,0.4249270924465328,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|will cuylle|0.5|yes,CBJ@NYR,underdog,player_points,,Will Cuylle,0.5,yes,0.47725221770075776,0.47725221770075776,,,,,,1.12,win,Will Cuylle 1 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|cole sillinger|1.5|yes,CBJ@NYR,underdog,player_sog,,Cole Sillinger,1.5,yes,0.47725221770075776,0.47725221770075776,,,,,0.4218178204027697,1.12,loss,Cole Sillinger 1 sog,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|alex killorn|0.5|yes,ANA@TOR,underdog,player_points,,Alex Killorn,0.5,yes,0.47725221770075776,0.47725221770075776,,,,,,1.12,loss,Alex Killorn 0 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_sog|stian solberg|1.5|no,ANA@TOR,underdog,player_sog,,Stian Solberg,1.5,no,0.47725221770075776,0.47725221770075776,,,,,0.4676975285470031,1.12,loss,Stian Solberg 2 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|ilya mikheyev|1.5|no,TBL@STL,underdog,player_sog,,Ilya Mikheyev,1.5,no,0.4815517872295934,0.4815517872295934,,,,,0.5195086610331933,1.11,loss,Ilya Mikheyev 3 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|charlie mcavoy|0.5|yes,BOS@CAR,underdog,player_points,,Charlie McAvoy,0.5,yes,0.4815517872295934,0.4815517872295934,,,,,,1.11,loss,Charlie McAvoy 0 points,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|will cuylle|2.5|yes,CBJ@NYR,underdog,player_sog,,Will Cuylle,2.5,yes,0.4815517872295934,0.4815517872295934,0.3661786419297462,pinnacle,,,0.3694020270389884,1.11,win,Will Cuylle 5 sog,0.36617864192974614,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|mason mctavish|1.5|no,TBL@STL,underdog,player_sog,,Mason McTavish,1.5,no,0.4815517872295934,0.4815517872295934,,,,,0.4146647357669456,1.11,win,Mason McTavish 0 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|pavel buchnevich|0.5|yes,TBL@STL,underdog,player_points,,Pavel Buchnevich,0.5,yes,0.4815517872295934,0.4815517872295934,,,,,,1.11,loss,Pavel Buchnevich 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|sebastian aho|2.5|no,BOS@CAR,underdog,player_sog,,Sebastian Aho,2.5,no,0.4815517872295934,0.4815517872295934,0.42007778585515265,pinnacle,,,0.5162599656325835,1.11,loss,Sebastian Aho 3 sog,0.43834847357823914,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|brayden point|2.5|yes,TBL@STL,underdog,player_sog,,Brayden Point,2.5,yes,0.4815517872295934,0.4815517872295934,,,,,0.39762184628240393,1.11,loss,Brayden Point 2 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|tye kartye|0.5|yes,CBJ@NYR,underdog,player_points,,Tye Kartye,0.5,yes,0.4815517872295934,0.4815517872295934,,,,,,1.11,loss,Tye Kartye 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|fraser minten|1.5|yes,BOS@CAR,underdog,player_sog,,Fraser Minten,1.5,yes,0.48592953074986245,0.48592953074986245,,,,,0.5048688393382322,1.1,loss,Fraser Minten 0 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|seth jarvis|2.5|yes,BOS@CAR,underdog,player_sog,,Seth Jarvis,2.5,yes,0.48592953074986245,0.48592953074986245,,,,,0.41382748273104153,1.1,win,Seth Jarvis 3 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|j t miller|2.5|yes,CBJ@NYR,underdog,player_sog,,J.T. Miller,2.5,yes,0.48592953074986245,0.48592953074986245,0.4027236024677356,pinnacle,,,0.3284400369731988,1.1,win,J.T. Miller 3 sog,0.3986931458475813,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|gage goncalves|1.5|no,TBL@STL,underdog,player_sog,,Gage Goncalves,1.5,no,0.48592953074986245,0.48592953074986245,,,,,0.5993786986042402,1.1,loss,Gage Goncalves 2 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|jordan staal|0.5|yes,BOS@CAR,underdog,player_points,,Jordan Staal,0.5,yes,0.48592953074986245,0.48592953074986245,,,,,,1.1,win,Jordan Staal 1 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|alexis lafreniere|2.5|yes,CBJ@NYR,underdog,player_sog,,Alexis Lafrenière,2.5,yes,0.48592953074986245,0.48592953074986245,,,,,,1.1,loss,Alexis Lafrenière 1 sog,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|ANA|3.5|yes,ANA@TOR,kalshi,team_total,ANA,,3.5,yes,0.47,0.48745283018867924,,,0.35035,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||6.5|yes,BOS@CAR,kalshi,total,,,6.5,yes,0.47,0.48745283018867924,0.47758099506868734,pinnacle,0.5034,,,,loss,BOS 1-4 CAR,0.4952222869160193,0.495,0.49,0.5,2026-12-13,0
+kalshi|TBL@STL|ml|TBL|nan|no,TBL@STL,kalshi,ml,TBL,,,no,0.47,0.48745283018867924,0.45436151194212937,pinnacle,0.47095,0.46468349857532787,,,loss,TBL 7-2 STL,0.44716978348462677,0.445,0.44,0.45,2026-12-13,0
+kalshi|CBJ@NYR|team_total|CBJ|2.5|no,CBJ@NYR,kalshi,team_total,CBJ,,2.5,no,0.47,0.48745283018867924,,,0.44079999999999997,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|TBL@STL|ml|STL|nan|yes,TBL@STL,kalshi,ml,STL,,,yes,0.47,0.48745283018867924,0.45436151194212937,pinnacle,0.47095,0.46468349857532787,,,loss,TBL 7-2 STL,0.4471697834846269,0.455,0.45,0.46,2026-12-13,0
+kalshi|TBL@STL|total||6.5|yes,TBL@STL,kalshi,total,,,6.5,yes,0.47,0.48745283018867924,0.4611677833901231,consensus,0.4336,,,,win,TBL 7-2 STL,,0.415,0.41,0.42,2026-12-13,1
+kalshi|ANA@TOR|ml|TOR|nan|no,ANA@TOR,kalshi,ml,TOR,,,no,0.47,0.48745283018867924,0.45963228355837016,pinnacle,0.43300000000000005,0.4497002737132954,,,win,ANA 4-3 TOR,0.4382432742921226,0.445,0.44,0.45,2026-12-13,1
+underdog|ANA@TOR|player_points|jackson lacombe|0.5|no,ANA@TOR,underdog,player_points,,Jackson LaCombe,0.5,no,0.49038759983931074,0.49038759983931074,,,,,,1.09,loss,Jackson LaCombe 2 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|sean walker|1.5|no,BOS@CAR,underdog,player_sog,,Sean Walker,1.5,no,0.49038759983931074,0.49038759983931074,,,,,0.41978721596188817,1.09,loss,Sean Walker 3 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|ryan mcleod|0.5|yes,CBJ@NYR,underdog,player_points,,Ryan McLeod,0.5,yes,0.49038759983931074,0.49038759983931074,,,,,,1.09,loss,Ryan McLeod 0 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|ilya mikheyev|0.5|yes,TBL@STL,underdog,player_points,,Ilya Mikheyev,0.5,yes,0.49038759983931074,0.49038759983931074,,,,,,1.09,win,Ilya Mikheyev 2 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|philip broberg|0.5|yes,TBL@STL,underdog,player_points,,Philip Broberg,0.5,yes,0.49038759983931074,0.49038759983931074,,,,,,1.09,win,Philip Broberg 1 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|logan stankoven|2.5|no,BOS@CAR,underdog,player_sog,,Logan Stankoven,2.5,no,0.49038759983931074,0.49038759983931074,,,,,0.4879768828018698,1.09,win,Logan Stankoven 1 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|morgan geekie|1.5|no,BOS@CAR,underdog,player_sog,,Morgan Geekie,1.5,no,0.49038759983931074,0.49038759983931074,0.4410934963547205,pinnacle,,,0.49899983345426946,1.09,loss,Morgan Geekie 3 sog,0.4421979590434063,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|tye kartye|1.5|no,CBJ@NYR,underdog,player_sog,,Tye Kartye,1.5,no,0.4949282257637488,0.4949282257637488,,,,,0.40714975956897026,1.08,loss,Tye Kartye 4 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|casey mittelstadt|0.5|yes,BOS@CAR,underdog,player_points,,Casey Mittelstadt,0.5,yes,0.4949282257637488,0.4949282257637488,,,,,,1.08,win,Casey Mittelstadt 1 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|vladimir tarasenko|1.5|no,CBJ@NYR,underdog,player_sog,,Vladimir Tarasenko,1.5,no,0.4949282257637488,0.4949282257637488,,,,,0.48046404196644477,1.08,loss,Vladimir Tarasenko 4 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|yanni gourde|0.5|yes,TBL@STL,underdog,player_points,,Yanni Gourde,0.5,yes,0.4949282257637488,0.4949282257637488,,,,,,1.08,loss,Yanni Gourde 0 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_sog|mikael granlund|1.5|no,ANA@TOR,underdog,player_sog,,Mikael Granlund,1.5,no,0.4949282257637488,0.4949282257637488,,,,,0.3997916371106982,1.08,win,Mikael Granlund 1 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|shayne gostisbehere|1.5|no,BOS@CAR,underdog,player_sog,,Shayne Gostisbehere,1.5,no,0.4949282257637488,0.4949282257637488,,,,,0.5132886657193952,1.08,win,Shayne Gostisbehere 0 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|shayne gostisbehere|0.5|no,BOS@CAR,underdog,player_points,,Shayne Gostisbehere,0.5,no,0.4949282257637488,0.4949282257637488,,,,,,1.08,win,Shayne Gostisbehere 0 points,,,,,2026-12-13,1
+kalshi|ANA@TOR|ml|ANA|nan|yes,ANA@TOR,kalshi,ml,ANA,,,yes,0.48,0.4975,0.4596322835583704,pinnacle,0.433,0.44970027371329563,,,win,ANA 4-3 TOR,0.43824327429212273,0.445,0.44,0.45,2026-12-13,1
+kalshi|TBL@STL|p1_total||1.5|no,TBL@STL,kalshi,p1_total,,,1.5,no,0.48,0.4975,0.4610245436906829,pinnacle,0.47535000000000005,,,,loss,1P 1-2,0.4609193375245081,0.455,0.45,0.46,2026-12-13,0
+kalshi|CBJ@NYR|p1_total||1.5|no,CBJ@NYR,kalshi,p1_total,,,1.5,no,0.48,0.4975,0.468695093647408,pinnacle,0.4569,,,,win,1P 1-0,0.45662672026341644,0.45999999999999996,0.45,0.47,2026-12-13,1
+underdog|CBJ@NYR|player_points|charlie coyle|0.5|yes,CBJ@NYR,underdog,player_points,,Charlie Coyle,0.5,yes,0.49955372320079316,0.49955372320079316,,,,,,1.07,win,Charlie Coyle 1 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|kent johnson|1.5|no,CBJ@NYR,underdog,player_sog,,Kent Johnson,1.5,no,0.49955372320079316,0.49955372320079316,,,,,0.36983361202326615,1.07,loss,Kent Johnson 2 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|vladislav gavrikov|1.5|yes,CBJ@NYR,underdog,player_sog,,Vladislav Gavrikov,1.5,yes,0.49955372320079316,0.49955372320079316,,,,,0.44398790099517627,1.07,loss,Vladislav Gavrikov 0 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|andrei svechnikov|2.5|no,BOS@CAR,underdog,player_sog,,Andrei Svechnikov,2.5,no,0.49955372320079316,0.49955372320079316,0.44705748619479413,pinnacle,,,0.5013484807615943,1.07,win,Andrei Svechnikov 1 sog,0.4610857293353814,,,,2026-12-13,1
+underdog|ANA@TOR|player_points|tristan luneau|0.5|yes,ANA@TOR,underdog,player_points,,Tristan Luneau,0.5,yes,0.49955372320079316,0.49955372320079316,,,,,,1.07,loss,Tristan Luneau 0 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|jake neighbours|1.5|yes,TBL@STL,underdog,player_sog,,Jake Neighbours,1.5,yes,0.49955372320079316,0.49955372320079316,,,,,0.47948864446227835,1.07,loss,Jake Neighbours 1 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|valeri nichushkin|0.5|yes,CBJ@NYR,underdog,player_points,,Valeri Nichushkin,0.5,yes,0.5042664941743856,0.5042664941743856,,,,,,1.06,loss,Valeri Nichushkin 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|sean walker|0.5|yes,BOS@CAR,underdog,player_points,,Sean Walker,0.5,yes,0.5042664941743856,0.5042664941743856,,,,,,1.06,loss,Sean Walker 0 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|stian solberg|0.5|yes,ANA@TOR,underdog,player_points,,Stian Solberg,0.5,yes,0.5042664941743856,0.5042664941743856,,,,,,1.06,loss,Stian Solberg 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|pavel zacha|1.5|no,BOS@CAR,underdog,player_sog,,Pavel Zacha,1.5,no,0.5090690322141417,0.5090690322141417,0.48646030463369283,pinnacle,,,0.5090995992663386,1.05,win,Pavel Zacha 0 sog,0.5022402345832417,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|vladimir tarasenko|0.5|yes,CBJ@NYR,underdog,player_points,,Vladimir Tarasenko,0.5,yes,0.5090690322141417,0.5090690322141417,,,,,,1.05,win,Vladimir Tarasenko 1 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|matthew knies|1.5|no,CBJ@NYR,underdog,player_sog,,Matthew Knies,1.5,no,0.5090690322141417,0.5090690322141417,,,,,0.3989677524377647,1.05,win,Matthew Knies 0 sog,,,,,2026-12-13,1
+underdog|ANA@TOR|player_points|leo carlsson|0.5|no,ANA@TOR,underdog,player_points,,Leo Carlsson,0.5,no,0.5090690322141417,0.5090690322141417,,,,,,1.05,loss,Leo Carlsson 3 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|mason mctavish|0.5|yes,TBL@STL,underdog,player_points,,Mason McTavish,0.5,yes,0.5090690322141417,0.5090690322141417,,,,,,1.05,loss,Mason McTavish 0 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_sog|leo carlsson|1.5|no,ANA@TOR,underdog,player_sog,,Leo Carlsson,1.5,no,0.5090690322141417,0.5090690322141417,,,,,0.46954463309252636,1.05,loss,Leo Carlsson 8 sog,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|beckett sennecke|0.5|no,ANA@TOR,underdog,player_points,,Beckett Sennecke,0.5,no,0.5090690322141417,0.5090690322141417,,,,,,1.05,win,Beckett Sennecke 0 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|jake guentzel|2.5|no,TBL@STL,underdog,player_sog,,Jake Guentzel,2.5,no,0.5139639267546623,0.5139639267546623,,,,,0.49639907955967244,1.04,win,Jake Guentzel 1 sog,,,,,2026-12-13,1
+underdog|ANA@TOR|player_sog|alex killorn|1.5|no,ANA@TOR,underdog,player_sog,,Alex Killorn,1.5,no,0.5139639267546623,0.5139639267546623,,,,,0.5414925335888154,1.04,win,Alex Killorn 1 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|adam fantilli|2.5|yes,CBJ@NYR,underdog,player_sog,,Adam Fantilli,2.5,yes,0.5139639267546623,0.5139639267546623,,,,,0.5009476325384852,1.04,loss,Adam Fantilli 1 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|connor mcmichael|0.5|yes,TBL@STL,underdog,player_points,,Connor McMichael,0.5,yes,0.5139639267546623,0.5139639267546623,,,,,,1.04,win,Connor McMichael 1 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|mark jankowski|0.5|yes,BOS@CAR,underdog,player_points,,Mark Jankowski,0.5,yes,0.5139639267546623,0.5139639267546623,,,,,,1.04,loss,Mark Jankowski 0 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|brayden point|0.5|no,TBL@STL,underdog,player_points,,Brayden Point,0.5,no,0.5139639267546623,0.5139639267546623,,,,,,1.04,loss,Brayden Point 4 points,,,,,2026-12-13,0
+kalshi|BOS@CAR|p1_result|CAR|nan|yes,BOS@CAR,kalshi,p1_result,CAR,,,yes,0.5,0.5175,,,0.47865,,,,loss,1P BOS 1-1 CAR,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|john carlson|1.5|no,TBL@STL,underdog,player_sog,,John Carlson,1.5,no,0.5189538677911153,0.5189538677911153,,,,,0.34352210388418825,1.03,loss,John Carlson 2 sog,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|ryan poehling|0.5|yes,ANA@TOR,underdog,player_points,,Ryan Poehling,0.5,yes,0.5189538677911153,0.5189538677911153,,,,,,1.03,loss,Ryan Poehling 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|william carrier|0.5|yes,BOS@CAR,underdog,player_points,,William Carrier,0.5,yes,0.5189538677911153,0.5189538677911153,,,,,,1.03,win,William Carrier 1 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|charle edouard d astous|0.5|yes,TBL@STL,underdog,player_points,,Charle-Edouard D'Astous,0.5,yes,0.5189538677911153,0.5189538677911153,,,,,,1.03,win,Charle-Edouard D'Astous 1 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|jj peterka|0.5|yes,BOS@CAR,underdog,player_points,,JJ Peterka,0.5,yes,0.5292301820048008,0.5292301820048008,,,,,,1.01,loss,JJ Peterka 0 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|john carlson|0.5|no,TBL@STL,underdog,player_points,,John Carlson,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,John Carlson 3 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|dylan holloway|0.5|no,TBL@STL,underdog,player_points,,Dylan Holloway,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,Dylan Holloway 1 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|john carlson|0.5|yes,TBL@STL,underdog,player_points,,John Carlson,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,John Carlson 3 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|dylan holloway|0.5|yes,TBL@STL,underdog,player_points,,Dylan Holloway,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,Dylan Holloway 1 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|gage goncalves|0.5|no,TBL@STL,underdog,player_points,,Gage Goncalves,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,Gage Goncalves 3 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|gage goncalves|0.5|yes,TBL@STL,underdog,player_points,,Gage Goncalves,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,Gage Goncalves 3 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|philip broberg|1.5|no,TBL@STL,underdog,player_sog,,Philip Broberg,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.4812384162052483,1.0,loss,Philip Broberg 2 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|philip broberg|1.5|yes,TBL@STL,underdog,player_sog,,Philip Broberg,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.5187615837947517,1.0,win,Philip Broberg 2 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|jake neighbours|0.5|no,TBL@STL,underdog,player_points,,Jake Neighbours,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,Jake Neighbours 0 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|ivan provorov|1.5|yes,CBJ@NYR,underdog,player_sog,,Ivan Provorov,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4981130672412353,1.0,win,Ivan Provorov 4 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|valeri nichushkin|1.5|yes,CBJ@NYR,underdog,player_sog,,Valeri Nichushkin,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4969584809395947,1.0,loss,Valeri Nichushkin 1 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|valeri nichushkin|1.5|no,CBJ@NYR,underdog,player_sog,,Valeri Nichushkin,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5030415190604053,1.0,win,Valeri Nichushkin 1 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|jordan staal|1.5|yes,BOS@CAR,underdog,player_sog,,Jordan Staal,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4314439530225971,1.0,win,Jordan Staal 4 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|jake neighbours|0.5|yes,TBL@STL,underdog,player_points,,Jake Neighbours,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,Jake Neighbours 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|charlie mcavoy|1.5|no,BOS@CAR,underdog,player_sog,,Charlie McAvoy,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5781210438792656,1.0,win,Charlie McAvoy 0 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|jackson blake|2.5|yes,BOS@CAR,underdog,player_sog,,Jackson Blake,2.5,yes,0.5345224838248488,0.5345224838248488,0.5090245232268319,pinnacle,,,0.4500190589118629,1.0,win,Jackson Blake 3 sog,0.4910376427891673,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|taylor hall|0.5|yes,BOS@CAR,underdog,player_points,,Taylor Hall,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,Taylor Hall 1 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|taylor hall|0.5|no,BOS@CAR,underdog,player_points,,Taylor Hall,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,Taylor Hall 1 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_sog|beckett sennecke|2.5|yes,ANA@TOR,underdog,player_sog,,Beckett Sennecke,2.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.44843737682506013,1.0,win,Beckett Sennecke 4 sog,,,,,2026-12-13,1
+underdog|ANA@TOR|player_sog|tristan luneau|1.5|no,ANA@TOR,underdog,player_sog,,Tristan Luneau,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5709384602989018,1.0,loss,Tristan Luneau 3 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|charle edouard d astous|1.5|no,TBL@STL,underdog,player_sog,,Charle-Edouard D'Astous,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.562913916985134,1.0,loss,Charle-Edouard D'Astous 2 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|charle edouard d astous|1.5|yes,TBL@STL,underdog,player_sog,,Charle-Edouard D'Astous,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.43708608301486596,1.0,win,Charle-Edouard D'Astous 2 sog,,,,,2026-12-13,1
+underdog|ANA@TOR|player_sog|beckett sennecke|2.5|no,ANA@TOR,underdog,player_sog,,Beckett Sennecke,2.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5515626231749399,1.0,loss,Beckett Sennecke 4 sog,,,,,2026-12-13,0
+underdog|ANA@TOR|player_sog|tristan luneau|1.5|yes,ANA@TOR,underdog,player_sog,,Tristan Luneau,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.42906153970109817,1.0,win,Tristan Luneau 3 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|jackson blake|2.5|no,BOS@CAR,underdog,player_sog,,Jackson Blake,2.5,no,0.5345224838248488,0.5345224838248488,0.4909754767731681,pinnacle,,,0.5499809410881371,1.0,loss,Jackson Blake 3 sog,0.5089623572108327,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|charlie mcavoy|1.5|yes,BOS@CAR,underdog,player_sog,,Charlie McAvoy,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.42187895612073445,1.0,loss,Charlie McAvoy 0 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|ivan provorov|1.5|no,CBJ@NYR,underdog,player_sog,,Ivan Provorov,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5018869327587647,1.0,loss,Ivan Provorov 4 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|jordan staal|1.5|no,BOS@CAR,underdog,player_sog,,Jordan Staal,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5685560469774029,1.0,loss,Jordan Staal 4 sog,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|TOR|3.5|no,ANA@TOR,kalshi,team_total,TOR,,3.5,no,0.52,0.5375,,,0.55525,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|ANA@TOR|team_total|TOR|3.5|yes,ANA@TOR,kalshi,team_total,TOR,,3.5,yes,0.52,0.5375,,,0.44475,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|BOS@CAR|p1_result|CAR|nan|no,BOS@CAR,kalshi,p1_result,CAR,,,no,0.53,0.5474468085106383,,,0.52135,,,,win,1P BOS 1-1 CAR,,,,,2026-12-13,1
+kalshi|TBL@STL|ml|STL|nan|no,TBL@STL,kalshi,ml,STL,,,no,0.54,0.5574054054054054,0.5456384880578706,pinnacle,0.52905,0.535316501424672,,,win,TBL 7-2 STL,0.5528302165153731,0.545,0.54,0.55,2026-12-13,1
+kalshi|BOS@CAR|total||6.5|no,BOS@CAR,kalshi,total,,,6.5,no,0.54,0.5574054054054054,0.5224190049313127,pinnacle,0.49660000000000004,,,,win,BOS 1-4 CAR,0.5047777130839807,0.505,0.5,0.51,2026-12-13,1
+kalshi|TBL@STL|ml|TBL|nan|yes,TBL@STL,kalshi,ml,TBL,,,yes,0.54,0.5574054054054054,0.5456384880578706,pinnacle,0.52905,0.535316501424672,,,win,TBL 7-2 STL,0.5528302165153732,0.555,0.55,0.56,2026-12-13,1
+kalshi|ANA@TOR|ml|TOR|nan|yes,ANA@TOR,kalshi,ml,TOR,,,yes,0.54,0.5574054054054054,0.5403677164416298,pinnacle,0.567,0.5502997262867045,,,loss,ANA 4-3 TOR,0.5617567257078774,0.555,0.55,0.56,2026-12-13,0
+underdog|ANA@TOR|player_sog|alex killorn|1.5|yes,ANA@TOR,underdog,player_sog,,Alex Killorn,1.5,yes,0.5626552461314198,0.5626552461314198,,,,,0.45850746641118456,0.95,loss,Alex Killorn 1 sog,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|jake guentzel|2.5|yes,TBL@STL,underdog,player_sog,,Jake Guentzel,2.5,yes,0.5626552461314198,0.5626552461314198,,,,,0.5036009204403276,0.95,loss,Jake Guentzel 1 sog,,,,,2026-12-13,0
+kalshi|TBL@STL|p1_total||1.5|yes,TBL@STL,kalshi,p1_total,,,1.5,yes,0.55,0.5673480662983426,0.5389754563093171,pinnacle,0.52465,,,,win,1P 1-2,0.5390806624754919,0.545,0.54,0.55,2026-12-13,1
+kalshi|TBL@STL|total||6.5|no,TBL@STL,kalshi,total,,,6.5,no,0.55,0.5673480662983426,0.5388322166098769,consensus,0.5664,,,,loss,TBL 7-2 STL,,0.585,0.58,0.59,2026-12-13,0
+kalshi|ANA@TOR|ml|ANA|nan|no,ANA@TOR,kalshi,ml,ANA,,,no,0.55,0.5673480662983426,0.5403677164416296,pinnacle,0.567,0.5502997262867044,,,loss,ANA 4-3 TOR,0.5617567257078773,0.555,0.55,0.56,2026-12-13,0
+kalshi|CBJ@NYR|p1_total||1.5|yes,CBJ@NYR,kalshi,p1_total,,,1.5,yes,0.55,0.5673480662983426,0.531304906352592,pinnacle,0.5431,,,,loss,1P 1-0,0.5433732797365836,0.54,0.53,0.55,2026-12-13,0
+underdog|CBJ@NYR|player_points|vladimir tarasenko|0.5|no,CBJ@NYR,underdog,player_points,,Vladimir Tarasenko,0.5,no,0.5686409402392009,0.5686409402392009,,,,,,0.94,loss,Vladimir Tarasenko 1 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|morgan geekie|0.5|yes,BOS@CAR,underdog,player_points,,Morgan Geekie,0.5,yes,0.5686409402392009,0.5686409402392009,,,,,,0.94,loss,Morgan Geekie 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|pavel zacha|0.5|yes,BOS@CAR,underdog,player_points,,Pavel Zacha,0.5,yes,0.5747553589514502,0.5747553589514502,,,,,,0.93,loss,Pavel Zacha 0 points,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||6.5|no,CBJ@NYR,kalshi,total,,,6.5,no,0.56,0.577303370786517,,,0.531,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+prizepicks|BOS@CAR|player_sog|charlie mcavoy|1.5|no,BOS@CAR,prizepicks,player_sog,,Charlie McAvoy,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5781210438792656,,win,Charlie McAvoy 0 sog,,,,,2026-12-13,1
+prizepicks|BOS@CAR|player_sog|charlie mcavoy|1.5|yes,BOS@CAR,prizepicks,player_sog,,Charlie McAvoy,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.42187895612073445,,loss,Charlie McAvoy 0 sog,,,,,2026-12-13,0
+prizepicks|BOS@CAR|player_sog|jordan staal|1.5|yes,BOS@CAR,prizepicks,player_sog,,Jordan Staal,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4314439530225971,,win,Jordan Staal 4 sog,,,,,2026-12-13,1
+prizepicks|BOS@CAR|player_points|pavel zacha|0.5|no,BOS@CAR,prizepicks,player_points,,Pavel Zacha,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Pavel Zacha 0 points,,,,,2026-12-13,1
+prizepicks|BOS@CAR|player_sog|jackson blake|2.5|yes,BOS@CAR,prizepicks,player_sog,,Jackson Blake,2.5,yes,0.5773502691896258,0.5773502691896258,0.5090245232268319,pinnacle,,,0.4500190589118629,,win,Jackson Blake 3 sog,0.4910376427891673,,,,2026-12-13,1
+prizepicks|BOS@CAR|player_sog|jackson blake|2.5|no,BOS@CAR,prizepicks,player_sog,,Jackson Blake,2.5,no,0.5773502691896258,0.5773502691896258,0.4909754767731681,pinnacle,,,0.5499809410881371,,loss,Jackson Blake 3 sog,0.5089623572108327,,,,2026-12-13,0
+prizepicks|BOS@CAR|player_sog|pavel zacha|1.5|yes,BOS@CAR,prizepicks,player_sog,,Pavel Zacha,1.5,yes,0.5773502691896258,0.5773502691896258,0.5135396953663072,pinnacle,,,0.49090040073366137,,loss,Pavel Zacha 0 sog,0.4977597654167582,,,,2026-12-13,0
+prizepicks|BOS@CAR|player_sog|pavel zacha|1.5|no,BOS@CAR,prizepicks,player_sog,,Pavel Zacha,1.5,no,0.5773502691896258,0.5773502691896258,0.48646030463369283,pinnacle,,,0.5090995992663386,,win,Pavel Zacha 0 sog,0.5022402345832417,,,,2026-12-13,1
+prizepicks|BOS@CAR|player_points|taylor hall|0.5|no,BOS@CAR,prizepicks,player_points,,Taylor Hall,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Taylor Hall 1 points,,,,,2026-12-13,0
+prizepicks|BOS@CAR|player_points|pavel zacha|0.5|yes,BOS@CAR,prizepicks,player_points,,Pavel Zacha,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Pavel Zacha 0 points,,,,,2026-12-13,0
+prizepicks|BOS@CAR|player_points|taylor hall|0.5|yes,BOS@CAR,prizepicks,player_points,,Taylor Hall,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Taylor Hall 1 points,,,,,2026-12-13,1
+prizepicks|ANA@TOR|player_points|ryan poehling|0.5|no,ANA@TOR,prizepicks,player_points,,Ryan Poehling,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Ryan Poehling 0 points,,,,,2026-12-13,1
+prizepicks|BOS@CAR|player_sog|jordan staal|1.5|no,BOS@CAR,prizepicks,player_sog,,Jordan Staal,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5685560469774029,,loss,Jordan Staal 4 sog,,,,,2026-12-13,0
+prizepicks|ANA@TOR|player_sog|tristan luneau|1.5|no,ANA@TOR,prizepicks,player_sog,,Tristan Luneau,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5709384602989018,,loss,Tristan Luneau 3 sog,,,,,2026-12-13,0
+prizepicks|BOS@CAR|player_points|morgan geekie|0.5|yes,BOS@CAR,prizepicks,player_points,,Morgan Geekie,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Morgan Geekie 0 points,,,,,2026-12-13,0
+prizepicks|BOS@CAR|player_points|morgan geekie|0.5|no,BOS@CAR,prizepicks,player_points,,Morgan Geekie,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Morgan Geekie 0 points,,,,,2026-12-13,1
+prizepicks|ANA@TOR|player_points|ryan poehling|0.5|yes,ANA@TOR,prizepicks,player_points,,Ryan Poehling,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Ryan Poehling 0 points,,,,,2026-12-13,0
+prizepicks|ANA@TOR|player_points|jackson lacombe|0.5|no,ANA@TOR,prizepicks,player_points,,Jackson LaCombe,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Jackson LaCombe 2 points,,,,,2026-12-13,0
+prizepicks|ANA@TOR|player_points|jackson lacombe|0.5|yes,ANA@TOR,prizepicks,player_points,,Jackson LaCombe,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Jackson LaCombe 2 points,,,,,2026-12-13,1
+prizepicks|ANA@TOR|player_sog|tristan luneau|1.5|yes,ANA@TOR,prizepicks,player_sog,,Tristan Luneau,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.42906153970109817,,win,Tristan Luneau 3 sog,,,,,2026-12-13,1
+prizepicks|ANA@TOR|player_sog|beckett sennecke|2.5|no,ANA@TOR,prizepicks,player_sog,,Beckett Sennecke,2.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5515626231749399,,loss,Beckett Sennecke 4 sog,,,,,2026-12-13,0
+prizepicks|ANA@TOR|player_sog|beckett sennecke|2.5|yes,ANA@TOR,prizepicks,player_sog,,Beckett Sennecke,2.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.44843737682506013,,win,Beckett Sennecke 4 sog,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|dylan holloway|0.5|yes,TBL@STL,prizepicks,player_points,,Dylan Holloway,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Dylan Holloway 1 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|philip broberg|0.5|no,TBL@STL,prizepicks,player_points,,Philip Broberg,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Philip Broberg 1 points,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_sog|jake neighbours|1.5|no,TBL@STL,prizepicks,player_sog,,Jake Neighbours,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5205113555377217,,win,Jake Neighbours 1 sog,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|philip broberg|0.5|yes,TBL@STL,prizepicks,player_points,,Philip Broberg,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Philip Broberg 1 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_sog|philip broberg|1.5|yes,TBL@STL,prizepicks,player_sog,,Philip Broberg,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.5187615837947517,,win,Philip Broberg 2 sog,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|john carlson|0.5|no,TBL@STL,prizepicks,player_points,,John Carlson,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,John Carlson 3 points,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_points|john carlson|0.5|yes,TBL@STL,prizepicks,player_points,,John Carlson,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,John Carlson 3 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|ilya mikheyev|0.5|no,TBL@STL,prizepicks,player_points,,Ilya Mikheyev,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Ilya Mikheyev 2 points,,,,,2026-12-13,0
+prizepicks|ANA@TOR|player_sog|alex killorn|1.5|no,ANA@TOR,prizepicks,player_sog,,Alex Killorn,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5414925335888154,,win,Alex Killorn 1 sog,,,,,2026-12-13,1
+prizepicks|ANA@TOR|player_sog|alex killorn|1.5|yes,ANA@TOR,prizepicks,player_sog,,Alex Killorn,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.45850746641118456,,loss,Alex Killorn 1 sog,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_sog|jake neighbours|1.5|yes,TBL@STL,prizepicks,player_sog,,Jake Neighbours,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.47948864446227835,,loss,Jake Neighbours 1 sog,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_sog|philip broberg|1.5|no,TBL@STL,prizepicks,player_sog,,Philip Broberg,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.4812384162052483,,loss,Philip Broberg 2 sog,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_points|dylan holloway|0.5|no,TBL@STL,prizepicks,player_points,,Dylan Holloway,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Dylan Holloway 1 points,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_points|mason mctavish|0.5|yes,TBL@STL,prizepicks,player_points,,Mason McTavish,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Mason McTavish 0 points,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_points|mason mctavish|0.5|no,TBL@STL,prizepicks,player_points,,Mason McTavish,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Mason McTavish 0 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|gage goncalves|0.5|yes,TBL@STL,prizepicks,player_points,,Gage Goncalves,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Gage Goncalves 3 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|gage goncalves|0.5|no,TBL@STL,prizepicks,player_points,,Gage Goncalves,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Gage Goncalves 3 points,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_points|ilya mikheyev|0.5|yes,TBL@STL,prizepicks,player_points,,Ilya Mikheyev,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Ilya Mikheyev 2 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_sog|jake guentzel|2.5|yes,TBL@STL,prizepicks,player_sog,,Jake Guentzel,2.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.5036009204403276,,loss,Jake Guentzel 1 sog,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_sog|jake guentzel|2.5|no,TBL@STL,prizepicks,player_sog,,Jake Guentzel,2.5,no,0.5773502691896258,0.5773502691896258,,,,,0.49639907955967244,,win,Jake Guentzel 1 sog,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_sog|charle edouard d astous|1.5|yes,TBL@STL,prizepicks,player_sog,,Charle-Edouard D'Astous,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.43708608301486596,,win,Charle-Edouard D'Astous 2 sog,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_sog|charle edouard d astous|1.5|no,TBL@STL,prizepicks,player_sog,,Charle-Edouard D'Astous,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.562913916985134,,loss,Charle-Edouard D'Astous 2 sog,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_points|jake neighbours|0.5|yes,TBL@STL,prizepicks,player_points,,Jake Neighbours,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Jake Neighbours 0 points,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_points|jake neighbours|0.5|no,TBL@STL,prizepicks,player_points,,Jake Neighbours,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Jake Neighbours 0 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|charle edouard d astous|0.5|yes,TBL@STL,prizepicks,player_points,,Charle-Edouard D'Astous,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Charle-Edouard D'Astous 1 points,,,,,2026-12-13,1
+prizepicks|TBL@STL|player_points|charle edouard d astous|0.5|no,TBL@STL,prizepicks,player_points,,Charle-Edouard D'Astous,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Charle-Edouard D'Astous 1 points,,,,,2026-12-13,0
+prizepicks|CBJ@NYR|player_points|matthew knies|0.5|yes,CBJ@NYR,prizepicks,player_points,,Matthew Knies,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Matthew Knies 1 points,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_points|adam fantilli|0.5|no,CBJ@NYR,prizepicks,player_points,,Adam Fantilli,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Adam Fantilli 0 points,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_points|adam fantilli|0.5|yes,CBJ@NYR,prizepicks,player_points,,Adam Fantilli,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Adam Fantilli 0 points,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_sog|john carlson|1.5|yes,TBL@STL,prizepicks,player_sog,,John Carlson,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.6564778961158118,,win,John Carlson 2 sog,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_points|matthew knies|0.5|no,CBJ@NYR,prizepicks,player_points,,Matthew Knies,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Matthew Knies 1 points,,,,,2026-12-13,0
+prizepicks|CBJ@NYR|player_points|vladimir tarasenko|0.5|yes,CBJ@NYR,prizepicks,player_points,,Vladimir Tarasenko,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Vladimir Tarasenko 1 points,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_points|vladimir tarasenko|0.5|no,CBJ@NYR,prizepicks,player_points,,Vladimir Tarasenko,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Vladimir Tarasenko 1 points,,,,,2026-12-13,0
+prizepicks|CBJ@NYR|player_points|charlie coyle|0.5|yes,CBJ@NYR,prizepicks,player_points,,Charlie Coyle,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Charlie Coyle 1 points,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_sog|ivan provorov|1.5|yes,CBJ@NYR,prizepicks,player_sog,,Ivan Provorov,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4981130672412353,,win,Ivan Provorov 4 sog,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_sog|valeri nichushkin|1.5|no,CBJ@NYR,prizepicks,player_sog,,Valeri Nichushkin,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5030415190604053,,win,Valeri Nichushkin 1 sog,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_sog|valeri nichushkin|1.5|yes,CBJ@NYR,prizepicks,player_sog,,Valeri Nichushkin,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4969584809395947,,loss,Valeri Nichushkin 1 sog,,,,,2026-12-13,0
+prizepicks|CBJ@NYR|player_points|charlie coyle|0.5|no,CBJ@NYR,prizepicks,player_points,,Charlie Coyle,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Charlie Coyle 1 points,,,,,2026-12-13,0
+prizepicks|CBJ@NYR|player_sog|vladislav gavrikov|1.5|no,CBJ@NYR,prizepicks,player_sog,,Vladislav Gavrikov,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5560120990048237,,win,Vladislav Gavrikov 0 sog,,,,,2026-12-13,1
+prizepicks|CBJ@NYR|player_sog|vladislav gavrikov|1.5|yes,CBJ@NYR,prizepicks,player_sog,,Vladislav Gavrikov,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.44398790099517627,,loss,Vladislav Gavrikov 0 sog,,,,,2026-12-13,0
+prizepicks|CBJ@NYR|player_sog|ivan provorov|1.5|no,CBJ@NYR,prizepicks,player_sog,,Ivan Provorov,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5018869327587647,,loss,Ivan Provorov 4 sog,,,,,2026-12-13,0
+prizepicks|TBL@STL|player_sog|john carlson|1.5|no,TBL@STL,prizepicks,player_sog,,John Carlson,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.34352210388418825,,loss,John Carlson 2 sog,,,,,2026-12-13,0
+kalshi|CBJ@NYR|total||5.5|yes,CBJ@NYR,kalshi,total,,,5.5,yes,0.57,0.5871999999999999,0.5551938657629303,consensus,0.5823,,,,loss,CBJ 1-2 NYR,,0.565,0.56,0.57,2026-12-13,0
+kalshi|BOS@CAR|spread|CAR|1.5|yes,BOS@CAR,kalshi,spread,CAR,,1.5,yes,0.57,0.5871999999999999,0.5732715563370935,consensus,0.5424,0.5824166230333789,,,win,BOS 1-4 CAR,0.602499971855458,0.605,0.6,0.61,2026-12-13,1
+kalshi|BOS@CAR|p1_total||1.5|yes,BOS@CAR,kalshi,p1_total,,,1.5,yes,0.57,0.5871999999999999,0.5596459728955914,pinnacle,0.57655,,,,win,1P 1-1,0.5799180730550089,0.58,0.57,0.59,2026-12-13,1
+underdog|TBL@STL|player_points|mason mctavish|0.5|no,TBL@STL,underdog,player_points,,Mason McTavish,0.5,no,0.5873873448624711,0.5873873448624711,,,,,,0.91,win,Mason McTavish 0 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|matthew knies|1.5|yes,CBJ@NYR,underdog,player_sog,,Matthew Knies,1.5,yes,0.5873873448624711,0.5873873448624711,,,,,0.6010322475622353,0.91,loss,Matthew Knies 0 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|vladislav gavrikov|1.5|no,CBJ@NYR,underdog,player_sog,,Vladislav Gavrikov,1.5,no,0.5939138709164986,0.5939138709164986,,,,,0.5560120990048237,0.9,win,Vladislav Gavrikov 0 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|pavel zacha|1.5|yes,BOS@CAR,underdog,player_sog,,Pavel Zacha,1.5,yes,0.5939138709164986,0.5939138709164986,0.5135396953663072,pinnacle,,,0.49090040073366137,0.9,loss,Pavel Zacha 0 sog,0.4977597654167582,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|andrei svechnikov|2.5|yes,BOS@CAR,underdog,player_sog,,Andrei Svechnikov,2.5,yes,0.5939138709164986,0.5939138709164986,0.5529425138052059,pinnacle,,,0.49865151923840567,0.9,loss,Andrei Svechnikov 1 sog,0.5389142706646186,,,,2026-12-13,0
+kalshi|TBL@STL|total||5.5|yes,TBL@STL,kalshi,total,,,5.5,yes,0.58,0.5970930232558139,,,0.5427,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|ml|CBJ|nan|no,CBJ@NYR,kalshi,ml,CBJ,,,no,0.58,0.5970930232558139,0.5646581537014506,pinnacle,0.58065,0.5682679068635199,,,win,CBJ 1-2 NYR,0.5371206135190482,0.535,0.53,0.54,2026-12-13,1
+kalshi|ANA@TOR|team_total|ANA|3.5|no,ANA@TOR,kalshi,team_total,ANA,,3.5,no,0.58,0.5970930232558139,,,0.6496500000000001,,,,loss,ANA 4-3 TOR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|team_total|CBJ|2.5|yes,CBJ@NYR,kalshi,team_total,CBJ,,2.5,yes,0.58,0.5970930232558139,,,0.5592,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|total||6.5|yes,ANA@TOR,kalshi,total,,,6.5,yes,0.58,0.5970930232558139,0.5728510474416443,consensus,0.44945,,,,win,ANA 4-3 TOR,0.5747226508439321,0.565,0.56,0.57,2026-12-13,1
+kalshi|CBJ@NYR|ml|NYR|nan|yes,CBJ@NYR,kalshi,ml,NYR,,,yes,0.58,0.5970930232558139,0.5646581537014506,pinnacle,0.58065,0.5682679068635199,,,win,CBJ 1-2 NYR,0.5371206135190482,0.545,0.54,0.55,2026-12-13,1
+underdog|CBJ@NYR|player_points|charlie coyle|0.5|no,CBJ@NYR,underdog,player_points,,Charlie Coyle,0.5,no,0.6005870604773581,0.6005870604773581,,,,,,0.89,loss,Charlie Coyle 1 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|jake neighbours|1.5|no,TBL@STL,underdog,player_sog,,Jake Neighbours,1.5,no,0.6005870604773581,0.6005870604773581,,,,,0.5205113555377217,0.89,win,Jake Neighbours 1 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|tye kartye|1.5|yes,CBJ@NYR,underdog,player_sog,,Tye Kartye,1.5,yes,0.6005870604773581,0.6005870604773581,,,,,0.5928502404310297,0.89,win,Tye Kartye 4 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|sean walker|1.5|yes,BOS@CAR,underdog,player_sog,,Sean Walker,1.5,yes,0.6005870604773581,0.6005870604773581,,,,,0.5802127840381118,0.89,win,Sean Walker 3 sog,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|NYR|3.5|no,CBJ@NYR,kalshi,team_total,NYR,,3.5,no,0.59,0.60698224852071,,,0.53435,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|BOS@CAR|spread|CAR|2.5|no,BOS@CAR,kalshi,spread,CAR,,2.5,no,0.59,0.60698224852071,0.5675241945667441,pinnacle,0.6011500000000001,0.5924129207697922,,,loss,BOS 1-4 CAR,0.5392329057233278,0.535,0.53,0.54,2026-12-13,0
+underdog|BOS@CAR|player_sog|shayne gostisbehere|1.5|yes,BOS@CAR,underdog,player_sog,,Shayne Gostisbehere,1.5,yes,0.6074119134373281,0.6074119134373281,,,,,0.48671133428060476,0.88,loss,Shayne Gostisbehere 0 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|shayne gostisbehere|0.5|yes,BOS@CAR,underdog,player_points,,Shayne Gostisbehere,0.5,yes,0.6074119134373281,0.6074119134373281,,,,,,0.88,loss,Shayne Gostisbehere 0 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|ilya mikheyev|0.5|no,TBL@STL,underdog,player_points,,Ilya Mikheyev,0.5,no,0.6074119134373281,0.6074119134373281,,,,,,0.88,loss,Ilya Mikheyev 2 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|philip broberg|0.5|no,TBL@STL,underdog,player_points,,Philip Broberg,0.5,no,0.6143936595687917,0.6143936595687917,,,,,,0.87,loss,Philip Broberg 1 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|jackson lacombe|0.5|yes,ANA@TOR,underdog,player_points,,Jackson LaCombe,0.5,yes,0.6143936595687917,0.6143936595687917,,,,,,0.87,win,Jackson LaCombe 2 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|morgan geekie|1.5|yes,BOS@CAR,underdog,player_sog,,Morgan Geekie,1.5,yes,0.6143936595687917,0.6143936595687917,0.5589065036452795,pinnacle,,,0.5010001665457305,0.87,win,Morgan Geekie 3 sog,0.5578020409565937,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|BOS|2.5|no,BOS@CAR,kalshi,team_total,BOS,,2.5,no,0.6,0.6168072289156626,,,0.5469999999999999,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||5.5|yes,BOS@CAR,kalshi,total,,,5.5,yes,0.6,0.6168072289156626,,,0.62,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|ANA@TOR|p1_total||1.5|yes,ANA@TOR,kalshi,p1_total,,,1.5,yes,0.6,0.6168072289156626,0.603083690045062,consensus,0.53385,,,,win,1P 1-1,0.6031126315991917,0.605,0.6,0.61,2026-12-13,1
+kalshi|TBL@STL|team_total|TBL|3.5|no,TBL@STL,kalshi,team_total,TBL,,3.5,no,0.6,0.6168072289156626,,,0.5961000000000001,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|STL|2.5|yes,TBL@STL,kalshi,team_total,STL,,2.5,yes,0.6,0.6168072289156626,,,0.5778,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|jimmy snuggerud|0.5|yes,TBL@STL,underdog,player_points,,Jimmy Snuggerud,0.5,yes,0.621537771889359,0.621537771889359,,,,,,0.86,win,Jimmy Snuggerud 1 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|pavel buchnevich|0.5|no,TBL@STL,underdog,player_points,,Pavel Buchnevich,0.5,no,0.621537771889359,0.621537771889359,,,,,,0.86,win,Pavel Buchnevich 0 points,,,,,2026-12-13,1
+underdog|ANA@TOR|player_sog|stian solberg|1.5|yes,ANA@TOR,underdog,player_sog,,Stian Solberg,1.5,yes,0.621537771889359,0.621537771889359,,,,,0.5323024714529969,0.86,win,Stian Solberg 2 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|kent johnson|0.5|yes,CBJ@NYR,underdog,player_points,,Kent Johnson,0.5,yes,0.621537771889359,0.621537771889359,,,,,,0.86,loss,Kent Johnson 0 points,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|adam fox|1.5|yes,CBJ@NYR,underdog,player_sog,,Adam Fox,1.5,yes,0.621537771889359,0.621537771889359,,,,,0.44656675993486794,0.86,win,Adam Fox 3 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|will cuylle|0.5|no,CBJ@NYR,underdog,player_points,,Will Cuylle,0.5,no,0.621537771889359,0.621537771889359,,,,,,0.86,loss,Will Cuylle 1 points,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|tye kartye|0.5|no,CBJ@NYR,underdog,player_points,,Tye Kartye,0.5,no,0.621537771889359,0.621537771889359,,,,,,0.86,win,Tye Kartye 0 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|brayden point|2.5|no,TBL@STL,underdog,player_sog,,Brayden Point,2.5,no,0.621537771889359,0.621537771889359,,,,,0.6023781537175961,0.86,win,Brayden Point 2 sog,,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|CAR|4.5|no,BOS@CAR,kalshi,team_total,CAR,,4.5,no,0.61,0.6266871165644171,,,0.6123000000000001,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|jimmy snuggerud|2.5|no,TBL@STL,underdog,player_sog,,Jimmy Snuggerud,2.5,no,0.6288499809704103,0.6288499809704103,,,,,0.6460669307456726,0.85,win,Jimmy Snuggerud 1 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|logan stankoven|2.5|yes,BOS@CAR,underdog,player_sog,,Logan Stankoven,2.5,yes,0.6288499809704103,0.6288499809704103,,,,,0.5120231171981302,0.85,loss,Logan Stankoven 1 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|charlie mcavoy|0.5|no,BOS@CAR,underdog,player_points,,Charlie McAvoy,0.5,no,0.6288499809704103,0.6288499809704103,,,,,,0.85,win,Charlie McAvoy 0 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|j t miller|2.5|no,CBJ@NYR,underdog,player_sog,,J.T. Miller,2.5,no,0.6288499809704103,0.6288499809704103,0.5972763975322644,pinnacle,,,0.6715599630268012,0.85,loss,J.T. Miller 3 sog,0.6013068541524187,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|alexis lafreniere|2.5|no,CBJ@NYR,underdog,player_sog,,Alexis Lafrenière,2.5,no,0.6288499809704103,0.6288499809704103,,,,,,0.85,win,Alexis Lafrenière 1 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|jordan staal|0.5|no,BOS@CAR,underdog,player_points,,Jordan Staal,0.5,no,0.6288499809704103,0.6288499809704103,,,,,,0.85,loss,Jordan Staal 1 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_sog|ilya mikheyev|1.5|yes,TBL@STL,underdog,player_sog,,Ilya Mikheyev,1.5,yes,0.6363362902676771,0.6363362902676771,,,,,0.48049133896680674,0.84,win,Ilya Mikheyev 3 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|mason mctavish|1.5|yes,TBL@STL,underdog,player_sog,,Mason McTavish,1.5,yes,0.6363362902676771,0.6363362902676771,,,,,0.5853352642330544,0.84,loss,Mason McTavish 0 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|sebastian aho|2.5|yes,BOS@CAR,underdog,player_sog,,Sebastian Aho,2.5,yes,0.6363362902676771,0.6363362902676771,0.5799222141448473,pinnacle,,,0.4837400343674165,0.84,win,Sebastian Aho 3 sog,0.5616515264217609,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|seth jarvis|2.5|no,BOS@CAR,underdog,player_sog,,Seth Jarvis,2.5,no,0.6363362902676771,0.6363362902676771,,,,,0.5861725172689585,0.84,loss,Seth Jarvis 3 sog,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|fraser minten|1.5|no,BOS@CAR,underdog,player_sog,,Fraser Minten,1.5,no,0.6363362902676771,0.6363362902676771,,,,,0.49513116066176777,0.84,win,Fraser Minten 0 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|cole sillinger|1.5|no,CBJ@NYR,underdog,player_sog,,Cole Sillinger,1.5,no,0.6363362902676771,0.6363362902676771,,,,,0.5781821795972303,0.84,win,Cole Sillinger 1 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|gage goncalves|1.5|yes,TBL@STL,underdog,player_sog,,Gage Goncalves,1.5,yes,0.6363362902676771,0.6363362902676771,,,,,0.4006213013957598,0.84,win,Gage Goncalves 2 sog,,,,,2026-12-13,1
+underdog|ANA@TOR|player_points|alex killorn|0.5|no,ANA@TOR,underdog,player_points,,Alex Killorn,0.5,no,0.6363362902676771,0.6363362902676771,,,,,,0.84,win,Alex Killorn 0 points,,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|CAR|3.5|yes,BOS@CAR,kalshi,team_total,CAR,,3.5,yes,0.62,0.6365217391304347,,,0.6017,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|taylor hall|1.5|yes,BOS@CAR,underdog,player_sog,,Taylor Hall,1.5,yes,0.6440029925600588,0.6440029925600588,,,,,0.6208028249127104,0.83,loss,Taylor Hall 0 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|zach werenski|2.5|yes,CBJ@NYR,underdog,player_sog,,Zach Werenski,2.5,yes,0.6440029925600588,0.6440029925600588,,,,,0.5662842753263656,0.83,win,Zach Werenski 4 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|nikolaj ehlers|0.5|yes,BOS@CAR,underdog,player_points,,Nikolaj Ehlers,0.5,yes,0.6440029925600588,0.6440029925600588,,,,,,0.83,loss,Nikolaj Ehlers 0 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|jj peterka|1.5|yes,BOS@CAR,underdog,player_sog,,JJ Peterka,1.5,yes,0.6440029925600588,0.6440029925600588,0.5762267196104068,pinnacle,,,0.5784728487304159,0.83,win,JJ Peterka 2 sog,0.5750729075534672,,,,2026-12-13,1
+underdog|BOS@CAR|player_sog|nikolaj ehlers|2.5|no,BOS@CAR,underdog,player_sog,,Nikolaj Ehlers,2.5,no,0.6440029925600588,0.6440029925600588,,,,,0.6276561237075323,0.83,loss,Nikolaj Ehlers 6 sog,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_sog|mika zibanejad|2.5|no,CBJ@NYR,underdog,player_sog,,Mika Zibanejad,2.5,no,0.6440029925600588,0.6440029925600588,0.5724629887690513,pinnacle,,,0.6930978804386754,0.83,loss,Mika Zibanejad 3 sog,0.5760873938292774,,,,2026-12-13,0
+underdog|BOS@CAR|player_sog|casey mittelstadt|1.5|no,BOS@CAR,underdog,player_sog,,Casey Mittelstadt,1.5,no,0.651856687591279,0.651856687591279,,,,,0.6367309137801274,0.82,win,Casey Mittelstadt 1 sog,,,,,2026-12-13,1
+kalshi|TBL@STL|team_total|STL|3.5|no,TBL@STL,kalshi,team_total,STL,,3.5,no,0.64,0.6561538461538462,,,0.6394,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||7.5|no,ANA@TOR,kalshi,total,,,7.5,no,0.64,0.6561538461538462,,,0.7464999999999999,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|charlie coyle|1.5|yes,CBJ@NYR,underdog,player_sog,,Charlie Coyle,1.5,yes,0.6599043010183318,0.6599043010183318,,,,,0.641537621269508,0.81,win,Charlie Coyle 2 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|valeri nichushkin|0.5|no,CBJ@NYR,underdog,player_points,,Valeri Nichushkin,0.5,no,0.6599043010183318,0.6599043010183318,,,,,,0.81,win,Valeri Nichushkin 0 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|dylan holloway|2.5|no,TBL@STL,underdog,player_sog,,Dylan Holloway,2.5,no,0.6599043010183318,0.6599043010183318,,,,,0.6347304194927348,0.81,win,Dylan Holloway 1 sog,,,,,2026-12-13,1
+underdog|ANA@TOR|player_points|mikael granlund|0.5|yes,ANA@TOR,underdog,player_points,,Mikael Granlund,0.5,yes,0.6599043010183318,0.6599043010183318,,,,,,0.81,loss,Mikael Granlund 0 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|ryan poehling|0.5|no,ANA@TOR,underdog,player_points,,Ryan Poehling,0.5,no,0.6599043010183318,0.6599043010183318,,,,,,0.81,win,Ryan Poehling 0 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_sog|john carlson|1.5|yes,TBL@STL,underdog,player_sog,,John Carlson,1.5,yes,0.6599043010183318,0.6599043010183318,,,,,0.6564778961158118,0.81,win,John Carlson 2 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|charle edouard d astous|0.5|no,TBL@STL,underdog,player_points,,Charle-Edouard D'Astous,0.5,no,0.6599043010183318,0.6599043010183318,,,,,,0.81,loss,Charle-Edouard D'Astous 1 points,,,,,2026-12-13,0
+underdog|BOS@CAR|player_points|william carrier|0.5|no,BOS@CAR,underdog,player_points,,William Carrier,0.5,no,0.6599043010183318,0.6599043010183318,,,,,,0.81,loss,William Carrier 1 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_sog|leo carlsson|1.5|yes,ANA@TOR,underdog,player_sog,,Leo Carlsson,1.5,yes,0.6681531047810609,0.6681531047810609,,,,,0.5304553669074736,0.8,win,Leo Carlsson 8 sog,,,,,2026-12-13,1
+underdog|ANA@TOR|player_points|beckett sennecke|0.5|yes,ANA@TOR,underdog,player_points,,Beckett Sennecke,0.5,yes,0.6681531047810609,0.6681531047810609,,,,,,0.8,loss,Beckett Sennecke 0 points,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|leo carlsson|0.5|yes,ANA@TOR,underdog,player_points,,Leo Carlsson,0.5,yes,0.6681531047810609,0.6681531047810609,,,,,,0.8,win,Leo Carlsson 3 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|adam fantilli|2.5|no,CBJ@NYR,underdog,player_sog,,Adam Fantilli,2.5,no,0.6681531047810609,0.6681531047810609,,,,,0.4990523674615148,0.8,win,Adam Fantilli 1 sog,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|connor mcmichael|0.5|no,TBL@STL,underdog,player_points,,Connor McMichael,0.5,no,0.6681531047810609,0.6681531047810609,,,,,,0.8,loss,Connor McMichael 1 points,,,,,2026-12-13,0
+underdog|TBL@STL|player_points|brayden point|0.5|yes,TBL@STL,underdog,player_points,,Brayden Point,0.5,yes,0.6681531047810609,0.6681531047810609,,,,,,0.8,win,Brayden Point 4 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|mark jankowski|0.5|no,BOS@CAR,underdog,player_points,,Mark Jankowski,0.5,no,0.6681531047810609,0.6681531047810609,,,,,,0.8,win,Mark Jankowski 0 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|seth jarvis|0.5|yes,BOS@CAR,underdog,player_points,,Seth Jarvis,0.5,yes,0.6681531047810609,0.6681531047810609,,,,,,0.8,loss,Seth Jarvis 0 points,,,,,2026-12-13,0
+kalshi|ANA@TOR|p1_result|TOR|nan|no,ANA@TOR,kalshi,p1_result,TOR,,,no,0.66,0.6757615894039736,,,0.6316999999999999,,,,win,1P ANA 1-1 TOR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|p1_result|NYR|nan|no,CBJ@NYR,kalshi,p1_result,NYR,,,no,0.66,0.6757615894039736,,,0.6259,,,,win,1P CBJ 1-0 NYR,,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|BOS|1.5|yes,BOS@CAR,kalshi,team_total,BOS,,1.5,yes,0.66,0.6757615894039736,,,0.6906,,,,loss,BOS 1-4 CAR,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|TBL|2.5|yes,TBL@STL,kalshi,team_total,TBL,,2.5,yes,0.66,0.6757615894039736,,,0.6209,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|vladimir tarasenko|1.5|yes,CBJ@NYR,underdog,player_sog,,Vladimir Tarasenko,1.5,yes,0.6766107390187959,0.6766107390187959,,,,,0.5195359580335552,0.79,win,Vladimir Tarasenko 4 sog,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|kent johnson|1.5|yes,CBJ@NYR,underdog,player_sog,,Kent Johnson,1.5,yes,0.6766107390187959,0.6766107390187959,,,,,0.6301663879767339,0.79,win,Kent Johnson 2 sog,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|logan stankoven|0.5|yes,BOS@CAR,underdog,player_points,,Logan Stankoven,0.5,yes,0.6766107390187959,0.6766107390187959,,,,,,0.79,win,Logan Stankoven 2 points,,,,,2026-12-13,1
+underdog|ANA@TOR|player_sog|mikael granlund|1.5|yes,ANA@TOR,underdog,player_sog,,Mikael Granlund,1.5,yes,0.6766107390187959,0.6766107390187959,,,,,0.6002083628893018,0.79,loss,Mikael Granlund 1 sog,,,,,2026-12-13,0
+underdog|ANA@TOR|player_points|tristan luneau|0.5|no,ANA@TOR,underdog,player_points,,Tristan Luneau,0.5,no,0.6766107390187959,0.6766107390187959,,,,,,0.79,win,Tristan Luneau 0 points,,,,,2026-12-13,1
+underdog|ANA@TOR|player_points|stian solberg|0.5|no,ANA@TOR,underdog,player_points,,Stian Solberg,0.5,no,0.6766107390187959,0.6766107390187959,,,,,,0.79,win,Stian Solberg 0 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|sean walker|0.5|no,BOS@CAR,underdog,player_points,,Sean Walker,0.5,no,0.6766107390187959,0.6766107390187959,,,,,,0.79,win,Sean Walker 0 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|yanni gourde|0.5|no,TBL@STL,underdog,player_points,,Yanni Gourde,0.5,no,0.6766107390187959,0.6766107390187959,,,,,,0.79,win,Yanni Gourde 0 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|ryan mcleod|0.5|no,CBJ@NYR,underdog,player_points,,Ryan McLeod,0.5,no,0.685285235672883,0.685285235672883,,,,,,0.78,win,Ryan McLeod 0 points,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|CBJ|3.5|no,CBJ@NYR,kalshi,team_total,CBJ,,3.5,no,0.67,0.685503355704698,,,0.65105,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|spread|NYR|1.5|no,CBJ@NYR,kalshi,spread,NYR,,1.5,no,0.67,0.685503355704698,0.6690436934595742,pinnacle,0.62485,0.6944935353706234,,,win,CBJ 1-2 NYR,0.6845847123127974,0.675,0.67,0.68,2026-12-13,1
+kalshi|CBJ@NYR|team_total|NYR|2.5|yes,CBJ@NYR,kalshi,team_total,NYR,,2.5,yes,0.67,0.685503355704698,,,0.6743,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|spread|TOR|1.5|no,ANA@TOR,kalshi,spread,TOR,,1.5,no,0.67,0.685503355704698,0.6701548863289927,pinnacle,0.6337999999999999,0.6976926099923982,,,win,ANA 4-3 TOR,0.655582534634209,0.655,0.65,0.66,2026-12-13,1
+underdog|ANA@TOR|player_points|anton wahlberg|0.5|no,ANA@TOR,underdog,player_points,,Anton Wahlberg,0.5,no,0.694185043928375,0.694185043928375,,,,,,0.77,win,Anton Wahlberg 0 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_sog|will cuylle|2.5|no,CBJ@NYR,underdog,player_sog,,Will Cuylle,2.5,no,0.694185043928375,0.694185043928375,0.6338213580702539,pinnacle,,,0.6305979729610116,0.77,loss,Will Cuylle 5 sog,0.6338213580702539,,,,2026-12-13,0
+kalshi|TBL@STL|spread|TBL|1.5|no,TBL@STL,kalshi,spread,TBL,,1.5,no,0.68,0.6952380952380953,0.6830132916742107,pinnacle,0.6695,0.7181923347504329,,,loss,TBL 7-2 STL,0.6788676908543392,0.675,0.67,0.68,2026-12-13,0
+kalshi|ANA@TOR|team_total|ANA|2.5|yes,ANA@TOR,kalshi,team_total,ANA,,2.5,yes,0.68,0.6952380952380953,,,0.56035,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|TBL@STL|p1_result|TBL|nan|no,TBL@STL,kalshi,p1_result,TBL,,,no,0.68,0.6952380952380953,,,0.6581,,,,win,1P TBL 1-2 STL,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|alexis lafreniere|0.5|yes,CBJ@NYR,underdog,player_points,,Alexis Lafrenière,0.5,yes,0.7033190576642747,0.7033190576642747,,,,,,0.76,win,Alexis Lafrenière 1 points,,,,,2026-12-13,1
+underdog|ANA@TOR|player_points|cutter gauthier|0.5|yes,ANA@TOR,underdog,player_points,,Cutter Gauthier,0.5,yes,0.7033190576642747,0.7033190576642747,,,,,,0.76,win,Cutter Gauthier 2 points,,,,,2026-12-13,1
+kalshi|TBL@STL|p1_result|TIE|nan|no,TBL@STL,kalshi,p1_result,TIE,,,no,0.69,0.705,,,0.6663,,,,win,1P TBL 1-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|p1_result|TIE|nan|no,CBJ@NYR,kalshi,p1_result,TIE,,,no,0.69,0.705,,,0.67485,,,,win,1P CBJ 1-0 NYR,,,,,2026-12-13,1
+kalshi|ANA@TOR|p1_total||2.5|no,ANA@TOR,kalshi,p1_total,,,2.5,no,0.69,0.705,,,0.73295,,,,win,1P 1-1,,,,,2026-12-13,1
+kalshi|ANA@TOR|p1_result|ANA|nan|no,ANA@TOR,kalshi,p1_result,ANA,,,no,0.69,0.705,,,0.69415,,,,win,1P ANA 1-1 TOR,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||5.5|yes,ANA@TOR,kalshi,total,,,5.5,yes,0.69,0.705,,,0.5671,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|jordan martinook|0.5|no,BOS@CAR,underdog,player_points,,Jordan Martinook,0.5,no,0.7126966450997984,0.7126966450997984,,,,,,0.75,win,Jordan Martinook 0 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|alexander nikishin|0.5|no,BOS@CAR,underdog,player_points,,Alexander Nikishin,0.5,no,0.7223276808443903,0.7223276808443903,,,,,,0.74,win,Alexander Nikishin 0 points,,,,,2026-12-13,1
+kalshi|ANA@TOR|p1_result|TIE|nan|no,ANA@TOR,kalshi,p1_result,TIE,,,no,0.71,0.7244285714285714,,,0.67415,,,,loss,1P ANA 1-1 TOR,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|TOR|4.5|no,ANA@TOR,kalshi,team_total,TOR,,4.5,no,0.71,0.7244285714285714,,,0.7542,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|p1_result|CBJ|nan|no,CBJ@NYR,kalshi,p1_result,CBJ,,,no,0.71,0.7244285714285714,,,0.6992499999999999,,,,loss,1P CBJ 1-0 NYR,,,,,2026-12-13,0
+kalshi|BOS@CAR|p1_result|TIE|nan|no,BOS@CAR,kalshi,p1_result,TIE,,,no,0.71,0.7244285714285714,,,0.70085,,,,loss,1P BOS 1-1 CAR,,,,,2026-12-13,0
+underdog|CBJ@NYR|player_points|sean monahan|0.5|no,CBJ@NYR,underdog,player_points,,Sean Monahan,0.5,no,0.7322225805819846,0.7322225805819846,,,,,,0.73,win,Sean Monahan 0 points,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|mika zibanejad|0.5|yes,CBJ@NYR,underdog,player_points,,Mika Zibanejad,0.5,yes,0.7322225805819846,0.7322225805819846,,,,,,0.73,win,Mika Zibanejad 1 points,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|k andre miller|0.5|no,BOS@CAR,underdog,player_points,,K'Andre Miller,0.5,no,0.7322225805819846,0.7322225805819846,,,,,,0.73,win,K'Andre Miller 0 points,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||7.5|no,BOS@CAR,kalshi,total,,,7.5,no,0.72,0.7341304347826086,,,0.69575,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|TBL@STL|p1_result|STL|nan|no,TBL@STL,kalshi,p1_result,STL,,,no,0.72,0.7341304347826086,,,0.6756,,,,loss,1P TBL 1-2 STL,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|TOR|2.5|yes,ANA@TOR,kalshi,team_total,TOR,,2.5,yes,0.72,0.7341304347826086,,,0.65295,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+underdog|CBJ@NYR|player_points|j t miller|0.5|yes,CBJ@NYR,underdog,player_points,,J.T. Miller,0.5,yes,0.7423923386456233,0.7423923386456233,,,,,,0.72,win,J.T. Miller 1 points,,,,,2026-12-13,1
+underdog|TBL@STL|player_points|jake guentzel|0.5|yes,TBL@STL,underdog,player_points,,Jake Guentzel,0.5,yes,0.7423923386456233,0.7423923386456233,,,,,,0.72,win,Jake Guentzel 2 points,,,,,2026-12-13,1
+kalshi|BOS@CAR|p1_total||2.5|no,BOS@CAR,kalshi,p1_total,,,2.5,no,0.73,0.7438235294117647,,,0.69705,,,,win,1P 1-1,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|fraser minten|0.5|no,BOS@CAR,underdog,player_points,,Fraser Minten,0.5,no,0.7528485687673927,0.7528485687673927,,,,,,0.71,win,Fraser Minten 0 points,,,,,2026-12-13,1
+kalshi|ANA@TOR|spread|ANA|1.5|no,ANA@TOR,kalshi,spread,ANA,,1.5,no,0.74,0.7534814814814814,,,0.74325,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||8.5|no,ANA@TOR,kalshi,total,,,8.5,no,0.74,0.7534814814814814,,,0.82065,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|TBL@STL|p1_total||2.5|no,TBL@STL,kalshi,p1_total,,,2.5,no,0.75,0.7631578947368421,,,0.73885,,,,loss,1P 1-2,,,,,2026-12-13,0
+kalshi|ANA@TOR|team_total|ANA|4.5|no,ANA@TOR,kalshi,team_total,ANA,,4.5,no,0.76,0.7728244274809161,,,0.8230999999999999,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|total||7.5|no,CBJ@NYR,kalshi,total,,,7.5,no,0.76,0.7728244274809161,,,0.73,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|TBL@STL|spread|STL|1.5|no,TBL@STL,kalshi,spread,STL,,1.5,no,0.76,0.7728244274809161,,,0.72,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|TBL@STL|total||7.5|no,TBL@STL,kalshi,total,,,7.5,no,0.76,0.7728244274809161,,,0.7599,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|CBJ@NYR|p1_total||2.5|no,CBJ@NYR,kalshi,p1_total,,,2.5,no,0.76,0.7728244274809161,,,0.7194499999999999,,,,win,1P 1-0,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|jackson blake|0.5|yes,BOS@CAR,underdog,player_points,,Jackson Blake,0.5,yes,0.7746702664128243,0.7746702664128243,,,,,,0.69,win,Jackson Blake 1 points,,,,,2026-12-13,1
+kalshi|CBJ@NYR|spread|CBJ|1.5|no,CBJ@NYR,kalshi,spread,CBJ,,1.5,no,0.77,0.7824031007751938,,,0.75785,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+underdog|ANA@TOR|player_sog|cutter gauthier|2.5|yes,ANA@TOR,underdog,player_sog,,Cutter Gauthier,2.5,yes,0.7860624762130128,0.7860624762130128,,,,,0.7162887197890269,0.68,win,Cutter Gauthier 3 sog,,,,,2026-12-13,1
+kalshi|CBJ@NYR|spread|NYR|2.5|no,CBJ@NYR,kalshi,spread,NYR,,2.5,no,0.78,0.7920312500000001,,,0.7503,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|BOS@CAR|ml|CAR|nan|yes,BOS@CAR,kalshi,ml,CAR,,,yes,0.78,0.7920312500000001,0.7884295834859626,pinnacle,0.72575,0.7464950619534022,,,win,BOS 1-4 CAR,0.8015963007062232,0.805,0.8,0.81,2026-12-13,1
+kalshi|BOS@CAR|ml|BOS|nan|no,BOS@CAR,kalshi,ml,BOS,,,no,0.78,0.7920312500000001,0.7884295834859625,pinnacle,0.72575,0.7464950619534021,,,win,BOS 1-4 CAR,0.801596300706223,0.805,0.8,0.81,2026-12-13,1
+kalshi|CBJ@NYR|total||4.5|yes,CBJ@NYR,kalshi,total,,,4.5,yes,0.78,0.7920312500000001,,,0.79275,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|ANA@TOR|spread|TOR|2.5|no,ANA@TOR,kalshi,spread,TOR,,2.5,no,0.78,0.7920312500000001,,,0.76145,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|NYR|4.5|no,CBJ@NYR,kalshi,team_total,NYR,,4.5,no,0.79,0.8016666666666667,,,0.73195,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|TBL@STL|team_total|TBL|4.5|no,TBL@STL,kalshi,team_total,TBL,,4.5,no,0.79,0.8016666666666667,,,0.78405,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|CAR|5.5|no,BOS@CAR,kalshi,team_total,CAR,,5.5,no,0.79,0.8016666666666667,,,0.7867,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|TBL@STL|total||4.5|yes,TBL@STL,kalshi,total,,,4.5,yes,0.79,0.8016666666666667,,,0.76255,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|CBJ|1.5|yes,CBJ@NYR,kalshi,team_total,CBJ,,1.5,yes,0.8,0.8112,,,0.77465,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|BOS@CAR|team_total|CAR|2.5|yes,BOS@CAR,kalshi,team_total,CAR,,2.5,yes,0.8,0.8112,,,0.78825,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|TBL@STL|team_total|STL|1.5|yes,TBL@STL,kalshi,team_total,STL,,1.5,yes,0.8,0.8112,,,0.7811,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|BOS|3.5|no,BOS@CAR,kalshi,team_total,BOS,,3.5,no,0.8,0.8112,,,0.7428,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|TBL@STL|spread|TBL|2.5|no,TBL@STL,kalshi,spread,TBL,,2.5,no,0.8,0.8112,,,0.7912,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|BOS@CAR|total||8.5|no,BOS@CAR,kalshi,total,,,8.5,no,0.8,0.8112,,,0.78345,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||4.5|yes,BOS@CAR,kalshi,total,,,4.5,yes,0.81,0.8208130081300814,,,0.8152,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|BOS@CAR|p1_result|BOS|nan|no,BOS@CAR,kalshi,p1_result,BOS,,,no,0.81,0.8208130081300814,,,0.7778,,,,win,1P BOS 1-1 CAR,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|andrei svechnikov|0.5|yes,BOS@CAR,underdog,player_points,,Andrei Svechnikov,0.5,yes,0.8223422828074596,0.8223422828074596,,,,,,0.65,win,Andrei Svechnikov 1 points,,,,,2026-12-13,1
+kalshi|ANA@TOR|team_total|ANA|1.5|yes,ANA@TOR,kalshi,team_total,ANA,,1.5,yes,0.83,0.8399166666666666,,,0.76985,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|TBL@STL|team_total|TBL|1.5|yes,TBL@STL,kalshi,team_total,TBL,,1.5,yes,0.83,0.8399166666666666,,,0.81265,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|BOS@CAR|p1_total||0.5|yes,BOS@CAR,kalshi,p1_total,,,0.5,yes,0.84,0.8494117647058823,,,0.8535,,,,win,1P 1-1,,,,,2026-12-13,1
+kalshi|CBJ@NYR|total||8.5|no,CBJ@NYR,kalshi,total,,,8.5,no,0.84,0.8494117647058823,,,0.8085,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|TBL@STL|team_total|STL|4.5|no,TBL@STL,kalshi,team_total,STL,,4.5,no,0.84,0.8494117647058823,,,0.8145,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|TBL@STL|p1_total||0.5|yes,TBL@STL,kalshi,p1_total,,,0.5,yes,0.84,0.8494117647058823,,,0.829,,,,win,1P 1-2,,,,,2026-12-13,1
+kalshi|TBL@STL|total||8.5|no,TBL@STL,kalshi,total,,,8.5,no,0.84,0.8494117647058823,,,0.8304,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|ANA@TOR|spread|ANA|2.5|no,ANA@TOR,kalshi,spread,ANA,,2.5,no,0.84,0.8494117647058823,,,0.8497,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|p1_total||0.5|yes,CBJ@NYR,kalshi,p1_total,,,0.5,yes,0.84,0.8494117647058823,,,0.83765,,,,win,1P 1-0,,,,,2026-12-13,1
+kalshi|TBL@STL|spread|STL|2.5|no,TBL@STL,kalshi,spread,STL,,2.5,no,0.85,0.8589743589743589,,,0.8318,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|NYR|1.5|yes,CBJ@NYR,kalshi,team_total,NYR,,1.5,yes,0.85,0.8589743589743589,,,0.8477,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|CBJ|4.5|no,CBJ@NYR,kalshi,team_total,CBJ,,4.5,no,0.85,0.8589743589743589,,,0.8219,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||4.5|yes,ANA@TOR,kalshi,total,,,4.5,yes,0.86,0.868448275862069,,,0.78005,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|total||3.5|yes,CBJ@NYR,kalshi,total,,,3.5,yes,0.87,0.8779824561403509,,,0.8732,,,,loss,CBJ 1-2 NYR,,,,,2026-12-13,0
+kalshi|CBJ@NYR|spread|CBJ|2.5|no,CBJ@NYR,kalshi,spread,CBJ,,2.5,no,0.87,0.8779824561403509,,,0.85905,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||9.5|no,ANA@TOR,kalshi,total,,,9.5,no,0.87,0.8779824561403509,,,0.9173,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|ANA@TOR|p1_total||0.5|yes,ANA@TOR,kalshi,p1_total,,,0.5,yes,0.88,0.8874336283185841,,,0.83615,,,,win,1P 1-1,,,,,2026-12-13,1
+kalshi|ANA@TOR|team_total|TOR|1.5|yes,ANA@TOR,kalshi,team_total,TOR,,1.5,yes,0.88,0.8874336283185841,,,0.83645,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|TBL@STL|total||3.5|yes,TBL@STL,kalshi,total,,,3.5,yes,0.88,0.8874336283185841,,,0.8505,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+underdog|BOS@CAR|player_points|sebastian aho|0.5|yes,BOS@CAR,underdog,player_points,,Sebastian Aho,0.5,yes,0.8908708063747479,0.8908708063747479,,,,,,0.6,win,Sebastian Aho 1 points,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||3.5|yes,BOS@CAR,kalshi,total,,,3.5,yes,0.89,0.896875,,,0.8927,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|ANA@TOR|team_total|TOR|5.5|no,ANA@TOR,kalshi,team_total,TOR,,5.5,no,0.89,0.896875,,,0.884,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|BOS@CAR|spread|BOS|1.5|no,BOS@CAR,kalshi,spread,BOS,,1.5,no,0.91,0.9157798165137615,,,0.86195,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||9.5|no,BOS@CAR,kalshi,total,,,9.5,no,0.92,0.9251851851851852,,,0.8933,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|ANA@TOR|team_total|ANA|5.5|no,ANA@TOR,kalshi,team_total,ANA,,5.5,no,0.92,0.9251851851851852,,,0.92785,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|BOS|4.5|no,BOS@CAR,kalshi,team_total,BOS,,4.5,no,0.92,0.9251851851851852,,,0.8821,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|NYR|5.5|no,CBJ@NYR,kalshi,team_total,NYR,,5.5,no,0.93,0.9345794392523366,,,0.87435,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|CAR|1.5|yes,BOS@CAR,kalshi,team_total,CAR,,1.5,yes,0.93,0.9345794392523366,,,0.9132,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|total||9.5|no,CBJ@NYR,kalshi,total,,,9.5,no,0.94,0.9439622641509433,,,0.9117500000000001,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|TBL@STL|team_total|TBL|5.5|no,TBL@STL,kalshi,team_total,TBL,,5.5,no,0.94,0.9439622641509433,,,0.90755,,,,loss,TBL 7-2 STL,,,,,2026-12-13,0
+kalshi|TBL@STL|team_total|STL|5.5|no,TBL@STL,kalshi,team_total,STL,,5.5,no,0.94,0.9439622641509433,,,0.9218500000000001,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||3.5|yes,ANA@TOR,kalshi,total,,,3.5,yes,0.95,0.9533333333333333,,,0.8625,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|TBL@STL|total||9.5|no,TBL@STL,kalshi,total,,,9.5,no,0.95,0.9533333333333333,,,0.92425,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|CBJ@NYR|team_total|CBJ|5.5|no,CBJ@NYR,kalshi,team_total,CBJ,,5.5,no,0.95,0.9533333333333333,,,0.92815,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|BOS@CAR|spread|BOS|2.5|no,BOS@CAR,kalshi,spread,BOS,,2.5,no,0.96,0.9626923076923076,,,0.9269000000000001,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|BOS@CAR|team_total|BOS|5.5|no,BOS@CAR,kalshi,team_total,BOS,,5.5,no,0.98,0.9813725490196078,,,0.95425,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|total||2.5|yes,CBJ@NYR,kalshi,total,,,2.5,yes,0.98,0.9813725490196078,,,0.97055,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||2.5|yes,BOS@CAR,kalshi,total,,,2.5,yes,0.99,0.9906930693069307,,,0.9756,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||2.5|yes,ANA@TOR,kalshi,total,,,2.5,yes,0.99,0.9906930693069307,,,0.96705,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|ANA@TOR|total||1.5|yes,ANA@TOR,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.9885,,,,win,ANA 4-3 TOR,,,,,2026-12-13,1
+kalshi|BOS@CAR|total||1.5|yes,BOS@CAR,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.9923,,,,win,BOS 1-4 CAR,,,,,2026-12-13,1
+kalshi|CBJ@NYR|total||1.5|yes,CBJ@NYR,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.99,,,,win,CBJ 1-2 NYR,,,,,2026-12-13,1
+kalshi|TBL@STL|total||1.5|yes,TBL@STL,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.987,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
+kalshi|TBL@STL|total||2.5|yes,TBL@STL,kalshi,total,,,2.5,yes,0.99,0.9906930693069307,,,0.96525,,,,win,TBL 7-2 STL,,,,,2026-12-13,1
