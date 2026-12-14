@@ -1,0 +1,72 @@
+[
+ {
+  "side": "home",
+  "team_name": "Ottawa Senators",
+  "goalie": "Linus Ullmark",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "away",
+  "team_name": "Buffalo Sabres",
+  "goalie": "Colten Ellis",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "home",
+  "team_name": "Philadelphia Flyers",
+  "goalie": "Joseph Woll",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "away",
+  "team_name": "Florida Panthers",
+  "goalie": "Jacob Markstrom",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "home",
+  "team_name": "Montreal Canadiens",
+  "goalie": "Jacob Fowler",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "away",
+  "team_name": "Edmonton Oilers",
+  "goalie": "Devon Levi",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "home",
+  "team_name": "Colorado Avalanche",
+  "goalie": "Ilya Nabokov",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "away",
+  "team_name": "Utah Mammoth",
+  "goalie": "Karel Vejmelka",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "home",
+  "team_name": "San Jose Sharks",
+  "goalie": "Alex Nedeljkovic",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ },
+ {
+  "side": "away",
+  "team_name": "Vancouver Canucks",
+  "goalie": "Kevin Lankinen",
+  "status": "Unconfirmed",
+  "updated": "2026-12-14"
+ }
+]
