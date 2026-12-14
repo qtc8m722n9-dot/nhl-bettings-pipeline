@@ -109,6 +109,11 @@ a multiple-testing correction; penalty edge is closest, p 0.009).
 - M6 pick'em 50-60% band: 11 of 34 vs Pinnacle close 50.2% (z ~ -2.1, a post-hoc slice); CLV -1.0, no pricing fault found -> variance plus Underdog's margin.
 - Odds API: 50,364 credits left (12-06); research/timing used ~47k on 12-02. None used this review.
 
+## Weekly flaw review 2026-12-14
+- No picks since 12-08 (all methods retired 12-09), so nothing to grade or slice; scoreboard/diagnostics frozen at 12-08 by design. No Odds API credits used (48,104 left on 12-14).
+- Ops (getting worse): GitHub creates scheduled runs 14-17 h late (data pull cron 14:30 UTC created ~05:00-09:00 UTC next day). Pulls and odds snapshots now land ~0:15-3:45 AM ET on game day. Effects: 12-09 never pulled (no slate, odds, results, shadow); 12-07 slate pulled during games, no odds; Pinnacle props mostly not posted overnight, so shadow-board rows with a fair price fell from ~56% (12-05) to 8-14% (12-08..12-13); Underdog/PrizePicks points have none, Underdog SOG 18-35% (was ~95%). H1 unaffected except lost days (Kalshi ML fair still 100%).
+- A manual `workflow_dispatch` of pull.yml (12-14 20:39 UTC) started at once, so an external trigger that dispatches pull/picks at the intended times would fix this. Evan's decision.
+
 ## Next steps (in order)
 1. Let the shadow board accumulate (every priced line graded nightly from 2026-11-04).
 2. Build the combined model: inputs = fair price, M3 raw/blend, M6 mu/probability, sog_prob, backup-goalie flag, venue, market, line moves; train on shadow board + 2025-26 backtest tables (`data/shots2/lines.csv`, `data/backtest/m3eng/blend_rows.csv`); judge strictly out of sample vs the strongest single method on CLV and log loss. Add Bullseye inputs (prob, a_b2b, ev_xgd, fin; rebuildable from cached data via `bullseye_bt`). Away-b2b hypothesis H1 pre-registered 2026-11-05 (Evan approved; spec in `nhlpipe/hypotheses.py`, graded nightly into `data/hypotheses.md`, games from the 2026-11-05 slate on). 2026-12-31 is an interim look; a verdict needs ~400 games. Review 2026-12-31.
