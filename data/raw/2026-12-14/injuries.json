@@ -19,9 +19,9 @@
   "team_name": "Boston Bruins",
   "player": "Hampus Lindholm",
   "position": "D",
-  "status": "Out",
-  "detail": "Lindholm (undisclosed) won't play against Carolina on Sunday, Jim McBride of The Boston Globe reports.",
-  "date": "2026-12-13T17:12Z"
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-14T14:57Z"
  },
  {
   "team_name": "Boston Bruins",
@@ -121,27 +121,11 @@
  },
  {
   "team_name": "Colorado Avalanche",
-  "player": "Brock Nelson",
-  "position": "C",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-13T06:12Z"
- },
- {
-  "team_name": "Colorado Avalanche",
   "player": "Nathan MacKinnon",
   "position": "C",
   "status": "Injured Reserve",
   "detail": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturday.",
   "date": "2026-12-12T18:52Z"
- },
- {
-  "team_name": "Colorado Avalanche",
-  "player": "Zachary L'Heureux",
-  "position": "LW",
-  "status": "Injured Reserve",
-  "detail": "L'Heureux has returned from his conditioning stint with AHL Colorado, per Evan Rawal of the Denver Gazette.",
-  "date": "2026-12-12T17:58Z"
  },
  {
   "team_name": "Colorado Avalanche",
@@ -259,17 +243,9 @@
   "team_name": "Florida Panthers",
   "player": "Matthew Tkachuk",
   "position": "LW",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-13T02:08Z"
- },
- {
-  "team_name": "Florida Panthers",
-  "player": "Lars Eller",
-  "position": "C",
   "status": "Out",
-  "detail": "Eller (undisclosed) isn't expected to play against Detroit on Saturday, according to Rob Darragh of the Panthers' official site.",
-  "date": "2026-12-12T17:29Z"
+  "detail": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports.",
+  "date": "2026-12-14T17:34Z"
  },
  {
   "team_name": "Florida Panthers",
@@ -283,22 +259,6 @@
   "team_name": "Los Angeles Kings",
   "player": "Quinton Byfield",
   "position": "RW",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-13T14:25Z"
- },
- {
-  "team_name": "Minnesota Wild",
-  "player": "Nick Foligno",
-  "position": "LW",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-13T14:25Z"
- },
- {
-  "team_name": "Minnesota Wild",
-  "player": "Jonas Brodin",
-  "position": "D",
   "status": "Day-To-Day",
   "detail": "day-to-day",
   "date": "2026-12-13T14:25Z"
@@ -505,27 +465,11 @@
  },
  {
   "team_name": "Philadelphia Flyers",
-  "player": "Travis Konecny",
-  "position": "RW",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-13T18:00Z"
- },
- {
-  "team_name": "Philadelphia Flyers",
-  "player": "Cam York",
-  "position": "D",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-13T17:54Z"
- },
- {
-  "team_name": "Philadelphia Flyers",
   "player": "Porter Martone",
   "position": "RW",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-12T14:53Z"
+  "status": "Out",
+  "detail": "out",
+  "date": "2026-12-14T19:14Z"
  },
  {
   "team_name": "Philadelphia Flyers",
@@ -580,8 +524,16 @@
   "player": "Igor Chernyshov",
   "position": "LW",
   "status": "Injured Reserve",
-  "detail": "Chernyshov (upper body) might participate in Saturday's practice, per Curtis Pashelka of The San Jose Mercury News.",
-  "date": "2026-12-11T20:16Z"
+  "detail": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports.",
+  "date": "2026-12-14T19:55Z"
+ },
+ {
+  "team_name": "San Jose Sharks",
+  "player": "Tyler Toffoli",
+  "position": "C",
+  "status": "Out",
+  "detail": "Toffoli (illness) won't play against Vancouver on Monday, Curtis Pashelka of The San Jose Mercury News reports.",
+  "date": "2026-12-14T19:30Z"
  },
  {
   "team_name": "San Jose Sharks",
@@ -641,19 +593,19 @@
  },
  {
   "team_name": "Tampa Bay Lightning",
-  "player": "Anthony Cirelli",
-  "position": "C",
-  "status": "Out",
-  "detail": "Cirelli (lower body) is slated to miss Sunday's game versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
-  "date": "2026-12-13T00:46Z"
+  "player": "Nikita Kucherov",
+  "position": "RW",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-14T14:57Z"
  },
  {
   "team_name": "Tampa Bay Lightning",
-  "player": "Nikita Kucherov",
-  "position": "RW",
-  "status": "Out",
-  "detail": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
-  "date": "2026-12-13T00:43Z"
+  "player": "Anthony Cirelli",
+  "position": "C",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-14T14:57Z"
  },
  {
   "team_name": "Tampa Bay Lightning",
@@ -790,14 +742,6 @@
   "status": "Injured Reserve",
   "detail": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia.",
   "date": "2026-12-12T20:38Z"
- },
- {
-  "team_name": "Vancouver Canucks",
-  "player": "Brendan Gallagher",
-  "position": "RW",
-  "status": "Injured Reserve",
-  "detail": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
-  "date": "2026-12-07T18:39Z"
  },
  {
   "team_name": "Vancouver Canucks",

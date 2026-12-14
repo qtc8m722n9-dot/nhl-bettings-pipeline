@@ -2,71 +2,71 @@
  {
   "side": "home",
   "team_name": "Ottawa Senators",
-  "goalie": "Linus Ullmark",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "goalie": "Samuel Ersson",
+  "status": "Confirmed",
+  "updated": "2026-12-14T17:04:48.318Z"
  },
  {
   "side": "away",
   "team_name": "Buffalo Sabres",
   "goalie": "Colten Ellis",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "status": "Confirmed",
+  "updated": "2026-12-14T18:30:50.297Z"
  },
  {
   "side": "home",
   "team_name": "Philadelphia Flyers",
   "goalie": "Joseph Woll",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "status": "Confirmed",
+  "updated": "2026-12-14T15:38:05.732Z"
  },
  {
   "side": "away",
   "team_name": "Florida Panthers",
-  "goalie": "Jacob Markstrom",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "goalie": "Akira Schmid",
+  "status": "Confirmed",
+  "updated": "2026-12-14T17:26:17.227Z"
  },
  {
   "side": "home",
   "team_name": "Montreal Canadiens",
-  "goalie": "Jacob Fowler",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "goalie": "Jakub Dobes",
+  "status": "Confirmed",
+  "updated": "2026-12-14T15:56:08.791Z"
  },
  {
   "side": "away",
   "team_name": "Edmonton Oilers",
   "goalie": "Devon Levi",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "status": "Confirmed",
+  "updated": "2026-12-14T16:38:12.829Z"
  },
  {
   "side": "home",
   "team_name": "Colorado Avalanche",
-  "goalie": "Ilya Nabokov",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "goalie": "Scott Wedgewood",
+  "status": "Confirmed",
+  "updated": "2026-12-14T18:39:44.344Z"
  },
  {
   "side": "away",
   "team_name": "Utah Mammoth",
   "goalie": "Karel Vejmelka",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "status": "Likely",
+  "updated": "2026-12-14T19:31:16.880Z"
  },
  {
   "side": "home",
   "team_name": "San Jose Sharks",
-  "goalie": "Alex Nedeljkovic",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "goalie": "Yaroslav Askarov",
+  "status": "Likely",
+  "updated": "2026-12-14T19:20:32.714Z"
  },
  {
   "side": "away",
   "team_name": "Vancouver Canucks",
   "goalie": "Kevin Lankinen",
-  "status": "Unconfirmed",
-  "updated": "2026-12-14"
+  "status": "Likely",
+  "updated": "2026-12-14T19:20:06.147Z"
  }
 ]
