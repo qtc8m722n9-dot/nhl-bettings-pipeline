@@ -3,48 +3,48 @@
   "side": "home",
   "team_name": "Philadelphia Flyers",
   "goalie": "Joseph Woll",
-  "status": "Unconfirmed",
-  "updated": "2026-12-16"
+  "status": "Confirmed",
+  "updated": "2026-12-16T16:22:05.651Z"
  },
  {
   "side": "away",
   "team_name": "New York Rangers",
-  "goalie": "Joonas Korpisalo",
-  "status": "Unconfirmed",
-  "updated": "2026-12-16"
+  "goalie": "Dylan Garand",
+  "status": "Likely",
+  "updated": "2026-12-16T18:12:44.443Z"
  },
  {
   "side": "home",
   "team_name": "Anaheim Ducks",
   "goalie": "Ville Husso",
-  "status": "Unconfirmed",
-  "updated": "2026-12-16"
+  "status": "Confirmed",
+  "updated": "2026-12-16T18:06:03.080Z"
  },
  {
   "side": "away",
   "team_name": "Vancouver Canucks",
-  "goalie": "Kevin Lankinen",
-  "status": "Unconfirmed",
-  "updated": "2026-12-16"
+  "goalie": "Leevi Merilainen",
+  "status": "Confirmed",
+  "updated": "2026-12-16T20:35:45.177Z"
  },
  {
   "side": "home",
   "team_name": "Colorado Avalanche",
-  "goalie": "Scott Wedgewood",
-  "status": "Unconfirmed",
-  "updated": "2026-12-16"
+  "goalie": "Ilya Nabokov",
+  "status": "Confirmed",
+  "updated": "2026-12-16T18:31:11.828Z"
  },
  {
   "side": "away",
   "team_name": "New York Islanders",
-  "goalie": "Ilya Sorokin",
-  "status": "Unconfirmed",
-  "updated": "2026-12-16"
+  "goalie": "Semyon Varlamov",
+  "status": "Likely",
+  "updated": "2026-12-16T17:55:20.349Z"
  },
  {
   "side": "home",
   "team_name": "Vegas Golden Knights",
-  "goalie": "Carter Hart",
+  "goalie": "Adin Hill",
   "status": "Unconfirmed",
   "updated": "2026-12-16"
  },
@@ -52,7 +52,7 @@
   "side": "away",
   "team_name": "San Jose Sharks",
   "goalie": "Yaroslav Askarov",
-  "status": "Unconfirmed",
-  "updated": "2026-12-16"
+  "status": "Confirmed",
+  "updated": "2026-12-16T19:48:25.438Z"
  }
 ]
