@@ -1,0 +1,525 @@
+cand_id,game_key,venue,market,team,player,line,side,price,cost,fair_prob,fair_source,model_raw,model_prob,sog_prob,multiplier,result,detail,close_fair,close_mid,close_bid,close_ask,date,y
+kalshi|SJS@VGK|total||2.5|no,SJS@VGK,kalshi,total,,,2.5,no,0.02,0.021372000000000002,,,0.026900000000000035,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|total||2.5|no,VAN@ANA,kalshi,total,,,2.5,no,0.02,0.021372000000000002,,,0.01739999999999997,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|total||1.5|no,SJS@VGK,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.009499999999999953,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||1.5|no,NYI@COL,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.009750000000000036,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||1.5|no,NYR@PHI,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.011149999999999993,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||2.5|no,NYI@COL,kalshi,total,,,2.5,no,0.03,0.03203720372037203,,,0.028649999999999953,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||2.5|no,NYR@PHI,kalshi,total,,,2.5,no,0.04,0.042688000000000004,,,0.03059999999999996,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|NYI|5.5|yes,NYI@COL,kalshi,team_total,NYI,,5.5,yes,0.05,0.053325000000000004,,,0.06935,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|SJS|5.5|yes,SJS@VGK,kalshi,team_total,SJS,,5.5,yes,0.06,0.06394957983193277,,,0.0671,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|VAN|5.5|yes,VAN@ANA,kalshi,team_total,VAN,,5.5,yes,0.07,0.07455882352941177,,,0.08045,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|NYR|5.5|yes,NYR@PHI,kalshi,team_total,NYR,,5.5,yes,0.07,0.07455882352941177,,,0.08985,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||9.5|yes,NYR@PHI,kalshi,total,,,9.5,yes,0.08,0.085152,,,0.0905,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|total||3.5|no,VAN@ANA,kalshi,total,,,3.5,no,0.08,0.085152,,,0.08209999999999995,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|spread|VAN|2.5|yes,VAN@ANA,kalshi,spread,VAN,,2.5,yes,0.09,0.09573357335733573,,,0.10405,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||9.5|yes,NYI@COL,kalshi,total,,,9.5,yes,0.09,0.09573357335733573,,,0.09165,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|VGK|1.5|no,SJS@VGK,kalshi,team_total,VGK,,1.5,no,0.1,0.1063,,,0.12234999999999996,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYI@COL|spread|NYI|2.5|yes,NYI@COL,kalshi,spread,NYI,,2.5,yes,0.1,0.1063,,,0.13485,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|spread|SJS|2.5|yes,SJS@VGK,kalshi,spread,SJS,,2.5,yes,0.1,0.1063,,,0.1162,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|SJS@VGK|total||3.5|no,SJS@VGK,kalshi,total,,,3.5,no,0.1,0.1063,,,0.11655000000000004,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|SJS@VGK|total||9.5|yes,SJS@VGK,kalshi,total,,,9.5,yes,0.11,0.11685368536853685,,,0.1018,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|COL|1.5|no,NYI@COL,kalshi,team_total,COL,,1.5,no,0.11,0.11685368536853685,,,0.14639999999999997,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||3.5|no,NYI@COL,kalshi,total,,,3.5,no,0.12,0.12739495798319328,,,0.13329999999999997,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|PHI|5.5|yes,NYR@PHI,kalshi,team_total,PHI,,5.5,yes,0.12,0.12739495798319328,,,0.1065,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|NYI|4.5|yes,NYI@COL,kalshi,team_total,NYI,,4.5,yes,0.13,0.13791937581274383,,,0.1676,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||3.5|no,NYR@PHI,kalshi,total,,,3.5,no,0.13,0.13791937581274383,,,0.12670000000000003,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|total||9.5|yes,VAN@ANA,kalshi,total,,,9.5,yes,0.14,0.1484313725490196,,,0.1515,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|spread|NYR|2.5|yes,NYR@PHI,kalshi,spread,NYR,,2.5,yes,0.14,0.1484313725490196,,,0.17375,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|spread|VAN|1.5|yes,VAN@ANA,kalshi,spread,VAN,,1.5,yes,0.14,0.1484313725490196,,,0.1826,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|total||4.5|no,VAN@ANA,kalshi,total,,,4.5,no,0.14,0.1484313725490196,,,0.14270000000000005,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|ANA|1.5|no,VAN@ANA,kalshi,team_total,ANA,,1.5,no,0.14,0.1484313725490196,,,0.08594999999999997,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|SJS|4.5|yes,SJS@VGK,kalshi,team_total,SJS,,4.5,yes,0.15,0.15893393393393393,,,0.1616,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|VAN|4.5|yes,VAN@ANA,kalshi,team_total,VAN,,4.5,yes,0.16,0.169408,,,0.187,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYI@COL|spread|NYI|1.5|yes,NYI@COL,kalshi,spread,NYI,,1.5,yes,0.16,0.169408,,,0.2311,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|p1_total||0.5|no,VAN@ANA,kalshi,p1_total,,,0.5,no,0.16,0.169408,,,0.1259,,,,loss,1P 1-1,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|PHI|1.5|no,NYR@PHI,kalshi,team_total,PHI,,1.5,no,0.16,0.169408,,,0.17135,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|total||4.5|no,SJS@VGK,kalshi,total,,,4.5,no,0.17,0.1798809523809524,,,0.19384999999999997,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|SJS@VGK|spread|SJS|1.5|yes,SJS@VGK,kalshi,spread,SJS,,1.5,yes,0.17,0.1798809523809524,,,0.20645,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|COL|5.5|yes,NYI@COL,kalshi,team_total,COL,,5.5,yes,0.17,0.1798809523809524,,,0.13065,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|NYR|4.5|yes,NYR@PHI,kalshi,team_total,NYR,,4.5,yes,0.17,0.1798809523809524,,,0.20815,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|p1_total||0.5|no,SJS@VGK,kalshi,p1_total,,,0.5,no,0.17,0.1798809523809524,,,0.15390000000000004,,,,loss,1P 1-2,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|ANA|2.5|no,VAN@ANA,kalshi,team_total,ANA,,2.5,no,0.18,0.19034234234234235,,,0.21350000000000002,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||8.5|yes,NYR@PHI,kalshi,total,,,8.5,yes,0.18,0.19034234234234235,,,0.1958,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|p1_total||0.5|no,NYI@COL,kalshi,p1_total,,,0.5,no,0.19,0.20077946768060836,,,0.16279999999999994,,,,loss,1P 1-1,,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||8.5|yes,NYI@COL,kalshi,total,,,8.5,yes,0.19,0.20077946768060836,,,0.1901,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|p1_total||0.5|no,NYR@PHI,kalshi,p1_total,,,0.5,no,0.19,0.20077946768060836,,,0.15544999999999998,,,,loss,1P 0-2,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|VGK|5.5|yes,SJS@VGK,kalshi,team_total,VGK,,5.5,yes,0.19,0.20077946768060836,,,0.15715,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||4.5|no,NYI@COL,kalshi,total,,,4.5,no,0.2,0.2112,,,0.21589999999999998,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||4.5|no,NYR@PHI,kalshi,total,,,4.5,no,0.21,0.22161764705882353,,,0.20830000000000004,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|spread|NYR|1.5|yes,NYR@PHI,kalshi,spread,NYR,,1.5,yes,0.22,0.23202643171806167,,,0.2877,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|total||8.5|yes,SJS@VGK,kalshi,total,,,8.5,yes,0.23,0.2424193548387097,,,0.2127,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|NYR|1.5|no,NYR@PHI,kalshi,team_total,NYR,,1.5,no,0.24,0.2527884615384615,,,0.19594999999999996,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|VGK|2.5|no,SJS@VGK,kalshi,team_total,VGK,,2.5,no,0.25,0.263125,,,0.2814,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|VAN|1.5|no,VAN@ANA,kalshi,team_total,VAN,,1.5,no,0.25,0.263125,,,0.2299,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|ANA|5.5|yes,VAN@ANA,kalshi,team_total,ANA,,5.5,yes,0.26,0.27348958333333334,,,0.22415,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|spread|PHI|2.5|yes,NYR@PHI,kalshi,spread,PHI,,2.5,yes,0.26,0.27348958333333334,,,0.20855,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|COL|2.5|no,NYI@COL,kalshi,team_total,COL,,2.5,no,0.26,0.27348958333333334,,,0.31675,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||7.5|yes,NYR@PHI,kalshi,total,,,7.5,yes,0.26,0.27348958333333334,,,0.27535,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|SJS|1.5|no,SJS@VGK,kalshi,team_total,SJS,,1.5,no,0.26,0.27348958333333334,,,0.24365000000000003,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYI@COL|p1_result|NYI|nan|yes,NYI@COL,kalshi,p1_result,NYI,,,yes,0.27,0.28381081081081083,,,0.2966,,,,loss,1P NYI 1-1 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|PHI|4.5|yes,NYR@PHI,kalshi,team_total,PHI,,4.5,yes,0.27,0.28381081081081083,,,0.23785,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|p1_result|VAN|nan|yes,VAN@ANA,kalshi,p1_result,VAN,,,yes,0.27,0.28381081081081083,,,0.2615,,,,loss,1P VAN 1-1 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|p1_total||2.5|yes,NYR@PHI,kalshi,p1_total,,,2.5,yes,0.27,0.28381081081081083,,,0.2808,,,,loss,1P 0-2,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|total||8.5|yes,VAN@ANA,kalshi,total,,,8.5,yes,0.27,0.28381081081081083,,,0.28295,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||7.5|yes,NYI@COL,kalshi,total,,,7.5,yes,0.28,0.29411764705882354,,,0.26655,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|p1_result|SJS|nan|yes,SJS@VGK,kalshi,p1_result,SJS,,,yes,0.28,0.29411764705882354,,,0.2732,,,,loss,1P SJS 1-2 VGK,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|ml|VAN|nan|yes,VAN@ANA,kalshi,ml,VAN,,,yes,0.29,0.30441860465116277,0.29113213636813584,pinnacle,0.32995,0.320024308121985,,,loss,VAN 2-4 ANA,0.3235248218730326,0.325,0.32,0.33,2026-12-16,0.0
+kalshi|NYI@COL|team_total|NYI|1.5|no,NYI@COL,kalshi,team_total,NYI,,1.5,no,0.29,0.30441860465116277,,,0.23804999999999998,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|ml|ANA|nan|no,VAN@ANA,kalshi,ml,ANA,,,no,0.29,0.30441860465116277,0.2911321363681356,pinnacle,0.32994999999999997,0.3200243081219849,,,loss,VAN 2-4 ANA,0.32352482187303233,0.315,0.31,0.32,2026-12-16,0.0
+kalshi|NYI@COL|p1_total||2.5|yes,NYI@COL,kalshi,p1_total,,,2.5,yes,0.29,0.30441860465116277,,,0.27725,,,,loss,1P 1-1,,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|NYI|3.5|yes,NYI@COL,kalshi,team_total,NYI,,3.5,yes,0.29,0.30441860465116277,,,0.3315,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|SJS|3.5|yes,SJS@VGK,kalshi,team_total,SJS,,3.5,yes,0.31,0.325,,,0.3253,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|VAN@ANA|p1_result|TIE|nan|yes,VAN@ANA,kalshi,p1_result,TIE,,,yes,0.31,0.325,,,0.2965,,,,win,1P VAN 1-1 ANA,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|p1_total||2.5|yes,SJS@VGK,kalshi,p1_total,,,2.5,yes,0.31,0.325,,,0.2929,,,,win,1P 1-2,,,,,2026-12-16,1.0
+kalshi|NYI@COL|ml|NYI|nan|yes,NYI@COL,kalshi,ml,NYI,,,yes,0.31,0.325,0.29113213636813584,pinnacle,0.40245,0.35217971579880486,,,loss,NYI 3-5 COL,0.2968906181628291,0.295,0.29,0.3,2026-12-16,0.0
+kalshi|NYR@PHI|p1_result|NYR|nan|yes,NYR@PHI,kalshi,p1_result,NYR,,,yes,0.31,0.325,,,0.3203,,,,loss,1P NYR 0-2 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|ml|COL|nan|no,NYI@COL,kalshi,ml,COL,,,no,0.31,0.325,0.2911321363681356,pinnacle,0.40245,0.35217971579880475,,,loss,NYI 3-5 COL,0.2968906181628289,0.295,0.29,0.3,2026-12-16,0.0
+kalshi|SJS@VGK|ml|SJS|nan|yes,SJS@VGK,kalshi,ml,SJS,,,yes,0.32,0.3352564102564103,0.31876561872952786,pinnacle,0.3662,0.35037435583778337,,,win,SJS 4-3 VGK (SO),0.31414165777142905,0.325,0.32,0.33,2026-12-16,1.0
+kalshi|SJS@VGK|ml|VGK|nan|no,SJS@VGK,kalshi,ml,VGK,,,no,0.32,0.3352564102564103,0.3187656187295278,pinnacle,0.36619999999999997,0.3503743558377833,,,win,SJS 4-3 VGK (SO),0.3141416577714288,0.325,0.32,0.33,2026-12-16,1.0
+kalshi|VAN@ANA|total||5.5|no,VAN@ANA,kalshi,total,,,5.5,no,0.32,0.3352564102564103,,,0.31379999999999997,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|PHI|2.5|no,NYR@PHI,kalshi,team_total,PHI,,2.5,no,0.33,0.3454785478547855,,,0.36345000000000005,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|total||7.5|yes,SJS@VGK,kalshi,total,,,7.5,yes,0.33,0.3454785478547855,,,0.29335,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|SJS@VGK|p1_result|TIE|nan|yes,SJS@VGK,kalshi,p1_result,TIE,,,yes,0.33,0.3454785478547855,,,0.315,,,,loss,1P SJS 1-2 VGK,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|VAN|3.5|yes,VAN@ANA,kalshi,team_total,VAN,,3.5,yes,0.33,0.3454785478547855,,,0.3507,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|p1_result|TIE|nan|yes,NYR@PHI,kalshi,p1_result,TIE,,,yes,0.34,0.35571428571428576,,,0.32335,,,,loss,1P NYR 0-2 PHI,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|p1_total||2.5|yes,VAN@ANA,kalshi,p1_total,,,2.5,yes,0.34,0.35571428571428576,,,0.33425,,,,loss,1P 1-1,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|NYR|3.5|yes,NYR@PHI,kalshi,team_total,NYR,,3.5,yes,0.34,0.35571428571428576,,,0.3915,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|p1_result|TIE|nan|yes,NYI@COL,kalshi,p1_result,TIE,,,yes,0.34,0.35571428571428576,,,0.31925,,,,win,1P NYI 1-1 COL,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_points|jackson lacombe|1.5|yes,VAN@ANA,underdog,player_points,,Jackson LaCombe,1.5,yes,0.3563483225498992,0.3563483225498992,,,,,,1.5,loss,Jackson LaCombe 1 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|mikael granlund|1.5|yes,VAN@ANA,underdog,player_points,,Mikael Granlund,1.5,yes,0.3563483225498992,0.3563483225498992,,,,,,1.5,loss,Mikael Granlund 0 points,,,,,2026-12-16,0.0
+kalshi|NYI@COL|spread|COL|2.5|yes,NYI@COL,kalshi,spread,COL,,2.5,yes,0.35,0.3659298245614035,,,0.26115,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|spread|VGK|2.5|yes,SJS@VGK,kalshi,spread,VGK,,2.5,yes,0.35,0.3659298245614035,,,0.29445,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|COL|4.5|yes,NYI@COL,kalshi,team_total,COL,,4.5,yes,0.35,0.3659298245614035,,,0.27035,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|cale makar|1.5|yes,NYI@COL,underdog,player_points,,Cale Makar,1.5,yes,0.36863619574127504,0.36863619574127504,,,,,,1.45,win,Cale Makar 3 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|mark stone|1.5|yes,SJS@VGK,underdog,player_points,,Mark Stone,1.5,yes,0.37379194673066346,0.37379194673066346,,,,,,1.43,loss,Mark Stone 1 points,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|spread|PHI|1.5|yes,NYR@PHI,kalshi,spread,PHI,,1.5,yes,0.37,0.3863333333333333,0.35375015162303663,pinnacle,0.32895,0.31502830342272226,,,win,NYR 2-4 PHI,0.3691220513720511,0.375,0.37,0.38,2026-12-16,1.0
+kalshi|SJS@VGK|total||5.5|no,SJS@VGK,kalshi,total,,,5.5,no,0.37,0.3863333333333333,,,0.39790000000000003,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|total||7.5|yes,VAN@ANA,kalshi,total,,,7.5,yes,0.37,0.3863333333333333,,,0.3793,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|macklin celebrini|1.5|yes,SJS@VGK,underdog,player_points,,Macklin Celebrini,1.5,yes,0.3930312381065064,0.3930312381065064,,,,,,1.36,loss,Macklin Celebrini 1 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|beckett sennecke|1.5|yes,VAN@ANA,underdog,player_points,,Beckett Sennecke,1.5,yes,0.3930312381065064,0.3930312381065064,,,,,,1.36,win,Beckett Sennecke 2 points,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|VGK|4.5|yes,SJS@VGK,kalshi,team_total,VGK,,4.5,yes,0.38,0.3965019011406844,,,0.31195,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|leo carlsson|1.5|yes,VAN@ANA,underdog,player_points,,Leo Carlsson,1.5,yes,0.39889737598869307,0.39889737598869307,,,,,,1.34,loss,Leo Carlsson 1 points,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|p1_result|PHI|nan|yes,NYR@PHI,kalshi,p1_result,PHI,,,yes,0.39,0.4066796875,,,0.35635,,,,win,1P NYR 0-2 PHI,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|ANA|3.5|no,VAN@ANA,kalshi,team_total,ANA,,3.5,no,0.39,0.4066796875,,,0.39675000000000005,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|spread|ANA|2.5|yes,VAN@ANA,kalshi,spread,ANA,,2.5,yes,0.39,0.4066796875,,,0.34605,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|mitch marner|1.5|yes,SJS@VGK,underdog,player_points,,Mitch Marner,1.5,yes,0.4080324304006479,0.4080324304006479,,,,,,1.31,loss,Mitch Marner 1 points,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|p1_total||1.5|no,VAN@ANA,kalshi,p1_total,,,1.5,no,0.4,0.4168,0.3855621214925151,consensus,0.39165000000000005,,,,loss,1P 1-1,0.37759185111173565,0.355,0.35,0.36,2026-12-16,0.0
+underdog|SJS@VGK|player_points|dmitry orlov|0.5|yes,SJS@VGK,underdog,player_points,,Dmitry Orlov,0.5,yes,0.4242241935117847,0.4242241935117847,,,,,,1.26,loss,Dmitry Orlov 0 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|emil heineman|0.5|yes,NYI@COL,underdog,player_points,,Emil Heineman,0.5,yes,0.4242241935117847,0.4242241935117847,,,,,,1.26,loss,Emil Heineman 0 points,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|ml|NYR|nan|yes,NYR@PHI,kalshi,ml,NYR,,,yes,0.41,0.42695473251028804,0.4100104637442476,pinnacle,0.47315,0.4441553644554718,,,loss,NYR 2-4 PHI,0.401672659783605,0.405,0.4,0.41,2026-12-16,0.0
+kalshi|NYR@PHI|ml|PHI|nan|no,NYR@PHI,kalshi,ml,PHI,,,no,0.41,0.42695473251028804,0.41001046374424754,pinnacle,0.47314999999999996,0.44415536445547177,,,loss,NYR 2-4 PHI,0.4016726597836048,0.405,0.4,0.41,2026-12-16,0.0
+kalshi|NYI@COL|total||5.5|no,NYI@COL,kalshi,total,,,5.5,no,0.41,0.42695473251028804,,,0.42569999999999997,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|martin necas|0.5|no,NYI@COL,underdog,player_points,,Martin Necas,0.5,no,0.42761798705987897,0.42761798705987897,,,,,,1.25,loss,Martin Necas 2 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|luca cagnoni|0.5|yes,SJS@VGK,underdog,player_points,,Luca Cagnoni,0.5,yes,0.44543540318737396,0.44543540318737396,,,,,,1.2,win,Luca Cagnoni 1 points,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||6.5|no,VAN@ANA,kalshi,total,,,6.5,no,0.43,0.44719827586206895,0.4128398662578051,consensus,0.4214,,,,win,VAN 2-4 ANA,0.41677951763513,0.415,0.41,0.42,2026-12-16,1.0
+kalshi|SJS@VGK|p1_result|VGK|nan|yes,SJS@VGK,kalshi,p1_result,VGK,,,yes,0.43,0.44719827586206895,,,0.4118,,,,win,1P SJS 1-2 VGK,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|p1_total||1.5|no,SJS@VGK,kalshi,p1_total,,,1.5,no,0.43,0.44719827586206895,0.4214240091524597,pinnacle,0.4403,,,,loss,1P 1-2,0.4056916431058445,0.39,0.38,0.4,2026-12-16,0.0
+underdog|NYI@COL|player_points|brayden schenn|0.5|yes,NYI@COL,underdog,player_points,,Brayden Schenn,0.5,yes,0.45298515578377013,0.45298515578377013,,,,,,1.18,loss,Brayden Schenn 0 points,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|ANA|4.5|yes,VAN@ANA,kalshi,team_total,ANA,,4.5,yes,0.44,0.4572687224669604,,,0.4028,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|VGK|3.5|no,SJS@VGK,kalshi,team_total,VGK,,3.5,no,0.44,0.4572687224669604,,,0.48350000000000004,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||5.5|no,NYR@PHI,kalshi,total,,,5.5,no,0.44,0.4572687224669604,0.44674294684337734,consensus,0.4164,,,,loss,NYR 2-4 PHI,0.4478133878892838,0.455,0.45,0.46,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|tyson foerster|1.5|no,NYR@PHI,underdog,player_sog,,Tyson Foerster,1.5,no,0.4607952446765938,0.4607952446765938,0.3814279825833423,pinnacle,,,0.3698268080627134,1.16,win,Tyson Foerster 0 sog,0.3906700141318151,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|ivan barbashev|1.5|no,SJS@VGK,underdog,player_sog,,Ivan Barbashev,1.5,no,0.4607952446765938,0.4607952446765938,,,,,0.5489885265553668,1.16,win,Ivan Barbashev 0 sog,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|tyler toffoli|0.5|yes,SJS@VGK,underdog,player_points,,Tyler Toffoli,0.5,yes,0.4648021598476946,0.4648021598476946,,,,,,1.15,win,Tyler Toffoli 1 points,,,,,2026-12-16,1.0
+kalshi|NYI@COL|p1_result|COL|nan|yes,NYI@COL,kalshi,p1_result,COL,,,yes,0.45,0.46734234234234234,,,0.38415,,,,loss,1P NYI 1-1 COL,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|p1_result|ANA|nan|yes,VAN@ANA,kalshi,p1_result,ANA,,,yes,0.45,0.46734234234234234,,,0.442,,,,loss,1P VAN 1-1 ANA,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|will smith|2.5|yes,SJS@VGK,underdog,player_sog,,Will Smith,2.5,yes,0.46887937177618316,0.46887937177618316,,,,,0.3735693162922772,1.14,loss,Will Smith 1 sog,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_points|jamie drysdale|0.5|yes,NYR@PHI,underdog,player_points,,Jamie Drysdale,0.5,yes,0.46887937177618316,0.46887937177618316,,,,,,1.14,loss,Jamie Drysdale 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|tomas hertl|0.5|no,SJS@VGK,underdog,player_points,,Tomas Hertl,0.5,no,0.46887937177618316,0.46887937177618316,,,,,,1.14,win,Tomas Hertl 0 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|will cuylle|0.5|yes,NYR@PHI,underdog,player_points,,Will Cuylle,0.5,yes,0.47302874674765377,0.47302874674765377,,,,,,1.13,loss,Will Cuylle 0 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|anton wahlberg|0.5|yes,VAN@ANA,underdog,player_points,,Anton Wahlberg,0.5,yes,0.47725221770075776,0.47725221770075776,,,,,,1.12,loss,Anton Wahlberg 0 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|tristan luneau|0.5|yes,VAN@ANA,underdog,player_points,,Tristan Luneau,0.5,yes,0.47725221770075776,0.47725221770075776,,,,,,1.12,loss,Tristan Luneau 0 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|jackson lacombe|1.5|yes,VAN@ANA,underdog,player_sog,,Jackson LaCombe,1.5,yes,0.47725221770075776,0.47725221770075776,,,,,0.2843171970515206,1.12,loss,Jackson LaCombe 0 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|leo carlsson|2.5|yes,VAN@ANA,underdog,player_sog,,Leo Carlsson,2.5,yes,0.47725221770075776,0.47725221770075776,,,,,0.31451151576298697,1.12,loss,Leo Carlsson 2 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|matias maccelli|0.5|yes,NYI@COL,underdog,player_points,,Matias Maccelli,0.5,yes,0.47725221770075776,0.47725221770075776,,,,,,1.12,win,Matias Maccelli 1 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|cale makar|2.5|no,NYI@COL,underdog,player_sog,,Cale Makar,2.5,no,0.47725221770075776,0.47725221770075776,,,,,0.4731505904140759,1.12,loss,Cale Makar 5 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|gabriel landeskog|2.5|yes,NYI@COL,underdog,player_sog,,Gabriel Landeskog,2.5,yes,0.47725221770075776,0.47725221770075776,,,,,0.2320188700669008,1.12,loss,Gabriel Landeskog 2 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|shea theodore|1.5|no,SJS@VGK,underdog,player_sog,,Shea Theodore,1.5,no,0.47725221770075776,0.47725221770075776,,,,,0.5031096077661147,1.12,loss,Shea Theodore 3 sog,,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|COL|3.5|no,NYI@COL,kalshi,team_total,COL,,3.5,no,0.46,0.4774193548387097,,,0.5278,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||6.5|yes,NYR@PHI,kalshi,total,,,6.5,yes,0.46,0.4774193548387097,,,0.47145,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|brock nelson|0.5|no,NYI@COL,underdog,player_points,,Brock Nelson,0.5,no,0.4815517872295934,0.4815517872295934,,,,,,1.11,win,Brock Nelson 0 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|emil heineman|1.5|yes,NYI@COL,underdog,player_sog,,Emil Heineman,1.5,yes,0.4815517872295934,0.4815517872295934,,,,,0.4311526467141722,1.11,win,Emil Heineman 2 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|brock nelson|2.5|yes,NYI@COL,underdog,player_sog,,Brock Nelson,2.5,yes,0.4815517872295934,0.4815517872295934,,,,,0.3721886866506645,1.11,loss,Brock Nelson 2 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|matthew schaefer|2.5|no,NYI@COL,underdog,player_sog,,Matthew Schaefer,2.5,no,0.4815517872295934,0.4815517872295934,0.4331594663971965,pinnacle,,,0.40567930203879077,1.11,loss,Matthew Schaefer 4 sog,0.4331594663971965,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|nicolas roy|0.5|yes,NYI@COL,underdog,player_points,,Nicolas Roy,0.5,yes,0.4815517872295934,0.4815517872295934,,,,,,1.11,win,Nicolas Roy 3 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|mathew barzal|1.5|no,NYI@COL,underdog,player_sog,,Mathew Barzal,1.5,no,0.4815517872295934,0.4815517872295934,0.3647546438307895,pinnacle,,,0.3420956746550986,1.11,loss,Mathew Barzal 2 sog,0.3878389693914994,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|nazem kadri|2.5|no,NYI@COL,underdog,player_sog,,Nazem Kadri,2.5,no,0.4815517872295934,0.4815517872295934,,,,,0.5492245277687405,1.11,win,Nazem Kadri 2 sog,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|alexander wennberg|1.5|yes,SJS@VGK,underdog,player_sog,,Alexander Wennberg,1.5,yes,0.4815517872295934,0.4815517872295934,,,,,0.5471780895826578,1.11,loss,Alexander Wennberg 0 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|cutter gauthier|1.5|yes,VAN@ANA,underdog,player_points,,Cutter Gauthier,1.5,yes,0.4815517872295934,0.4815517872295934,,,,,,1.11,loss,Cutter Gauthier 1 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|kiefer sherwood|0.5|yes,SJS@VGK,underdog,player_points,,Kiefer Sherwood,0.5,yes,0.48592953074986245,0.48592953074986245,,,,,,1.1,win,Kiefer Sherwood 1 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|tye kartye|0.5|yes,NYR@PHI,underdog,player_points,,Tye Kartye,0.5,yes,0.48592953074986245,0.48592953074986245,,,,,,1.1,loss,Tye Kartye 0 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|nazem kadri|0.5|no,NYI@COL,underdog,player_points,,Nazem Kadri,0.5,no,0.48592953074986245,0.48592953074986245,,,,,,1.1,win,Nazem Kadri 0 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|tyson foerster|0.5|yes,NYR@PHI,underdog,player_points,,Tyson Foerster,0.5,yes,0.48592953074986245,0.48592953074986245,,,,,,1.1,loss,Tyson Foerster 0 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|stian solberg|0.5|yes,VAN@ANA,underdog,player_points,,Stian Solberg,0.5,yes,0.48592953074986245,0.48592953074986245,,,,,,1.1,win,Stian Solberg 1 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|michael misa|0.5|yes,SJS@VGK,underdog,player_points,,Michael Misa,0.5,yes,0.48592953074986245,0.48592953074986245,,,,,,1.1,loss,Michael Misa 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|mark stone|2.5|yes,SJS@VGK,underdog,player_sog,,Mark Stone,2.5,yes,0.48592953074986245,0.48592953074986245,,,,,0.3144274487664165,1.1,loss,Mark Stone 1 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|t j hughes|1.5|no,NYI@COL,underdog,player_sog,,T.J. Hughes,1.5,no,0.48592953074986245,0.48592953074986245,,,,,0.37861169392140637,1.1,loss,T.J. Hughes 3 sog,,,,,2026-12-16,0.0
+kalshi|NYI@COL|p1_total||1.5|no,NYI@COL,kalshi,p1_total,,,1.5,no,0.47,0.48745283018867924,0.45149741443515234,pinnacle,0.45940000000000003,,,,loss,1P 1-1,0.44630721986652566,0.425,0.42,0.43,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|PHI|3.5|yes,NYR@PHI,kalshi,team_total,PHI,,3.5,yes,0.47,0.48745283018867924,,,0.42615,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|p1_total||1.5|no,NYR@PHI,kalshi,p1_total,,,1.5,no,0.47,0.48745283018867924,0.46764064612665146,pinnacle,0.4458,,,,loss,1P 0-2,0.45773764094910896,0.46499999999999997,0.46,0.47,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|NYR|2.5|no,NYR@PHI,kalshi,team_total,NYR,,2.5,no,0.47,0.48745283018867924,,,0.39844999999999997,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|spread|VGK|1.5|yes,SJS@VGK,kalshi,spread,VGK,,1.5,yes,0.47,0.48745283018867924,0.45439312422974504,pinnacle,0.4306,0.43718607089581196,,,loss,SJS 4-3 VGK (SO),0.4673252986498704,0.475,0.47,0.48,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|travis konecny|2.5|yes,NYR@PHI,underdog,player_sog,,Travis Konecny,2.5,yes,0.49038759983931074,0.49038759983931074,0.42768888226594093,pinnacle,,,0.3707856721272137,1.09,loss,Travis Konecny 1 sog,0.41052060792908873,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|luca cagnoni|1.5|yes,SJS@VGK,underdog,player_sog,,Luca Cagnoni,1.5,yes,0.49038759983931074,0.49038759983931074,,,,,0.45731098610066256,1.09,loss,Luca Cagnoni 1 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|simon holmstrom|1.5|yes,NYI@COL,underdog,player_sog,,Simon Holmstrom,1.5,yes,0.49038759983931074,0.49038759983931074,,,,,0.5174673880307357,1.09,win,Simon Holmstrom 3 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|noah cates|0.5|yes,NYR@PHI,underdog,player_points,,Noah Cates,0.5,yes,0.49038759983931074,0.49038759983931074,,,,,,1.09,win,Noah Cates 1 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|alexander wennberg|0.5|yes,SJS@VGK,underdog,player_points,,Alexander Wennberg,0.5,yes,0.49038759983931074,0.49038759983931074,,,,,,1.09,loss,Alexander Wennberg 0 points,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|trevor zegras|1.5|no,NYR@PHI,underdog,player_sog,,Trevor Zegras,1.5,no,0.49038759983931074,0.49038759983931074,0.42753701123094867,pinnacle,,,0.4422411236061502,1.09,win,Trevor Zegras 1 sog,0.42753701123094867,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|brock boeser|1.5|no,VAN@ANA,underdog,player_sog,,Brock Boeser,1.5,no,0.49038759983931074,0.49038759983931074,0.41785231652063504,consensus,,,0.4500705861084918,1.09,win,Brock Boeser 0 sog,0.4140649548636217,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|jaden schwartz|1.5|no,NYI@COL,underdog,player_sog,,Jaden Schwartz,1.5,no,0.49038759983931074,0.49038759983931074,,,,,0.4906124651784076,1.09,loss,Jaden Schwartz 3 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|macklin celebrini|2.5|no,SJS@VGK,underdog,player_sog,,Macklin Celebrini,2.5,no,0.4949282257637488,0.4949282257637488,,,,,0.3505983738753775,1.08,loss,Macklin Celebrini 3 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|cutter gauthier|3.5|no,VAN@ANA,underdog,player_sog,,Cutter Gauthier,3.5,no,0.4949282257637488,0.4949282257637488,0.43174520929123816,consensus,,,0.4831257579299384,1.08,loss,Cutter Gauthier 8 sog,0.4324228695985066,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|kiefer sherwood|1.5|yes,SJS@VGK,underdog,player_sog,,Kiefer Sherwood,1.5,yes,0.4949282257637488,0.4949282257637488,,,,,0.5296739588369773,1.08,win,Kiefer Sherwood 3 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|artturi lehkonen|2.5|yes,NYI@COL,underdog,player_sog,,Artturi Lehkonen,2.5,yes,0.4949282257637488,0.4949282257637488,,,,,0.4225887615135252,1.08,win,Artturi Lehkonen 8 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|christian dvorak|0.5|yes,NYR@PHI,underdog,player_points,,Christian Dvorak,0.5,yes,0.4949282257637488,0.4949282257637488,,,,,,1.08,win,Christian Dvorak 1 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|will cuylle|2.5|yes,NYR@PHI,underdog,player_sog,,Will Cuylle,2.5,yes,0.4949282257637488,0.4949282257637488,,,,,0.37998861437990117,1.08,loss,Will Cuylle 2 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|simon holmstrom|0.5|yes,NYI@COL,underdog,player_points,,Simon Holmstrom,0.5,yes,0.4949282257637488,0.4949282257637488,,,,,,1.08,loss,Simon Holmstrom 0 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|artturi lehkonen|0.5|no,NYI@COL,underdog,player_points,,Artturi Lehkonen,0.5,no,0.4949282257637488,0.4949282257637488,,,,,,1.08,loss,Artturi Lehkonen 1 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|victor olofsson|0.5|no,SJS@VGK,underdog,player_points,,Victor Olofsson,0.5,no,0.4949282257637488,0.4949282257637488,,,,,,1.08,void,Victor Olofsson did not dress,,,,,2026-12-16,
+underdog|NYR@PHI|player_sog|alexis lafreniere|2.5|yes,NYR@PHI,underdog,player_sog,,Alexis Lafrenière,2.5,yes,0.4949282257637488,0.4949282257637488,,,,,,1.08,win,Alexis Lafrenière 5 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|mika zibanejad|2.5|yes,NYR@PHI,underdog,player_sog,,Mika Zibanejad,2.5,yes,0.4949282257637488,0.4949282257637488,,,,,0.32329304679004167,1.08,win,Mika Zibanejad 4 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|jaden schwartz|0.5|yes,NYI@COL,underdog,player_points,,Jaden Schwartz,0.5,yes,0.4949282257637488,0.4949282257637488,,,,,,1.08,win,Jaden Schwartz 1 points,,,,,2026-12-16,1.0
+kalshi|NYI@COL|spread|COL|1.5|yes,NYI@COL,kalshi,spread,COL,,1.5,yes,0.48,0.4975,0.48215055238369864,pinnacle,0.39565,0.4544976904846049,,,win,NYI 3-5 COL,0.4928329857712016,0.505,0.5,0.51,2026-12-16,1.0
+kalshi|SJS@VGK|total||6.5|no,SJS@VGK,kalshi,total,,,6.5,no,0.48,0.4975,0.4752716938270868,pinnacle,0.51335,,,,loss,SJS 4-3 VGK (SO),0.4607670942766722,0.46499999999999997,0.46,0.47,2026-12-16,0.0
+kalshi|NYI@COL|total||6.5|yes,NYI@COL,kalshi,total,,,6.5,yes,0.48,0.4975,0.4746960321615075,consensus,0.45995,,,,win,NYI 3-5 COL,0.48566116403207604,0.475,0.47,0.48,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|liam ohgren|1.5|no,VAN@ANA,underdog,player_sog,,Liam Ohgren,1.5,no,0.49955372320079316,0.49955372320079316,,,,,0.49161277126303715,1.07,win,Liam Ohgren 1 sog,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|tomas hertl|2.5|yes,SJS@VGK,underdog,player_sog,,Tomas Hertl,2.5,yes,0.49955372320079316,0.49955372320079316,,,,,0.4005816019067471,1.07,loss,Tomas Hertl 0 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|william karlsson|2.5|yes,SJS@VGK,underdog,player_sog,,William Karlsson,2.5,yes,0.49955372320079316,0.49955372320079316,,,,,0.3539940446233426,1.07,loss,William Karlsson 1 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|mikael granlund|1.5|no,VAN@ANA,underdog,player_sog,,Mikael Granlund,1.5,no,0.49955372320079316,0.49955372320079316,0.42050675523393455,consensus,,,0.39779521013763897,1.07,win,Mikael Granlund 0 sog,0.43565210675574984,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|adam fox|1.5|no,NYR@PHI,underdog,player_sog,,Adam Fox,1.5,no,0.49955372320079316,0.49955372320079316,,,,,0.5547719989953294,1.07,win,Adam Fox 1 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|stian solberg|1.5|no,VAN@ANA,underdog,player_sog,,Stian Solberg,1.5,no,0.49955372320079316,0.49955372320079316,,,,,0.45948090483014525,1.07,loss,Stian Solberg 2 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|ryan poehling|0.5|yes,VAN@ANA,underdog,player_points,,Ryan Poehling,0.5,yes,0.49955372320079316,0.49955372320079316,,,,,,1.07,win,Ryan Poehling 1 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|j t miller|2.5|yes,NYR@PHI,underdog,player_sog,,J.T. Miller,2.5,yes,0.5042664941743856,0.5042664941743856,,,,,0.324828287455584,1.06,win,J.T. Miller 3 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|denver barkey|0.5|yes,NYR@PHI,underdog,player_points,,Denver Barkey,0.5,yes,0.5042664941743856,0.5042664941743856,,,,,,1.06,win,Denver Barkey 2 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|matvei michkov|2.5|yes,NYR@PHI,underdog,player_sog,,Matvei Michkov,2.5,yes,0.5042664941743856,0.5042664941743856,0.37991681003105304,pinnacle,,,0.24569933905055075,1.06,loss,Matvei Michkov 2 sog,0.3814419930565876,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|mitch marner|2.5|yes,SJS@VGK,underdog,player_sog,,Mitch Marner,2.5,yes,0.5042664941743856,0.5042664941743856,,,,,0.44395756029406863,1.06,win,Mitch Marner 3 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|jonathan lekkerimaki|1.5|no,VAN@ANA,underdog,player_sog,,Jonathan Lekkerimäki,1.5,no,0.5042664941743856,0.5042664941743856,0.5168417526970486,consensus,,,,1.06,win,Jonathan Lekkerimäki 1 sog,0.5,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|NYI|2.5|yes,NYI@COL,kalshi,team_total,NYI,,2.5,yes,0.49,0.5075,,,0.54315,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|spread|ANA|1.5|no,VAN@ANA,kalshi,spread,ANA,,1.5,no,0.49,0.5075,0.5047777130839807,pinnacle,0.5176499999999999,0.5093591168852364,,,loss,VAN 2-4 ANA,0.519075387687908,0.515,0.51,0.52,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|SJS|2.5|no,SJS@VGK,kalshi,team_total,SJS,,2.5,no,0.49,0.5075,,,0.4626,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|VAN|2.5|no,VAN@ANA,kalshi,team_total,VAN,,2.5,no,0.49,0.5075,,,0.4468,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|gabriel landeskog|0.5|no,NYI@COL,underdog,player_points,,Gabriel Landeskog,0.5,no,0.5090690322141417,0.5090690322141417,,,,,,1.05,win,Gabriel Landeskog 0 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|owen tippett|2.5|yes,NYR@PHI,underdog,player_sog,,Owen Tippett,2.5,yes,0.5090690322141417,0.5090690322141417,0.4663164946059027,pinnacle,,,0.35803390201709107,1.05,win,Owen Tippett 3 sog,0.4663164946059027,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|jack eichel|1.5|yes,SJS@VGK,underdog,player_points,,Jack Eichel,1.5,yes,0.5090690322141417,0.5090690322141417,,,,,,1.05,loss,Jack Eichel 0 points,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_points|owen tippett|0.5|yes,NYR@PHI,underdog,player_points,,Owen Tippett,0.5,yes,0.5090690322141417,0.5090690322141417,,,,,,1.05,loss,Owen Tippett 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|ivar stenberg|1.5|no,SJS@VGK,underdog,player_sog,,Ivar Stenberg,1.5,no,0.5090690322141417,0.5090690322141417,,,,,0.46439367883085514,1.05,win,Ivar Stenberg 0 sog,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|victor olofsson|2.5|yes,SJS@VGK,underdog,player_sog,,Victor Olofsson,2.5,yes,0.5090690322141417,0.5090690322141417,,,,,0.3749438229787393,1.05,void,Victor Olofsson did not dress,,,,,2026-12-16,
+underdog|SJS@VGK|player_sog|jack eichel|2.5|no,SJS@VGK,underdog,player_sog,,Jack Eichel,2.5,no,0.5139639267546623,0.5139639267546623,,,,,0.45220301677213526,1.04,loss,Jack Eichel 3 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|liam ohgren|0.5|yes,VAN@ANA,underdog,player_points,,Liam Ohgren,0.5,yes,0.5139639267546623,0.5139639267546623,,,,,,1.04,win,Liam Ohgren 1 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|sam malinski|1.5|no,NYI@COL,underdog,player_sog,,Sam Malinski,1.5,no,0.5139639267546623,0.5139639267546623,,,,,0.48669700773369984,1.04,loss,Sam Malinski 4 sog,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|vladimir tarasenko|1.5|no,NYR@PHI,underdog,player_sog,,Vladimir Tarasenko,1.5,no,0.5139639267546623,0.5139639267546623,,,,,0.44648930940415776,1.04,loss,Vladimir Tarasenko 2 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|mason marchment|0.5|yes,SJS@VGK,underdog,player_points,,Mason Marchment,0.5,yes,0.5189538677911153,0.5189538677911153,,,,,,1.03,win,Mason Marchment 1 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|devon toews|0.5|yes,NYI@COL,underdog,player_points,,Devon Toews,0.5,yes,0.5240416508086753,0.5240416508086753,,,,,,1.02,loss,Devon Toews 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|tyler toffoli|1.5|yes,SJS@VGK,underdog,player_sog,,Tyler Toffoli,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4877893518287866,1.0,loss,Tyler Toffoli 1 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|mason marchment|1.5|no,SJS@VGK,underdog,player_sog,,Mason Marchment,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.4548956694211316,1.0,win,Mason Marchment 0 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|tristan luneau|1.5|yes,VAN@ANA,underdog,player_sog,,Tristan Luneau,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.44859987057418105,1.0,win,Tristan Luneau 2 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|filip hronek|1.5|yes,VAN@ANA,underdog,player_sog,,Filip Hronek,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4423028510582654,1.0,win,Filip Hronek 2 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|alex killorn|1.5|yes,VAN@ANA,underdog,player_sog,,Alex Killorn,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4613975742529204,1.0,win,Alex Killorn 2 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|alex killorn|1.5|no,VAN@ANA,underdog,player_sog,,Alex Killorn,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5386024257470796,1.0,loss,Alex Killorn 2 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|mason marchment|1.5|yes,SJS@VGK,underdog,player_sog,,Mason Marchment,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.5451043305788684,1.0,loss,Mason Marchment 0 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|tristan luneau|1.5|no,VAN@ANA,underdog,player_sog,,Tristan Luneau,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.551400129425819,1.0,loss,Tristan Luneau 2 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|filip hronek|1.5|no,VAN@ANA,underdog,player_sog,,Filip Hronek,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5576971489417346,1.0,loss,Filip Hronek 2 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|tyler toffoli|1.5|no,SJS@VGK,underdog,player_sog,,Tyler Toffoli,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5122106481712134,1.0,win,Tyler Toffoli 1 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|linus karlsson|1.5|no,VAN@ANA,underdog,player_sog,,Linus Karlsson,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.4974283190677704,1.0,win,Linus Karlsson 1 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|linus karlsson|1.5|yes,VAN@ANA,underdog,player_sog,,Linus Karlsson,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.5025716809322296,1.0,loss,Linus Karlsson 1 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|elias pettersson|1.5|no,VAN@ANA,underdog,player_sog,,Elias Pettersson,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.7371238136510567,1.0,error,Elias Pettersson is ambiguous (two skaters with this name dressed),,,,,2026-12-16,
+underdog|VAN@ANA|player_sog|elias pettersson|1.5|yes,VAN@ANA,underdog,player_sog,,Elias Pettersson,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.2628761863489433,1.0,error,Elias Pettersson is ambiguous (two skaters with this name dressed),,,,,2026-12-16,
+underdog|VAN@ANA|player_sog|marco rossi|1.5|yes,VAN@ANA,underdog,player_sog,,Marco Rossi,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.5071956538641147,1.0,loss,Marco Rossi 0 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|marco rossi|1.5|no,VAN@ANA,underdog,player_sog,,Marco Rossi,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.4928043461358853,1.0,win,Marco Rossi 0 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|devon toews|1.5|no,NYI@COL,underdog,player_sog,,Devon Toews,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.4331063920232373,1.0,loss,Devon Toews 3 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|martin necas|2.5|no,NYI@COL,underdog,player_sog,,Martin Necas,2.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5795769406540945,1.0,loss,Martin Necas 4 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|t j hughes|0.5|no,NYI@COL,underdog,player_points,,T.J. Hughes,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,T.J. Hughes 0 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|bo horvat|2.5|no,NYI@COL,underdog,player_sog,,Bo Horvat,2.5,no,0.5345224838248488,0.5345224838248488,0.48194163144686597,pinnacle,,,0.47860446153382497,1.0,win,Bo Horvat 1 sog,0.48100912698938614,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|devon toews|1.5|yes,NYI@COL,underdog,player_sog,,Devon Toews,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.5668936079767627,1.0,win,Devon Toews 3 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|bo horvat|2.5|yes,NYI@COL,underdog,player_sog,,Bo Horvat,2.5,yes,0.5345224838248488,0.5345224838248488,0.518058368553134,pinnacle,,,0.521395538466175,1.0,loss,Bo Horvat 1 sog,0.5189908730106139,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|ryan poehling|1.5|no,VAN@ANA,underdog,player_sog,,Ryan Poehling,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5360670311729753,1.0,win,Ryan Poehling 1 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|ryan poehling|1.5|yes,VAN@ANA,underdog,player_sog,,Ryan Poehling,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4639329688270247,1.0,loss,Ryan Poehling 1 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|beckett sennecke|2.5|no,VAN@ANA,underdog,player_sog,,Beckett Sennecke,2.5,no,0.5345224838248488,0.5345224838248488,0.5067298894397185,consensus,,,0.5315873089243187,1.0,loss,Beckett Sennecke 3 sog,0.5089623572108327,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|beckett sennecke|2.5|yes,VAN@ANA,underdog,player_sog,,Beckett Sennecke,2.5,yes,0.5345224838248488,0.5345224838248488,0.4932701105602814,consensus,,,0.4684126910756813,1.0,win,Beckett Sennecke 3 sog,0.4910376427891673,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|christian dvorak|1.5|no,NYR@PHI,underdog,player_sog,,Christian Dvorak,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.5077860571734713,1.0,win,Christian Dvorak 1 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|tye kartye|1.5|yes,NYR@PHI,underdog,player_sog,,Tye Kartye,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.6000176559469841,1.0,win,Tye Kartye 2 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|christian dvorak|1.5|yes,NYR@PHI,underdog,player_sog,,Christian Dvorak,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.49221394282652875,1.0,loss,Christian Dvorak 1 sog,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|tye kartye|1.5|no,NYR@PHI,underdog,player_sog,,Tye Kartye,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.3999823440530159,1.0,loss,Tye Kartye 2 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|william karlsson|0.5|yes,SJS@VGK,underdog,player_points,,William Karlsson,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,William Karlsson 0 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|martin necas|2.5|yes,NYI@COL,underdog,player_sog,,Martin Necas,2.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.4204230593459055,1.0,win,Martin Necas 4 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|vladimir tarasenko|0.5|yes,NYR@PHI,underdog,player_points,,Vladimir Tarasenko,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,Vladimir Tarasenko 0 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|t j hughes|0.5|yes,NYI@COL,underdog,player_points,,T.J. Hughes,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,T.J. Hughes 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|ivan barbashev|0.5|no,SJS@VGK,underdog,player_points,,Ivan Barbashev,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,loss,Ivan Barbashev 1 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|william karlsson|0.5|no,SJS@VGK,underdog,player_points,,William Karlsson,0.5,no,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,William Karlsson 0 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|ivan barbashev|0.5|yes,SJS@VGK,underdog,player_points,,Ivan Barbashev,0.5,yes,0.5345224838248488,0.5345224838248488,,,,,,1.0,win,Ivan Barbashev 1 points,,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|NYI|2.5|no,NYI@COL,kalshi,team_total,NYI,,2.5,no,0.52,0.5375,,,0.45685,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|spread|ANA|1.5|yes,VAN@ANA,kalshi,spread,ANA,,1.5,yes,0.52,0.5375,0.4952222869160193,pinnacle,0.48235,0.4906408831147636,,,win,VAN 2-4 ANA,0.48092461231209205,0.485,0.48,0.49,2026-12-16,1.0
+underdog|VAN@ANA|player_points|jonathan lekkerimaki|0.5|yes,VAN@ANA,underdog,player_points,,Jonathan Lekkerimäki,0.5,yes,0.5454311059437232,0.5454311059437232,,,,,,0.98,loss,Jonathan Lekkerimäki 0 points,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|SJS|2.5|yes,SJS@VGK,kalshi,team_total,SJS,,2.5,yes,0.53,0.5474468085106383,,,0.5374,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYI@COL|spread|COL|1.5|no,NYI@COL,kalshi,spread,COL,,1.5,no,0.53,0.5474468085106383,0.5178494476163014,pinnacle,0.6043499999999999,0.545502309515395,,,loss,NYI 3-5 COL,0.5071670142287984,0.495,0.49,0.5,2026-12-16,0.0
+kalshi|NYI@COL|total||6.5|no,NYI@COL,kalshi,total,,,6.5,no,0.53,0.5474468085106383,0.5253039678384925,consensus,0.5400499999999999,,,,loss,NYI 3-5 COL,0.514338835967924,0.525,0.52,0.53,2026-12-16,0.0
+kalshi|SJS@VGK|total||6.5|yes,SJS@VGK,kalshi,total,,,6.5,yes,0.53,0.5474468085106383,0.5247283061729132,pinnacle,0.48665,,,,win,SJS 4-3 VGK (SO),0.5392329057233278,0.535,0.53,0.54,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|VAN|2.5|yes,VAN@ANA,kalshi,team_total,VAN,,2.5,yes,0.53,0.5474468085106383,,,0.5532,,,,loss,VAN 2-4 ANA,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|NYR|2.5|yes,NYR@PHI,kalshi,team_total,NYR,,2.5,yes,0.54,0.5574054054054054,,,0.60155,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|spread|VGK|1.5|no,SJS@VGK,kalshi,spread,VGK,,1.5,no,0.54,0.5574054054054054,0.545606875770255,pinnacle,0.5694,0.5628139291041881,,,win,SJS 4-3 VGK (SO),0.5326747013501296,0.525,0.52,0.53,2026-12-16,1.0
+underdog|NYI@COL|player_points|gabriel landeskog|0.5|yes,NYI@COL,underdog,player_points,,Gabriel Landeskog,0.5,yes,0.5626552461314198,0.5626552461314198,,,,,,0.95,loss,Gabriel Landeskog 0 points,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|PHI|3.5|no,NYR@PHI,kalshi,team_total,PHI,,3.5,no,0.55,0.5673480662983426,,,0.57385,,,,loss,NYR 2-4 PHI,,,,,2026-12-16,0.0
+kalshi|NYI@COL|team_total|COL|3.5|yes,NYI@COL,kalshi,team_total,COL,,3.5,yes,0.55,0.5673480662983426,,,0.4722,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|p1_total||1.5|yes,NYR@PHI,kalshi,p1_total,,,1.5,yes,0.55,0.5673480662983426,0.5323593538733485,pinnacle,0.5542,,,,win,1P 0-2,0.542262359050891,0.535,0.53,0.54,2026-12-16,1.0
+kalshi|NYR@PHI|total||6.5|no,NYR@PHI,kalshi,total,,,6.5,no,0.55,0.5673480662983426,,,0.5285500000000001,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|ivar stenberg|1.5|yes,SJS@VGK,underdog,player_sog,,Ivar Stenberg,1.5,yes,0.5686409402392009,0.5686409402392009,,,,,0.5356063211691449,0.94,loss,Ivar Stenberg 0 sog,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|owen tippett|2.5|no,NYR@PHI,underdog,player_sog,,Owen Tippett,2.5,no,0.5686409402392009,0.5686409402392009,0.5336835053940974,pinnacle,,,0.6419660979829089,0.94,loss,Owen Tippett 3 sog,0.5336835053940974,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_points|owen tippett|0.5|no,NYR@PHI,underdog,player_points,,Owen Tippett,0.5,no,0.5686409402392009,0.5686409402392009,,,,,,0.94,win,Owen Tippett 0 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|shea theodore|0.5|yes,SJS@VGK,underdog,player_points,,Shea Theodore,0.5,yes,0.5747553589514502,0.5747553589514502,,,,,,0.93,win,Shea Theodore 1 points,,,,,2026-12-16,1.0
+kalshi|NYI@COL|p1_total||1.5|yes,NYI@COL,kalshi,p1_total,,,1.5,yes,0.56,0.577303370786517,0.5485025855648477,pinnacle,0.5406,,,,win,1P 1-1,0.5536927801334743,0.575,0.57,0.58,2026-12-16,1.0
+prizepicks|NYR@PHI|player_sog|tye kartye|1.5|no,NYR@PHI,prizepicks,player_sog,,Tye Kartye,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.3999823440530159,,loss,Tye Kartye 2 sog,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|ryan poehling|1.5|yes,VAN@ANA,prizepicks,player_sog,,Ryan Poehling,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4639329688270247,,loss,Ryan Poehling 1 sog,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_points|marco rossi|0.5|yes,VAN@ANA,prizepicks,player_points,,Marco Rossi,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Marco Rossi 0 points,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_points|marco rossi|0.5|no,VAN@ANA,prizepicks,player_points,,Marco Rossi,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Marco Rossi 0 points,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_points|jonathan lekkerimaki|0.5|yes,VAN@ANA,prizepicks,player_points,,Jonathan Lekkerimäki,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Jonathan Lekkerimäki 0 points,,,,,2026-12-16,0.0
+prizepicks|NYR@PHI|player_points|vladimir tarasenko|0.5|yes,NYR@PHI,prizepicks,player_points,,Vladimir Tarasenko,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Vladimir Tarasenko 0 points,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_points|filip hronek|0.5|no,VAN@ANA,prizepicks,player_points,,Filip Hronek,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Filip Hronek 0 points,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|beckett sennecke|2.5|yes,VAN@ANA,prizepicks,player_sog,,Beckett Sennecke,2.5,yes,0.5773502691896258,0.5773502691896258,0.4932701105602814,consensus,,,0.4684126910756813,,win,Beckett Sennecke 3 sog,0.4910376427891673,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|jonathan lekkerimaki|1.5|yes,VAN@ANA,prizepicks,player_sog,,Jonathan Lekkerimäki,1.5,yes,0.5773502691896258,0.5773502691896258,0.4831582473029514,consensus,,,,,loss,Jonathan Lekkerimäki 1 sog,0.5,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|marco rossi|1.5|no,VAN@ANA,prizepicks,player_sog,,Marco Rossi,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.4928043461358853,,win,Marco Rossi 0 sog,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|marco rossi|1.5|yes,VAN@ANA,prizepicks,player_sog,,Marco Rossi,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.5071956538641147,,loss,Marco Rossi 0 sog,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|drew o connor|1.5|no,VAN@ANA,prizepicks,player_sog,,Drew O'Connor,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5356219620676886,,loss,Drew O'Connor 3 sog,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|tristan luneau|1.5|yes,VAN@ANA,prizepicks,player_sog,,Tristan Luneau,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.44859987057418105,,win,Tristan Luneau 2 sog,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|ryan poehling|1.5|no,VAN@ANA,prizepicks,player_sog,,Ryan Poehling,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5360670311729753,,win,Ryan Poehling 1 sog,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|beckett sennecke|2.5|no,VAN@ANA,prizepicks,player_sog,,Beckett Sennecke,2.5,no,0.5773502691896258,0.5773502691896258,0.5067298894397185,consensus,,,0.5315873089243187,,loss,Beckett Sennecke 3 sog,0.5089623572108327,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|drew o connor|1.5|yes,VAN@ANA,prizepicks,player_sog,,Drew O'Connor,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.46437803793231136,,win,Drew O'Connor 3 sog,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|jonathan lekkerimaki|1.5|no,VAN@ANA,prizepicks,player_sog,,Jonathan Lekkerimäki,1.5,no,0.5773502691896258,0.5773502691896258,0.5168417526970486,consensus,,,,,win,Jonathan Lekkerimäki 1 sog,0.5,,,,2026-12-16,1.0
+prizepicks|NYR@PHI|player_points|alexis lafreniere|0.5|yes,NYR@PHI,prizepicks,player_points,,Alexis Lafrenière,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Alexis Lafrenière 2 points,,,,,2026-12-16,1.0
+prizepicks|NYR@PHI|player_points|alexis lafreniere|0.5|no,NYR@PHI,prizepicks,player_points,,Alexis Lafrenière,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Alexis Lafrenière 2 points,,,,,2026-12-16,0.0
+prizepicks|NYR@PHI|player_sog|adam fox|1.5|yes,NYR@PHI,prizepicks,player_sog,,Adam Fox,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.44522800100467064,,loss,Adam Fox 1 sog,,,,,2026-12-16,0.0
+prizepicks|NYR@PHI|player_sog|adam fox|1.5|no,NYR@PHI,prizepicks,player_sog,,Adam Fox,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5547719989953294,,win,Adam Fox 1 sog,,,,,2026-12-16,1.0
+prizepicks|NYR@PHI|player_sog|christian dvorak|1.5|yes,NYR@PHI,prizepicks,player_sog,,Christian Dvorak,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.49221394282652875,,loss,Christian Dvorak 1 sog,,,,,2026-12-16,0.0
+prizepicks|NYR@PHI|player_points|vladimir tarasenko|0.5|no,NYR@PHI,prizepicks,player_points,,Vladimir Tarasenko,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Vladimir Tarasenko 0 points,,,,,2026-12-16,1.0
+prizepicks|NYR@PHI|player_points|owen tippett|0.5|yes,NYR@PHI,prizepicks,player_points,,Owen Tippett,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Owen Tippett 0 points,,,,,2026-12-16,0.0
+prizepicks|NYR@PHI|player_points|owen tippett|0.5|no,NYR@PHI,prizepicks,player_points,,Owen Tippett,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Owen Tippett 0 points,,,,,2026-12-16,1.0
+prizepicks|NYR@PHI|player_sog|tye kartye|1.5|yes,NYR@PHI,prizepicks,player_sog,,Tye Kartye,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.6000176559469841,,win,Tye Kartye 2 sog,,,,,2026-12-16,1.0
+prizepicks|NYR@PHI|player_sog|christian dvorak|1.5|no,NYR@PHI,prizepicks,player_sog,,Christian Dvorak,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5077860571734713,,win,Christian Dvorak 1 sog,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|elias pettersson|1.5|no,VAN@ANA,prizepicks,player_sog,,Elias Pettersson,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.7371238136510567,,error,Elias Pettersson is ambiguous (two skaters with this name dressed),,,,,2026-12-16,
+prizepicks|VAN@ANA|player_points|jonathan lekkerimaki|0.5|no,VAN@ANA,prizepicks,player_points,,Jonathan Lekkerimäki,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Jonathan Lekkerimäki 0 points,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_points|alex killorn|0.5|yes,VAN@ANA,prizepicks,player_points,,Alex Killorn,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Alex Killorn 1 points,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_points|alex killorn|0.5|no,VAN@ANA,prizepicks,player_points,,Alex Killorn,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Alex Killorn 1 points,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_points|filip hronek|0.5|yes,VAN@ANA,prizepicks,player_points,,Filip Hronek,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Filip Hronek 0 points,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|elias pettersson|1.5|yes,VAN@ANA,prizepicks,player_sog,,Elias Pettersson,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.2628761863489433,,error,Elias Pettersson is ambiguous (two skaters with this name dressed),,,,,2026-12-16,
+prizepicks|NYI@COL|player_points|t j hughes|0.5|no,NYI@COL,prizepicks,player_points,,T.J. Hughes,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,T.J. Hughes 0 points,,,,,2026-12-16,1.0
+prizepicks|NYI@COL|player_points|gabriel landeskog|0.5|yes,NYI@COL,prizepicks,player_points,,Gabriel Landeskog,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Gabriel Landeskog 0 points,,,,,2026-12-16,0.0
+prizepicks|NYI@COL|player_points|gabriel landeskog|0.5|no,NYI@COL,prizepicks,player_points,,Gabriel Landeskog,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Gabriel Landeskog 0 points,,,,,2026-12-16,1.0
+prizepicks|NYI@COL|player_points|t j hughes|0.5|yes,NYI@COL,prizepicks,player_points,,T.J. Hughes,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,T.J. Hughes 0 points,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|tristan luneau|1.5|no,VAN@ANA,prizepicks,player_sog,,Tristan Luneau,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.551400129425819,,loss,Tristan Luneau 2 sog,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|alex killorn|1.5|yes,VAN@ANA,prizepicks,player_sog,,Alex Killorn,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4613975742529204,,win,Alex Killorn 2 sog,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|alex killorn|1.5|no,VAN@ANA,prizepicks,player_sog,,Alex Killorn,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5386024257470796,,loss,Alex Killorn 2 sog,,,,,2026-12-16,0.0
+prizepicks|VAN@ANA|player_sog|stian solberg|1.5|yes,VAN@ANA,prizepicks,player_sog,,Stian Solberg,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.5405190951698547,,win,Stian Solberg 2 sog,,,,,2026-12-16,1.0
+prizepicks|VAN@ANA|player_sog|stian solberg|1.5|no,VAN@ANA,prizepicks,player_sog,,Stian Solberg,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.45948090483014525,,loss,Stian Solberg 2 sog,,,,,2026-12-16,0.0
+prizepicks|SJS@VGK|player_points|jack eichel|1.5|no,SJS@VGK,prizepicks,player_points,,Jack Eichel,1.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,Jack Eichel 0 points,,,,,2026-12-16,1.0
+prizepicks|SJS@VGK|player_points|shea theodore|0.5|yes,SJS@VGK,prizepicks,player_points,,Shea Theodore,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Shea Theodore 1 points,,,,,2026-12-16,1.0
+prizepicks|NYI@COL|player_sog|martin necas|2.5|no,NYI@COL,prizepicks,player_sog,,Martin Necas,2.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5795769406540945,,loss,Martin Necas 4 sog,,,,,2026-12-16,0.0
+prizepicks|NYI@COL|player_sog|martin necas|2.5|yes,NYI@COL,prizepicks,player_sog,,Martin Necas,2.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4204230593459055,,win,Martin Necas 4 sog,,,,,2026-12-16,1.0
+prizepicks|SJS@VGK|player_points|william karlsson|0.5|no,SJS@VGK,prizepicks,player_points,,William Karlsson,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,win,William Karlsson 0 points,,,,,2026-12-16,1.0
+prizepicks|SJS@VGK|player_points|william karlsson|0.5|yes,SJS@VGK,prizepicks,player_points,,William Karlsson,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,William Karlsson 0 points,,,,,2026-12-16,0.0
+prizepicks|SJS@VGK|player_sog|tyler toffoli|1.5|no,SJS@VGK,prizepicks,player_sog,,Tyler Toffoli,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5122106481712134,,win,Tyler Toffoli 1 sog,,,,,2026-12-16,1.0
+prizepicks|SJS@VGK|player_sog|shea theodore|1.5|no,SJS@VGK,prizepicks,player_sog,,Shea Theodore,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.5031096077661147,,loss,Shea Theodore 3 sog,,,,,2026-12-16,0.0
+prizepicks|SJS@VGK|player_sog|shea theodore|1.5|yes,SJS@VGK,prizepicks,player_sog,,Shea Theodore,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4968903922338853,,win,Shea Theodore 3 sog,,,,,2026-12-16,1.0
+prizepicks|SJS@VGK|player_points|ivan barbashev|0.5|yes,SJS@VGK,prizepicks,player_points,,Ivan Barbashev,0.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,win,Ivan Barbashev 1 points,,,,,2026-12-16,1.0
+prizepicks|SJS@VGK|player_points|ivan barbashev|0.5|no,SJS@VGK,prizepicks,player_points,,Ivan Barbashev,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Ivan Barbashev 1 points,,,,,2026-12-16,0.0
+prizepicks|SJS@VGK|player_sog|ivar stenberg|1.5|yes,SJS@VGK,prizepicks,player_sog,,Ivar Stenberg,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.5356063211691449,,loss,Ivar Stenberg 0 sog,,,,,2026-12-16,0.0
+prizepicks|SJS@VGK|player_sog|ivar stenberg|1.5|no,SJS@VGK,prizepicks,player_sog,,Ivar Stenberg,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.46439367883085514,,win,Ivar Stenberg 0 sog,,,,,2026-12-16,1.0
+prizepicks|SJS@VGK|player_sog|tyler toffoli|1.5|yes,SJS@VGK,prizepicks,player_sog,,Tyler Toffoli,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.4877893518287866,,loss,Tyler Toffoli 1 sog,,,,,2026-12-16,0.0
+prizepicks|SJS@VGK|player_points|shea theodore|0.5|no,SJS@VGK,prizepicks,player_points,,Shea Theodore,0.5,no,0.5773502691896258,0.5773502691896258,,,,,,,loss,Shea Theodore 1 points,,,,,2026-12-16,0.0
+prizepicks|SJS@VGK|player_points|jack eichel|1.5|yes,SJS@VGK,prizepicks,player_points,,Jack Eichel,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,,,loss,Jack Eichel 0 points,,,,,2026-12-16,0.0
+prizepicks|NYI@COL|player_sog|bo horvat|2.5|no,NYI@COL,prizepicks,player_sog,,Bo Horvat,2.5,no,0.5773502691896258,0.5773502691896258,0.48194163144686597,pinnacle,,,0.47860446153382497,,win,Bo Horvat 1 sog,0.48100912698938614,,,,2026-12-16,1.0
+prizepicks|NYI@COL|player_sog|bo horvat|2.5|yes,NYI@COL,prizepicks,player_sog,,Bo Horvat,2.5,yes,0.5773502691896258,0.5773502691896258,0.518058368553134,pinnacle,,,0.521395538466175,,loss,Bo Horvat 1 sog,0.5189908730106139,,,,2026-12-16,0.0
+kalshi|NYR@PHI|total||5.5|yes,NYR@PHI,kalshi,total,,,5.5,yes,0.57,0.5871999999999999,0.5532570531566227,consensus,0.5836,,,,win,NYR 2-4 PHI,0.5521866121107162,0.545,0.54,0.55,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|jonathan lekkerimaki|1.5|yes,VAN@ANA,underdog,player_sog,,Jonathan Lekkerimäki,1.5,yes,0.5873873448624711,0.5873873448624711,0.4831582473029514,consensus,,,,0.91,loss,Jonathan Lekkerimäki 1 sog,0.5,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|adam fox|1.5|yes,NYR@PHI,underdog,player_sog,,Adam Fox,1.5,yes,0.5873873448624711,0.5873873448624711,,,,,0.44522800100467064,0.91,loss,Adam Fox 1 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|marco rossi|0.5|yes,VAN@ANA,underdog,player_points,,Marco Rossi,0.5,yes,0.5939138709164986,0.5939138709164986,,,,,,0.9,loss,Marco Rossi 0 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|stian solberg|1.5|yes,VAN@ANA,underdog,player_sog,,Stian Solberg,1.5,yes,0.5939138709164986,0.5939138709164986,,,,,0.5405190951698547,0.9,win,Stian Solberg 2 sog,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|mitch marner|2.5|no,SJS@VGK,underdog,player_sog,,Mitch Marner,2.5,no,0.5939138709164986,0.5939138709164986,,,,,0.5560424397059314,0.9,loss,Mitch Marner 3 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|victor olofsson|0.5|yes,SJS@VGK,underdog,player_points,,Victor Olofsson,0.5,yes,0.5939138709164986,0.5939138709164986,,,,,,0.9,void,Victor Olofsson did not dress,,,,,2026-12-16,
+underdog|SJS@VGK|player_points|jack eichel|1.5|no,SJS@VGK,underdog,player_points,,Jack Eichel,1.5,no,0.5939138709164986,0.5939138709164986,,,,,,0.9,win,Jack Eichel 0 points,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_points|alex killorn|0.5|yes,VAN@ANA,underdog,player_points,,Alex Killorn,0.5,yes,0.5939138709164986,0.5939138709164986,,,,,,0.9,win,Alex Killorn 1 points,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||6.5|yes,VAN@ANA,kalshi,total,,,6.5,yes,0.58,0.5970930232558139,0.5871601337421949,consensus,0.5786,,,,loss,VAN 2-4 ANA,0.58322048236487,0.585,0.58,0.59,2026-12-16,0.0
+kalshi|VAN@ANA|p1_result|ANA|nan|no,VAN@ANA,kalshi,p1_result,ANA,,,no,0.58,0.5970930232558139,,,0.558,,,,win,1P VAN 1-1 ANA,,,,,2026-12-16,1.0
+kalshi|NYI@COL|p1_result|COL|nan|no,NYI@COL,kalshi,p1_result,COL,,,no,0.58,0.5970930232558139,,,0.61585,,,,win,1P NYI 1-1 COL,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|kiefer sherwood|1.5|no,SJS@VGK,underdog,player_sog,,Kiefer Sherwood,1.5,no,0.6005870604773581,0.6005870604773581,,,,,0.4703260411630227,0.89,loss,Kiefer Sherwood 3 sog,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_points|christian dvorak|0.5|no,NYR@PHI,underdog,player_points,,Christian Dvorak,0.5,no,0.6005870604773581,0.6005870604773581,,,,,,0.89,loss,Christian Dvorak 1 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|cutter gauthier|3.5|yes,VAN@ANA,underdog,player_sog,,Cutter Gauthier,3.5,yes,0.6005870604773581,0.6005870604773581,0.5682547907087618,consensus,,,0.5168742420700616,0.89,win,Cutter Gauthier 8 sog,0.5675771304014934,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|artturi lehkonen|0.5|yes,NYI@COL,underdog,player_points,,Artturi Lehkonen,0.5,yes,0.6005870604773581,0.6005870604773581,,,,,,0.89,win,Artturi Lehkonen 1 points,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|VGK|3.5|yes,SJS@VGK,kalshi,team_total,VGK,,3.5,yes,0.59,0.60698224852071,,,0.5165,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|team_total|ANA|4.5|no,VAN@ANA,kalshi,team_total,ANA,,4.5,no,0.59,0.60698224852071,,,0.5972,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|p1_total||1.5|yes,SJS@VGK,kalshi,p1_total,,,1.5,yes,0.59,0.60698224852071,0.5785759908475403,pinnacle,0.5597,,,,win,1P 1-2,0.5943083568941555,0.61,0.6,0.62,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|macklin celebrini|2.5|yes,SJS@VGK,underdog,player_sog,,Macklin Celebrini,2.5,yes,0.6074119134373281,0.6074119134373281,,,,,0.6494016261246225,0.88,win,Macklin Celebrini 3 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|liam ohgren|1.5|yes,VAN@ANA,underdog,player_sog,,Liam Ohgren,1.5,yes,0.6074119134373281,0.6074119134373281,,,,,0.5083872287369628,0.88,loss,Liam Ohgren 1 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|filip hronek|0.5|yes,VAN@ANA,underdog,player_points,,Filip Hronek,0.5,yes,0.6074119134373281,0.6074119134373281,,,,,,0.88,loss,Filip Hronek 0 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|jaden schwartz|0.5|no,NYI@COL,underdog,player_points,,Jaden Schwartz,0.5,no,0.6074119134373281,0.6074119134373281,,,,,,0.88,loss,Jaden Schwartz 1 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|ivar stenberg|0.5|yes,SJS@VGK,underdog,player_points,,Ivar Stenberg,0.5,yes,0.6074119134373281,0.6074119134373281,,,,,,0.88,win,Ivar Stenberg 2 points,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|trevor zegras|0.5|yes,NYR@PHI,underdog,player_points,,Trevor Zegras,0.5,yes,0.6074119134373281,0.6074119134373281,,,,,,0.88,loss,Trevor Zegras 0 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|ryan poehling|0.5|no,VAN@ANA,underdog,player_points,,Ryan Poehling,0.5,no,0.6074119134373281,0.6074119134373281,,,,,,0.88,loss,Ryan Poehling 1 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|jaden schwartz|1.5|yes,NYI@COL,underdog,player_sog,,Jaden Schwartz,1.5,yes,0.6143936595687917,0.6143936595687917,,,,,0.5093875348215924,0.87,win,Jaden Schwartz 3 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|simon holmstrom|1.5|no,NYI@COL,underdog,player_sog,,Simon Holmstrom,1.5,no,0.6143936595687917,0.6143936595687917,,,,,0.48253261196926434,0.87,loss,Simon Holmstrom 3 sog,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|trevor zegras|1.5|yes,NYR@PHI,underdog,player_sog,,Trevor Zegras,1.5,yes,0.6143936595687917,0.6143936595687917,0.5724629887690513,pinnacle,,,0.5577588763938498,0.87,loss,Trevor Zegras 1 sog,0.5724629887690513,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|travis konecny|2.5|no,NYR@PHI,underdog,player_sog,,Travis Konecny,2.5,no,0.6143936595687917,0.6143936595687917,0.5723111177340591,pinnacle,,,0.6292143278727863,0.87,win,Travis Konecny 1 sog,0.5894793920709113,,,,2026-12-16,1.0
+kalshi|NYR@PHI|ml|PHI|nan|yes,NYR@PHI,kalshi,ml,PHI,,,yes,0.6,0.6168072289156626,0.5899895362557525,pinnacle,0.52685,0.5558446355445281,,,win,NYR 2-4 PHI,0.5983273402163952,0.595,0.59,0.6,2026-12-16,1.0
+kalshi|NYR@PHI|ml|NYR|nan|no,NYR@PHI,kalshi,ml,NYR,,,no,0.6,0.6168072289156626,0.5899895362557523,pinnacle,0.52685,0.5558446355445281,,,win,NYR 2-4 PHI,0.598327340216395,0.595,0.59,0.6,2026-12-16,1.0
+kalshi|SJS@VGK|p1_result|VGK|nan|no,SJS@VGK,kalshi,p1_result,VGK,,,no,0.6,0.6168072289156626,,,0.5882000000000001,,,,loss,1P SJS 1-2 VGK,,,,,2026-12-16,0.0
+kalshi|NYI@COL|total||5.5|yes,NYI@COL,kalshi,total,,,5.5,yes,0.6,0.6168072289156626,,,0.5743,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|nazem kadri|2.5|yes,NYI@COL,underdog,player_sog,,Nazem Kadri,2.5,yes,0.621537771889359,0.621537771889359,,,,,0.45077547223125947,0.86,loss,Nazem Kadri 2 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|matthew schaefer|0.5|yes,NYI@COL,underdog,player_points,,Matthew Schaefer,0.5,yes,0.621537771889359,0.621537771889359,,,,,,0.86,win,Matthew Schaefer 1 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|mark stone|2.5|no,SJS@VGK,underdog,player_sog,,Mark Stone,2.5,no,0.621537771889359,0.621537771889359,,,,,0.6855725512335835,0.86,win,Mark Stone 1 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|tyson foerster|0.5|no,NYR@PHI,underdog,player_points,,Tyson Foerster,0.5,no,0.621537771889359,0.621537771889359,,,,,,0.86,win,Tyson Foerster 0 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|mathew barzal|0.5|yes,NYI@COL,underdog,player_points,,Mathew Barzal,0.5,yes,0.621537771889359,0.621537771889359,,,,,,0.86,loss,Mathew Barzal 0 points,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|emil heineman|1.5|no,NYI@COL,underdog,player_sog,,Emil Heineman,1.5,no,0.621537771889359,0.621537771889359,,,,,0.5688473532858278,0.86,loss,Emil Heineman 2 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|nicolas roy|0.5|no,NYI@COL,underdog,player_points,,Nicolas Roy,0.5,no,0.621537771889359,0.621537771889359,,,,,,0.86,loss,Nicolas Roy 3 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|alexander wennberg|1.5|no,SJS@VGK,underdog,player_sog,,Alexander Wennberg,1.5,no,0.621537771889359,0.621537771889359,,,,,0.4528219104173422,0.86,win,Alexander Wennberg 0 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|alexis lafreniere|0.5|yes,NYR@PHI,underdog,player_points,,Alexis Lafrenière,0.5,yes,0.621537771889359,0.621537771889359,,,,,,0.86,win,Alexis Lafrenière 2 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|luca cagnoni|1.5|no,SJS@VGK,underdog,player_sog,,Luca Cagnoni,1.5,no,0.6288499809704103,0.6288499809704103,,,,,0.5426890138993374,0.85,win,Luca Cagnoni 1 sog,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|alexander wennberg|0.5|no,SJS@VGK,underdog,player_points,,Alexander Wennberg,0.5,no,0.6288499809704103,0.6288499809704103,,,,,,0.85,win,Alexander Wennberg 0 points,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|leo carlsson|2.5|no,VAN@ANA,underdog,player_sog,,Leo Carlsson,2.5,no,0.6288499809704103,0.6288499809704103,,,,,0.685488484237013,0.85,win,Leo Carlsson 2 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_sog|jackson lacombe|1.5|no,VAN@ANA,underdog,player_sog,,Jackson LaCombe,1.5,no,0.6288499809704103,0.6288499809704103,,,,,0.7156828029484794,0.85,win,Jackson LaCombe 0 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_points|stian solberg|0.5|no,VAN@ANA,underdog,player_points,,Stian Solberg,0.5,no,0.6363362902676771,0.6363362902676771,,,,,,0.84,loss,Stian Solberg 1 points,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_points|travis konecny|0.5|yes,NYR@PHI,underdog,player_points,,Travis Konecny,0.5,yes,0.6363362902676771,0.6363362902676771,,,,,,0.84,loss,Travis Konecny 0 points,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_points|matvei michkov|0.5|yes,NYR@PHI,underdog,player_points,,Matvei Michkov,0.5,yes,0.6363362902676771,0.6363362902676771,,,,,,0.84,win,Matvei Michkov 1 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|nazem kadri|0.5|yes,NYI@COL,underdog,player_points,,Nazem Kadri,0.5,yes,0.6363362902676771,0.6363362902676771,,,,,,0.84,loss,Nazem Kadri 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|will smith|0.5|yes,SJS@VGK,underdog,player_points,,Will Smith,0.5,yes,0.6363362902676771,0.6363362902676771,,,,,,0.84,win,Will Smith 1 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|brock nelson|2.5|no,NYI@COL,underdog,player_sog,,Brock Nelson,2.5,no,0.6363362902676771,0.6363362902676771,,,,,0.6278113133493355,0.84,win,Brock Nelson 2 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|brock nelson|0.5|yes,NYI@COL,underdog,player_points,,Brock Nelson,0.5,yes,0.6363362902676771,0.6363362902676771,,,,,,0.84,loss,Brock Nelson 0 points,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|p1_total||1.5|yes,VAN@ANA,kalshi,p1_total,,,1.5,yes,0.62,0.6365217391304347,0.6144378785074849,consensus,0.60835,,,,win,1P 1-1,0.6224081488882643,0.645,0.64,0.65,2026-12-16,1.0
+kalshi|VAN@ANA|spread|ANA|2.5|no,VAN@ANA,kalshi,spread,ANA,,2.5,no,0.62,0.6365217391304347,,,0.65395,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|cale makar|2.5|yes,NYI@COL,underdog,player_sog,,Cale Makar,2.5,yes,0.6440029925600588,0.6440029925600588,,,,,0.5268494095859241,0.83,win,Cale Makar 5 sog,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_points|bo horvat|0.5|yes,NYI@COL,underdog,player_points,,Bo Horvat,0.5,yes,0.6440029925600588,0.6440029925600588,,,,,,0.83,loss,Bo Horvat 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|shea theodore|1.5|yes,SJS@VGK,underdog,player_sog,,Shea Theodore,1.5,yes,0.6440029925600588,0.6440029925600588,,,,,0.4968903922338853,0.83,win,Shea Theodore 3 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|will cuylle|0.5|no,NYR@PHI,underdog,player_points,,Will Cuylle,0.5,no,0.6440029925600588,0.6440029925600588,,,,,,0.83,win,Will Cuylle 0 points,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_points|tristan luneau|0.5|no,VAN@ANA,underdog,player_points,,Tristan Luneau,0.5,no,0.6440029925600588,0.6440029925600588,,,,,,0.83,win,Tristan Luneau 0 points,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_points|anton wahlberg|0.5|no,VAN@ANA,underdog,player_points,,Anton Wahlberg,0.5,no,0.6440029925600588,0.6440029925600588,,,,,,0.83,win,Anton Wahlberg 0 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|matthew schaefer|2.5|yes,NYI@COL,underdog,player_sog,,Matthew Schaefer,2.5,yes,0.6440029925600588,0.6440029925600588,0.5668405336028035,pinnacle,,,0.5943206979612092,0.83,win,Matthew Schaefer 4 sog,0.5668405336028035,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|adam fox|0.5|yes,NYR@PHI,underdog,player_points,,Adam Fox,0.5,yes,0.651856687591279,0.651856687591279,,,,,,0.82,win,Adam Fox 2 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|tomas hertl|0.5|yes,SJS@VGK,underdog,player_points,,Tomas Hertl,0.5,yes,0.651856687591279,0.651856687591279,,,,,,0.82,loss,Tomas Hertl 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|will smith|2.5|no,SJS@VGK,underdog,player_sog,,Will Smith,2.5,no,0.651856687591279,0.651856687591279,,,,,0.6264306837077228,0.82,win,Will Smith 1 sog,,,,,2026-12-16,1.0
+underdog|VAN@ANA|player_points|elias pettersson|0.5|yes,VAN@ANA,underdog,player_points,,Elias Pettersson,0.5,yes,0.651856687591279,0.651856687591279,,,,,,0.82,error,Elias Pettersson is ambiguous (two skaters with this name dressed),,,,,2026-12-16,
+kalshi|NYR@PHI|p1_result|PHI|nan|no,NYR@PHI,kalshi,p1_result,PHI,,,no,0.64,0.6561538461538462,,,0.64365,,,,loss,1P NYR 0-2 PHI,,,,,2026-12-16,0.0
+kalshi|VAN@ANA|total||7.5|no,VAN@ANA,kalshi,total,,,7.5,no,0.64,0.6561538461538462,,,0.6207,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||5.5|yes,SJS@VGK,kalshi,total,,,5.5,yes,0.64,0.6561538461538462,,,0.6021,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYR@PHI|spread|PHI|1.5|no,NYR@PHI,kalshi,spread,PHI,,1.5,no,0.64,0.6561538461538462,0.6462498483769634,pinnacle,0.6710499999999999,0.6849716965772777,,,loss,NYR 2-4 PHI,0.6308779486279489,0.625,0.62,0.63,2026-12-16,0.0
+kalshi|SJS@VGK|team_total|VGK|4.5|no,SJS@VGK,kalshi,team_total,VGK,,4.5,no,0.64,0.6561538461538462,,,0.68805,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|ANA|3.5|yes,VAN@ANA,kalshi,team_total,ANA,,3.5,yes,0.64,0.6561538461538462,,,0.60325,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|tyson foerster|1.5|yes,NYR@PHI,underdog,player_sog,,Tyson Foerster,1.5,yes,0.6599043010183318,0.6599043010183318,0.6185720174166577,pinnacle,,,0.6301731919372866,0.81,loss,Tyson Foerster 0 sog,0.6093299858681849,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|liam ohgren|0.5|no,VAN@ANA,underdog,player_points,,Liam Ohgren,0.5,no,0.6599043010183318,0.6599043010183318,,,,,,0.81,loss,Liam Ohgren 1 points,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_points|brock boeser|0.5|yes,VAN@ANA,underdog,player_points,,Brock Boeser,0.5,yes,0.6599043010183318,0.6599043010183318,,,,,,0.81,loss,Brock Boeser 0 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|mason marchment|0.5|no,SJS@VGK,underdog,player_points,,Mason Marchment,0.5,no,0.6599043010183318,0.6599043010183318,,,,,,0.81,loss,Mason Marchment 1 points,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|vladimir tarasenko|1.5|yes,NYR@PHI,underdog,player_sog,,Vladimir Tarasenko,1.5,yes,0.6599043010183318,0.6599043010183318,,,,,0.5535106905958422,0.81,win,Vladimir Tarasenko 2 sog,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|ivan barbashev|1.5|yes,SJS@VGK,underdog,player_sog,,Ivan Barbashev,1.5,yes,0.6599043010183318,0.6599043010183318,,,,,0.4510114734446332,0.81,loss,Ivan Barbashev 0 sog,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|sam malinski|1.5|yes,NYI@COL,underdog,player_sog,,Sam Malinski,1.5,yes,0.6681531047810609,0.6681531047810609,,,,,0.5133029922663002,0.8,win,Sam Malinski 4 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|denver barkey|0.5|no,NYR@PHI,underdog,player_points,,Denver Barkey,0.5,no,0.6681531047810609,0.6681531047810609,,,,,,0.8,loss,Denver Barkey 2 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|jack eichel|2.5|yes,SJS@VGK,underdog,player_sog,,Jack Eichel,2.5,yes,0.6681531047810609,0.6681531047810609,,,,,0.5477969832278647,0.8,win,Jack Eichel 3 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|matvei michkov|2.5|no,NYR@PHI,underdog,player_sog,,Matvei Michkov,2.5,no,0.6681531047810609,0.6681531047810609,0.620083189968947,pinnacle,,,0.7543006609494493,0.8,win,Matvei Michkov 2 sog,0.6185580069434125,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|j t miller|0.5|yes,NYR@PHI,underdog,player_points,,J.T. Miller,0.5,yes,0.6681531047810609,0.6681531047810609,,,,,,0.8,win,J.T. Miller 1 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|victor olofsson|2.5|no,SJS@VGK,underdog,player_sog,,Victor Olofsson,2.5,no,0.6681531047810609,0.6681531047810609,,,,,0.6250561770212607,0.8,void,Victor Olofsson did not dress,,,,,2026-12-16,
+kalshi|SJS@VGK|spread|VGK|2.5|no,SJS@VGK,kalshi,spread,VGK,,2.5,no,0.66,0.6757615894039736,,,0.70555,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYI@COL|spread|COL|2.5|no,NYI@COL,kalshi,spread,COL,,2.5,no,0.66,0.6757615894039736,,,0.73885,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|will cuylle|2.5|no,NYR@PHI,underdog,player_sog,,Will Cuylle,2.5,no,0.6766107390187959,0.6766107390187959,,,,,0.6200113856200988,0.79,win,Will Cuylle 2 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|mika zibanejad|0.5|yes,NYR@PHI,underdog,player_points,,Mika Zibanejad,0.5,yes,0.6766107390187959,0.6766107390187959,,,,,,0.79,win,Mika Zibanejad 1 points,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_sog|tomas hertl|2.5|no,SJS@VGK,underdog,player_sog,,Tomas Hertl,2.5,no,0.6766107390187959,0.6766107390187959,,,,,0.5994183980932529,0.79,win,Tomas Hertl 0 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|mika zibanejad|2.5|no,NYR@PHI,underdog,player_sog,,Mika Zibanejad,2.5,no,0.6766107390187959,0.6766107390187959,,,,,0.6767069532099583,0.79,loss,Mika Zibanejad 4 sog,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_sog|alexis lafreniere|2.5|no,NYR@PHI,underdog,player_sog,,Alexis Lafrenière,2.5,no,0.6766107390187959,0.6766107390187959,,,,,,0.79,loss,Alexis Lafrenière 5 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|mikael granlund|1.5|yes,VAN@ANA,underdog,player_sog,,Mikael Granlund,1.5,yes,0.6766107390187959,0.6766107390187959,0.5794932447660655,consensus,,,0.602204789862361,0.79,loss,Mikael Granlund 0 sog,0.5643478932442502,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|artturi lehkonen|2.5|no,NYI@COL,underdog,player_sog,,Artturi Lehkonen,2.5,no,0.6766107390187959,0.6766107390187959,,,,,0.5774112384864748,0.79,loss,Artturi Lehkonen 8 sog,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_sog|william karlsson|2.5|no,SJS@VGK,underdog,player_sog,,William Karlsson,2.5,no,0.6766107390187959,0.6766107390187959,,,,,0.6460059553766574,0.79,win,William Karlsson 1 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_sog|j t miller|2.5|no,NYR@PHI,underdog,player_sog,,J.T. Miller,2.5,no,0.6766107390187959,0.6766107390187959,,,,,0.675171712544416,0.79,loss,J.T. Miller 3 sog,,,,,2026-12-16,0.0
+underdog|VAN@ANA|player_sog|brock boeser|1.5|yes,VAN@ANA,underdog,player_sog,,Brock Boeser,1.5,yes,0.685285235672883,0.685285235672883,0.582147683479365,consensus,,,0.5499294138915082,0.78,loss,Brock Boeser 0 sog,0.5859350451363783,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|kiefer sherwood|0.5|no,SJS@VGK,underdog,player_points,,Kiefer Sherwood,0.5,no,0.685285235672883,0.685285235672883,,,,,,0.78,loss,Kiefer Sherwood 1 points,,,,,2026-12-16,0.0
+underdog|SJS@VGK|player_points|michael misa|0.5|no,SJS@VGK,underdog,player_points,,Michael Misa,0.5,no,0.685285235672883,0.685285235672883,,,,,,0.78,win,Michael Misa 0 points,,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|t j hughes|1.5|yes,NYI@COL,underdog,player_sog,,T.J. Hughes,1.5,yes,0.685285235672883,0.685285235672883,,,,,0.6213883060785936,0.78,win,T.J. Hughes 3 sog,,,,,2026-12-16,1.0
+underdog|NYR@PHI|player_points|noah cates|0.5|no,NYR@PHI,underdog,player_points,,Noah Cates,0.5,no,0.685285235672883,0.685285235672883,,,,,,0.78,loss,Noah Cates 1 points,,,,,2026-12-16,0.0
+underdog|NYR@PHI|player_points|tye kartye|0.5|no,NYR@PHI,underdog,player_points,,Tye Kartye,0.5,no,0.685285235672883,0.685285235672883,,,,,,0.78,win,Tye Kartye 0 points,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|p1_result|TIE|nan|no,NYR@PHI,kalshi,p1_result,TIE,,,no,0.67,0.685503355704698,,,0.67665,,,,win,1P NYR 0-2 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|COL|4.5|no,NYI@COL,kalshi,team_total,COL,,4.5,no,0.67,0.685503355704698,,,0.72965,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_sog|mathew barzal|1.5|yes,NYI@COL,underdog,player_sog,,Mathew Barzal,1.5,yes,0.694185043928375,0.694185043928375,0.6352453561692105,pinnacle,,,0.6579043253449014,0.77,win,Mathew Barzal 2 sog,0.6121610306085006,,,,2026-12-16,1.0
+underdog|NYI@COL|player_sog|gabriel landeskog|2.5|no,NYI@COL,underdog,player_sog,,Gabriel Landeskog,2.5,no,0.694185043928375,0.694185043928375,,,,,0.7679811299330992,0.77,win,Gabriel Landeskog 2 sog,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|p1_total||2.5|no,VAN@ANA,kalshi,p1_total,,,2.5,no,0.68,0.6952380952380953,,,0.6657500000000001,,,,win,1P 1-1,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||7.5|no,SJS@VGK,kalshi,total,,,7.5,no,0.68,0.6952380952380953,,,0.70665,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYI@COL|p1_result|TIE|nan|no,NYI@COL,kalshi,p1_result,TIE,,,no,0.68,0.6952380952380953,,,0.68075,,,,loss,1P NYI 1-1 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|PHI|2.5|yes,NYR@PHI,kalshi,team_total,PHI,,2.5,yes,0.68,0.6952380952380953,,,0.63655,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+underdog|SJS@VGK|player_points|tyler toffoli|0.5|no,SJS@VGK,underdog,player_points,,Tyler Toffoli,0.5,no,0.7033190576642747,0.7033190576642747,,,,,,0.76,loss,Tyler Toffoli 1 points,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|team_total|NYR|3.5|no,NYR@PHI,kalshi,team_total,NYR,,3.5,no,0.69,0.705,,,0.6085,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||5.5|yes,VAN@ANA,kalshi,total,,,5.5,yes,0.69,0.705,,,0.6862,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|ml|SJS|nan|no,SJS@VGK,kalshi,ml,SJS,,,no,0.69,0.705,0.6812343812704722,pinnacle,0.6337999999999999,0.6496256441622166,,,loss,SJS 4-3 VGK (SO),0.6858583422285709,0.675,0.67,0.68,2026-12-16,0.0
+kalshi|SJS@VGK|p1_result|TIE|nan|no,SJS@VGK,kalshi,p1_result,TIE,,,no,0.69,0.705,,,0.685,,,,win,1P SJS 1-2 VGK,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|ml|VGK|nan|yes,SJS@VGK,kalshi,ml,VGK,,,yes,0.69,0.705,0.6812343812704722,pinnacle,0.6338,0.6496256441622166,,,loss,SJS 4-3 VGK (SO),0.6858583422285712,0.675,0.67,0.68,2026-12-16,0.0
+kalshi|NYI@COL|ml|NYI|nan|no,NYI@COL,kalshi,ml,NYI,,,no,0.7,0.7147183098591549,0.7088678636318642,pinnacle,0.59755,0.6478202842011952,,,win,NYI 3-5 COL,0.703109381837171,0.705,0.7,0.71,2026-12-16,1.0
+kalshi|NYI@COL|ml|COL|nan|yes,NYI@COL,kalshi,ml,COL,,,yes,0.7,0.7147183098591549,0.7088678636318644,pinnacle,0.59755,0.6478202842011953,,,win,NYI 3-5 COL,0.7031093818371711,0.705,0.7,0.71,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|VAN|3.5|no,VAN@ANA,kalshi,team_total,VAN,,3.5,no,0.7,0.7147183098591549,,,0.6493,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|SJS|3.5|no,SJS@VGK,kalshi,team_total,SJS,,3.5,no,0.7,0.7147183098591549,,,0.6747000000000001,,,,loss,SJS 4-3 VGK (SO),,,,,2026-12-16,0.0
+kalshi|VAN@ANA|p1_result|TIE|nan|no,VAN@ANA,kalshi,p1_result,TIE,,,no,0.7,0.7147183098591549,,,0.7035,,,,loss,1P VAN 1-1 ANA,,,,,2026-12-16,0.0
+kalshi|SJS@VGK|p1_total||2.5|no,SJS@VGK,kalshi,p1_total,,,2.5,no,0.71,0.7244285714285714,,,0.7071000000000001,,,,loss,1P 1-2,,,,,2026-12-16,0.0
+underdog|NYI@COL|player_points|martin necas|0.5|yes,NYI@COL,underdog,player_points,,Martin Necas,0.5,yes,0.7322225805819846,0.7322225805819846,,,,,,0.73,win,Martin Necas 2 points,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|ml|ANA|nan|yes,VAN@ANA,kalshi,ml,ANA,,,yes,0.72,0.7341304347826086,0.7088678636318644,pinnacle,0.67005,0.6799756918780151,,,win,VAN 2-4 ANA,0.6764751781269677,0.685,0.68,0.69,2026-12-16,1.0
+kalshi|NYI@COL|team_total|NYI|3.5|no,NYI@COL,kalshi,team_total,NYI,,3.5,no,0.72,0.7341304347826086,,,0.6685,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|ml|VAN|nan|no,VAN@ANA,kalshi,ml,VAN,,,no,0.72,0.7341304347826086,0.7088678636318642,pinnacle,0.67005,0.679975691878015,,,win,VAN 2-4 ANA,0.6764751781269673,0.675,0.67,0.68,2026-12-16,1.0
+underdog|NYI@COL|player_points|emil heineman|0.5|no,NYI@COL,underdog,player_points,,Emil Heineman,0.5,no,0.7423923386456233,0.7423923386456233,,,,,,0.72,win,Emil Heineman 0 points,,,,,2026-12-16,1.0
+kalshi|NYI@COL|total||7.5|no,NYI@COL,kalshi,total,,,7.5,no,0.73,0.7438235294117647,,,0.7334499999999999,,,,loss,NYI 3-5 COL,,,,,2026-12-16,0.0
+kalshi|NYR@PHI|p1_result|NYR|nan|no,NYR@PHI,kalshi,p1_result,NYR,,,no,0.73,0.7438235294117647,,,0.6797,,,,win,1P NYR 0-2 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|NYI|1.5|yes,NYI@COL,kalshi,team_total,NYI,,1.5,yes,0.73,0.7438235294117647,,,0.76195,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|team_total|PHI|4.5|no,NYR@PHI,kalshi,team_total,PHI,,4.5,no,0.74,0.7534814814814814,,,0.76215,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|p1_total||2.5|no,NYI@COL,kalshi,p1_total,,,2.5,no,0.74,0.7534814814814814,,,0.72275,,,,win,1P 1-1,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||8.5|no,VAN@ANA,kalshi,total,,,8.5,no,0.74,0.7534814814814814,,,0.71705,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|p1_total||2.5|no,NYR@PHI,kalshi,p1_total,,,2.5,no,0.75,0.7631578947368421,,,0.7192000000000001,,,,win,1P 0-2,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|spread|PHI|2.5|no,NYR@PHI,kalshi,spread,PHI,,2.5,no,0.75,0.7631578947368421,,,0.79145,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||7.5|no,NYR@PHI,kalshi,total,,,7.5,no,0.75,0.7631578947368421,,,0.72465,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|COL|2.5|yes,NYI@COL,kalshi,team_total,COL,,2.5,yes,0.75,0.7631578947368421,,,0.68325,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|p1_result|SJS|nan|no,SJS@VGK,kalshi,p1_result,SJS,,,no,0.75,0.7631578947368421,,,0.7268,,,,win,1P SJS 1-2 VGK,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|VAN|1.5|yes,VAN@ANA,kalshi,team_total,VAN,,1.5,yes,0.76,0.7728244274809161,,,0.7701,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|SJS|1.5|yes,SJS@VGK,kalshi,team_total,SJS,,1.5,yes,0.76,0.7728244274809161,,,0.75635,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|VAN@ANA|p1_result|VAN|nan|no,VAN@ANA,kalshi,p1_result,VAN,,,no,0.76,0.7728244274809161,,,0.7384999999999999,,,,win,1P VAN 1-1 ANA,,,,,2026-12-16,1.0
+kalshi|NYI@COL|p1_result|NYI|nan|no,NYI@COL,kalshi,p1_result,NYI,,,no,0.76,0.7728244274809161,,,0.7034,,,,win,1P NYI 1-1 COL,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|ANA|5.5|no,VAN@ANA,kalshi,team_total,ANA,,5.5,no,0.77,0.7824031007751938,,,0.77585,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|team_total|NYR|1.5|yes,NYR@PHI,kalshi,team_total,NYR,,1.5,yes,0.77,0.7824031007751938,,,0.80405,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|VGK|2.5|yes,SJS@VGK,kalshi,team_total,VGK,,2.5,yes,0.77,0.7824031007751938,,,0.7186,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||8.5|no,SJS@VGK,kalshi,total,,,8.5,no,0.78,0.7920312500000001,,,0.7873,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYR@PHI|spread|NYR|1.5|no,NYR@PHI,kalshi,spread,NYR,,1.5,no,0.79,0.8016666666666667,,,0.7122999999999999,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||4.5|yes,NYR@PHI,kalshi,total,,,4.5,yes,0.8,0.8112,,,0.7917,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|total||4.5|yes,NYI@COL,kalshi,total,,,4.5,yes,0.81,0.8208130081300814,,,0.7841,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|VGK|5.5|no,SJS@VGK,kalshi,team_total,VGK,,5.5,no,0.82,0.8304132231404958,,,0.84285,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYI@COL|total||8.5|no,NYI@COL,kalshi,total,,,8.5,no,0.82,0.8304132231404958,,,0.8099000000000001,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||8.5|no,NYR@PHI,kalshi,total,,,8.5,no,0.83,0.8399166666666666,,,0.8042,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|spread|SJS|1.5|no,SJS@VGK,kalshi,spread,SJS,,1.5,no,0.84,0.8494117647058823,,,0.79355,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYR@PHI|p1_total||0.5|yes,NYR@PHI,kalshi,p1_total,,,0.5,yes,0.84,0.8494117647058823,,,0.84455,,,,win,1P 0-2,,,,,2026-12-16,1.0
+kalshi|NYI@COL|p1_total||0.5|yes,NYI@COL,kalshi,p1_total,,,0.5,yes,0.84,0.8494117647058823,,,0.8372,,,,win,1P 1-1,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||4.5|yes,SJS@VGK,kalshi,total,,,4.5,yes,0.84,0.8494117647058823,,,0.80615,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYR@PHI|team_total|NYR|4.5|no,NYR@PHI,kalshi,team_total,NYR,,4.5,no,0.85,0.8589743589743589,,,0.7918499999999999,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|ANA|2.5|yes,VAN@ANA,kalshi,team_total,ANA,,2.5,yes,0.85,0.8589743589743589,,,0.7865,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|NYI@COL|spread|NYI|1.5|no,NYI@COL,kalshi,spread,NYI,,1.5,no,0.85,0.8589743589743589,,,0.7689,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|COL|5.5|no,NYI@COL,kalshi,team_total,COL,,5.5,no,0.85,0.8589743589743589,,,0.8693500000000001,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|p1_total||0.5|yes,SJS@VGK,kalshi,p1_total,,,0.5,yes,0.85,0.8589743589743589,,,0.8461,,,,win,1P 1-2,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|team_total|PHI|1.5|yes,NYR@PHI,kalshi,team_total,PHI,,1.5,yes,0.86,0.868448275862069,,,0.82865,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|SJS|4.5|no,SJS@VGK,kalshi,team_total,SJS,,4.5,no,0.86,0.868448275862069,,,0.8384,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|VAN|4.5|no,VAN@ANA,kalshi,team_total,VAN,,4.5,no,0.86,0.868448275862069,,,0.813,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||9.5|no,VAN@ANA,kalshi,total,,,9.5,no,0.87,0.8779824561403509,,,0.8485,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||4.5|yes,VAN@ANA,kalshi,total,,,4.5,yes,0.87,0.8779824561403509,,,0.8573,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|spread|VAN|1.5|no,VAN@ANA,kalshi,spread,VAN,,1.5,no,0.87,0.8779824561403509,,,0.8174,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|spread|NYR|2.5|no,NYR@PHI,kalshi,spread,NYR,,2.5,no,0.87,0.8779824561403509,,,0.82625,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|p1_total||0.5|yes,VAN@ANA,kalshi,p1_total,,,0.5,yes,0.87,0.8779824561403509,,,0.8741,,,,win,1P 1-1,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||3.5|yes,NYR@PHI,kalshi,total,,,3.5,yes,0.88,0.8874336283185841,,,0.8733,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|NYI|4.5|no,NYI@COL,kalshi,team_total,NYI,,4.5,no,0.88,0.8874336283185841,,,0.8324,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|team_total|PHI|5.5|no,NYR@PHI,kalshi,team_total,PHI,,5.5,no,0.89,0.896875,,,0.8935,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|total||3.5|yes,NYI@COL,kalshi,total,,,3.5,yes,0.89,0.896875,,,0.8667,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||9.5|no,SJS@VGK,kalshi,total,,,9.5,no,0.9,0.9063063063063064,,,0.8982,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|COL|1.5|yes,NYI@COL,kalshi,team_total,COL,,1.5,yes,0.9,0.9063063063063064,,,0.8536,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|spread|SJS|2.5|no,SJS@VGK,kalshi,spread,SJS,,2.5,no,0.91,0.9157798165137615,,,0.8838,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|VGK|1.5|yes,SJS@VGK,kalshi,team_total,VGK,,1.5,yes,0.91,0.9157798165137615,,,0.87765,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||3.5|yes,SJS@VGK,kalshi,total,,,3.5,yes,0.91,0.9157798165137615,,,0.88345,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYI@COL|spread|NYI|2.5|no,NYI@COL,kalshi,spread,NYI,,2.5,no,0.91,0.9157798165137615,,,0.86515,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|spread|VAN|2.5|no,VAN@ANA,kalshi,spread,VAN,,2.5,no,0.92,0.9251851851851852,,,0.89595,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|NYI@COL|total||9.5|no,NYI@COL,kalshi,total,,,9.5,no,0.92,0.9251851851851852,,,0.90835,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||9.5|no,NYR@PHI,kalshi,total,,,9.5,no,0.93,0.9345794392523366,,,0.9095,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|ANA|1.5|yes,VAN@ANA,kalshi,team_total,ANA,,1.5,yes,0.93,0.9345794392523366,,,0.91405,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||3.5|yes,VAN@ANA,kalshi,total,,,3.5,yes,0.93,0.9345794392523366,,,0.9179,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|VAN@ANA|team_total|VAN|5.5|no,VAN@ANA,kalshi,team_total,VAN,,5.5,no,0.94,0.9439622641509433,,,0.91955,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|team_total|NYR|5.5|no,NYR@PHI,kalshi,team_total,NYR,,5.5,no,0.95,0.9533333333333333,,,0.91015,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|team_total|NYI|5.5|no,NYI@COL,kalshi,team_total,NYI,,5.5,no,0.96,0.9626923076923076,,,0.93065,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|team_total|SJS|5.5|no,SJS@VGK,kalshi,team_total,SJS,,5.5,no,0.96,0.9626923076923076,,,0.9329,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||2.5|yes,NYR@PHI,kalshi,total,,,2.5,yes,0.97,0.9720388349514563,,,0.9694,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|NYI@COL|total||2.5|yes,NYI@COL,kalshi,total,,,2.5,yes,0.98,0.9813725490196078,,,0.97135,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYI@COL|total||1.5|yes,NYI@COL,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.99025,,,,win,NYI 3-5 COL,,,,,2026-12-16,1.0
+kalshi|NYR@PHI|total||1.5|yes,NYR@PHI,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.98885,,,,win,NYR 2-4 PHI,,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||1.5|yes,SJS@VGK,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.9905,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|SJS@VGK|total||2.5|yes,SJS@VGK,kalshi,total,,,2.5,yes,0.99,0.9906930693069307,,,0.9731,,,,win,SJS 4-3 VGK (SO),,,,,2026-12-16,1.0
+kalshi|VAN@ANA|total||2.5|yes,VAN@ANA,kalshi,total,,,2.5,yes,0.99,0.9906930693069307,,,0.9826,,,,win,VAN 2-4 ANA,,,,,2026-12-16,1.0
