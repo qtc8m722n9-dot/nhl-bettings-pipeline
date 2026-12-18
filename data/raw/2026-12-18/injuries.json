@@ -81,6 +81,14 @@
  },
  {
   "team_name": "Calgary Flames",
+  "player": "Zayne Parekh",
+  "position": "D",
+  "status": "Out",
+  "detail": "Parekh will not be in the lineup versus the Panthers on Saturday due to an upper-body injury, Flames TV host Brendan Parker reports.",
+  "date": "2026-12-18T20:15Z"
+ },
+ {
+  "team_name": "Calgary Flames",
   "player": "Brennan Othmann",
   "position": "LW",
   "status": "Injured Reserve",
@@ -694,14 +702,6 @@
   "status": "Injured Reserve",
   "detail": "ir-nr",
   "date": "2026-09-29T17:03Z"
- },
- {
-  "team_name": "Vegas Golden Knights",
-  "player": "Victor Olofsson",
-  "position": "LW",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-17T14:12Z"
  },
  {
   "team_name": "Vegas Golden Knights",
