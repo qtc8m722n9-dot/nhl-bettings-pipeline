@@ -1,0 +1,47 @@
+{
+ "snapshot_et": "2026-12-18T14:55:34-05:00",
+ "mode": "full",
+ "standings": "ok",
+ "odds_main": "ok",
+ "games_today": 8,
+ "event_13b9f369bd9bb3474c7e82785b930ab7": "ok",
+ "event_1c55164f2393b8fafa0c786b7a6065c6": "ok",
+ "event_19b2372529b3641ca0262710d1c9c7e0": "ok",
+ "event_2e9eff2d6cc2822eb69babaccee844b7": "ok",
+ "event_b289a84fdbc16580d286c13f654abbbe": "ok",
+ "event_0560a52a2b43f4c42160cde3fcf278ab": "ok",
+ "event_2f982585216f41d72d1cdb65bc842f25": "ok",
+ "event_231cef77d1401706afff447bf9c025f5": "ok",
+ "odds_api_usage": {
+  "x-requests-remaining": "46594",
+  "x-requests-used": "53406",
+  "x-requests-last": "8"
+ },
+ "odds_rows": 11129,
+ "books_seen": [
+  "betmgm",
+  "betrivers",
+  "draftkings",
+  "espnbet",
+  "fanduel",
+  "kalshi",
+  "pinnacle",
+  "prizepicks",
+  "underdog",
+  "williamhill_us"
+ ],
+ "markets_seen": [
+  "h2h",
+  "h2h_p1",
+  "player_goal_scorer_anytime",
+  "player_points",
+  "player_points_alternate",
+  "player_shots_on_goal",
+  "player_shots_on_goal_alternate",
+  "player_total_saves",
+  "spreads",
+  "totals",
+  "totals_p1"
+ ],
+ "kalshi_markets": 2121
+}

@@ -101,14 +101,14 @@
   "side": "home",
   "team_name": "Vegas Golden Knights",
   "goalie": "Carter Hart",
-  "status": "Unconfirmed",
-  "updated": "2026-12-18"
+  "status": "Likely",
+  "updated": "2026-12-18T19:51:56.563Z"
  },
  {
   "side": "away",
   "team_name": "New York Islanders",
   "goalie": "Ilya Sorokin",
-  "status": "Likely",
-  "updated": "2026-12-18T18:54:22.297Z"
+  "status": "Confirmed",
+  "updated": "2026-12-18T19:26:45.554Z"
  }
 ]
