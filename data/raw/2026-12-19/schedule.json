@@ -2,7 +2,7 @@
  {
   "game_id": 2026020567,
   "start_utc": "2026-12-19T17:00:00Z",
-  "game_state": "LIVE",
+  "game_state": "OFF",
   "home": "NJD",
   "away": "BOS",
   "home_name": "New Jersey Devils",
@@ -24,7 +24,7 @@
  {
   "game_id": 2026020569,
   "start_utc": "2026-12-19T20:30:00Z",
-  "game_state": "FUT",
+  "game_state": "PRE",
   "home": "EDM",
   "away": "UTA",
   "home_name": "Edmonton Oilers",

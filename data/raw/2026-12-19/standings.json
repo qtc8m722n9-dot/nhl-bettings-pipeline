@@ -14,6 +14,20 @@
   "l10_otl": 0
  },
  {
+  "team": "NJD",
+  "name": "New Jersey Devils",
+  "gp": 36,
+  "w": 27,
+  "l": 9,
+  "otl": 0,
+  "pts": 54,
+  "gf": 148,
+  "ga": 100,
+  "l10_w": 9,
+  "l10_l": 1,
+  "l10_otl": 0
+ },
+ {
   "team": "MIN",
   "name": "Minnesota Wild",
   "gp": 37,
@@ -39,20 +53,6 @@
   "ga": 101,
   "l10_w": 8,
   "l10_l": 2,
-  "l10_otl": 0
- },
- {
-  "team": "NJD",
-  "name": "New Jersey Devils",
-  "gp": 35,
-  "w": 26,
-  "l": 9,
-  "otl": 0,
-  "pts": 52,
-  "gf": 143,
-  "ga": 98,
-  "l10_w": 9,
-  "l10_l": 1,
   "l10_otl": 0
  },
  {
@@ -198,13 +198,13 @@
  {
   "team": "BOS",
   "name": "Boston Bruins",
-  "gp": 34,
+  "gp": 35,
   "w": 19,
-  "l": 14,
+  "l": 15,
   "otl": 1,
   "pts": 39,
-  "gf": 118,
-  "ga": 105,
+  "gf": 120,
+  "ga": 110,
   "l10_w": 4,
   "l10_l": 6,
   "l10_otl": 0
