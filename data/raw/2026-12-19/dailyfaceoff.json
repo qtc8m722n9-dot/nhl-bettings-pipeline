@@ -1,0 +1,128 @@
+[
+ {
+  "side": "home",
+  "team_name": "New Jersey Devils",
+  "goalie": "Jake Allen",
+  "status": "Confirmed",
+  "updated": "2026-12-19T15:01:58.142Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Boston Bruins",
+  "goalie": "Michael DiPietro",
+  "status": "Confirmed",
+  "updated": "2026-12-18T17:26:57.206Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Florida Panthers",
+  "goalie": "Jacob Markstrom",
+  "status": "Confirmed",
+  "updated": "2026-12-19T15:35:57.629Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Calgary Flames",
+  "goalie": "Devin Cooley",
+  "status": "Confirmed",
+  "updated": "2026-12-19T17:31:36.230Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Edmonton Oilers",
+  "goalie": "Tristan Jarry",
+  "status": "Confirmed",
+  "updated": "2026-12-18T18:27:26.592Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Utah Mammoth",
+  "goalie": "Karel Vejmelka",
+  "status": "Unconfirmed",
+  "updated": "2026-12-19"
+ },
+ {
+  "side": "home",
+  "team_name": "Washington Capitals",
+  "goalie": "Logan Thompson",
+  "status": "Confirmed",
+  "updated": "2026-12-19T16:05:03.234Z"
+ },
+ {
+  "side": "away",
+  "team_name": "St Louis Blues",
+  "goalie": "Joel Hofer",
+  "status": "Unconfirmed",
+  "updated": "2026-12-19"
+ },
+ {
+  "side": "home",
+  "team_name": "Columbus Blue Jackets",
+  "goalie": "Jet Greaves",
+  "status": "Confirmed",
+  "updated": "2026-12-19T16:14:49.107Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Los Angeles Kings",
+  "goalie": "Anton Forsberg",
+  "status": "Confirmed",
+  "updated": "2026-12-19T17:30:55.761Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Minnesota Wild",
+  "goalie": "Jesper Wallstedt",
+  "status": "Confirmed",
+  "updated": "2026-12-17T17:47:13.821Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Montreal Canadiens",
+  "goalie": "Jacob Fowler",
+  "status": "Confirmed",
+  "updated": "2026-12-19T17:44:07.421Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Winnipeg Jets",
+  "goalie": "Stuart Skinner",
+  "status": "Confirmed",
+  "updated": "2026-12-19T18:28:01.349Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Dallas Stars",
+  "goalie": "Jake Oettinger",
+  "status": "Confirmed",
+  "updated": "2026-12-19T17:15:37.292Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Toronto Maple Leafs",
+  "goalie": "Anthony Stolarz",
+  "status": "Likely",
+  "updated": "2026-12-19T15:27:53.418Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Tampa Bay Lightning",
+  "goalie": "Dennis Hildeby",
+  "status": "Confirmed",
+  "updated": "2026-12-19T16:49:50.820Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Vancouver Canucks",
+  "goalie": "Leevi Merilainen",
+  "status": "Likely",
+  "updated": "2026-12-19T17:42:56.054Z"
+ },
+ {
+  "side": "away",
+  "team_name": "San Jose Sharks",
+  "goalie": "Yaroslav Askarov",
+  "status": "Confirmed",
+  "updated": "2026-12-19T19:00:12.318Z"
+ }
+]
