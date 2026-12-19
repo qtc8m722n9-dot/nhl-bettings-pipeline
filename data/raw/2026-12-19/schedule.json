@@ -1,0 +1,101 @@
+[
+ {
+  "game_id": 2026020567,
+  "start_utc": "2026-12-19T17:00:00Z",
+  "game_state": "LIVE",
+  "home": "NJD",
+  "away": "BOS",
+  "home_name": "New Jersey Devils",
+  "away_name": "Boston Bruins",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020568,
+  "start_utc": "2026-12-19T18:00:00Z",
+  "game_state": "LIVE",
+  "home": "FLA",
+  "away": "CGY",
+  "home_name": "Florida Panthers",
+  "away_name": "Calgary Flames",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020569,
+  "start_utc": "2026-12-19T20:30:00Z",
+  "game_state": "FUT",
+  "home": "EDM",
+  "away": "UTA",
+  "home_name": "Edmonton Oilers",
+  "away_name": "Utah Mammoth",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020570,
+  "start_utc": "2026-12-20T00:00:00Z",
+  "game_state": "FUT",
+  "home": "TOR",
+  "away": "TBL",
+  "home_name": "Toronto Maple Leafs",
+  "away_name": "Tampa Bay Lightning",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020571,
+  "start_utc": "2026-12-20T00:00:00Z",
+  "game_state": "FUT",
+  "home": "WSH",
+  "away": "STL",
+  "home_name": "Washington Capitals",
+  "away_name": "St. Louis Blues",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020572,
+  "start_utc": "2026-12-20T00:00:00Z",
+  "game_state": "FUT",
+  "home": "CBJ",
+  "away": "LAK",
+  "home_name": "Columbus Blue Jackets",
+  "away_name": "Los Angeles Kings",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020573,
+  "start_utc": "2026-12-20T00:00:00Z",
+  "game_state": "FUT",
+  "home": "MIN",
+  "away": "MTL",
+  "home_name": "Minnesota Wild",
+  "away_name": "Montr\u00e9al Canadiens",
+  "home_b2b": true,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020574,
+  "start_utc": "2026-12-20T00:00:00Z",
+  "game_state": "FUT",
+  "home": "WPG",
+  "away": "DAL",
+  "home_name": "Winnipeg Jets",
+  "away_name": "Dallas Stars",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020575,
+  "start_utc": "2026-12-20T03:00:00Z",
+  "game_state": "FUT",
+  "home": "VAN",
+  "away": "SJS",
+  "home_name": "Vancouver Canucks",
+  "away_name": "San Jose Sharks",
+  "home_b2b": false,
+  "away_b2b": false
+ }
+]
