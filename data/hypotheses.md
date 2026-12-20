@@ -9,6 +9,6 @@ Home side vs fair price when only the away team played yesterday. Interim look 2
 | Group | Games | Home win | Fair | Edge, pts | 95% CI | Close move, pts (n) | Kalshi ROI (n) |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | Only away on b2b (H1) | 34 | 64.7% | 60.7% | +4.0 | -11.1 to +18.8 | +0.3 (32) | +2.4% (34) |
-| Neither on b2b (control) | 216 | 47.2% | 53.6% | -6.4 | -12.9 to +0.0 | -0.2 (214) | -15.3% (216) |
+| Neither on b2b (control) | 222 | 47.3% | 53.4% | -6.1 | -12.6 to +0.5 | -0.2 (220) | -14.8% (222) |
 
-Games with a fair moneyline since 2026-11-05: 279; dates 2026-11-05 – 2026-12-18.
+Games with a fair moneyline since 2026-11-05: 286; dates 2026-11-05 – 2026-12-19.
