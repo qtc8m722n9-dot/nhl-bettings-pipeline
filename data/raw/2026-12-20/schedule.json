@@ -1,0 +1,101 @@
+[
+ {
+  "game_id": 2026020577,
+  "start_utc": "2026-12-20T13:00:00Z",
+  "game_state": "OFF",
+  "home": "CHI",
+  "away": "OTT",
+  "home_name": "Chicago Blackhawks",
+  "away_name": "Ottawa Senators",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020576,
+  "start_utc": "2026-12-20T18:00:00Z",
+  "game_state": "LIVE",
+  "home": "BOS",
+  "away": "PHI",
+  "home_name": "Boston Bruins",
+  "away_name": "Philadelphia Flyers",
+  "home_b2b": true,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020578,
+  "start_utc": "2026-12-20T22:00:00Z",
+  "game_state": "FUT",
+  "home": "DET",
+  "away": "TBL",
+  "home_name": "Detroit Red Wings",
+  "away_name": "Tampa Bay Lightning",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020580,
+  "start_utc": "2026-12-20T22:00:00Z",
+  "game_state": "FUT",
+  "home": "WPG",
+  "away": "DAL",
+  "home_name": "Winnipeg Jets",
+  "away_name": "Dallas Stars",
+  "home_b2b": true,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020579,
+  "start_utc": "2026-12-20T23:00:00Z",
+  "game_state": "FUT",
+  "home": "BUF",
+  "away": "LAK",
+  "home_name": "Buffalo Sabres",
+  "away_name": "Los Angeles Kings",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020581,
+  "start_utc": "2026-12-21T00:00:00Z",
+  "game_state": "FUT",
+  "home": "NJD",
+  "away": "NSH",
+  "home_name": "New Jersey Devils",
+  "away_name": "Nashville Predators",
+  "home_b2b": true,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020582,
+  "start_utc": "2026-12-21T00:00:00Z",
+  "game_state": "FUT",
+  "home": "NYI",
+  "away": "NYR",
+  "home_name": "New York Islanders",
+  "away_name": "New York Rangers",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020583,
+  "start_utc": "2026-12-21T00:00:00Z",
+  "game_state": "FUT",
+  "home": "EDM",
+  "away": "ANA",
+  "home_name": "Edmonton Oilers",
+  "away_name": "Anaheim Ducks",
+  "home_b2b": true,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020584,
+  "start_utc": "2026-12-21T01:00:00Z",
+  "game_state": "FUT",
+  "home": "COL",
+  "away": "SEA",
+  "home_name": "Colorado Avalanche",
+  "away_name": "Seattle Kraken",
+  "home_b2b": false,
+  "away_b2b": false
+ }
+]

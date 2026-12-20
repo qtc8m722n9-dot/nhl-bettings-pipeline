@@ -1,0 +1,128 @@
+[
+ {
+  "side": "home",
+  "team_name": "Chicago Blackhawks",
+  "goalie": "Drew Commesso",
+  "status": "Confirmed",
+  "updated": "2026-12-20T12:08:32.533Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Ottawa Senators",
+  "goalie": "Linus Ullmark",
+  "status": "Confirmed",
+  "updated": "2026-12-20T12:09:50.009Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Boston Bruins",
+  "goalie": "Jeremy Swayman",
+  "status": "Confirmed",
+  "updated": "2026-12-20T16:52:02.472Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Philadelphia Flyers",
+  "goalie": "Aleksei Kolosov",
+  "status": "Confirmed",
+  "updated": "2026-12-20T16:07:35.068Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Winnipeg Jets",
+  "goalie": "Nico Daws",
+  "status": "Unconfirmed",
+  "updated": "2026-12-20"
+ },
+ {
+  "side": "away",
+  "team_name": "Dallas Stars",
+  "goalie": "Casey DeSmith",
+  "status": "Confirmed",
+  "updated": "2026-12-20T17:11:28.671Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Detroit Red Wings",
+  "goalie": "Michal Postava",
+  "status": "Unconfirmed",
+  "updated": "2026-12-20"
+ },
+ {
+  "side": "away",
+  "team_name": "Tampa Bay Lightning",
+  "goalie": "Mads Sogaard",
+  "status": "Unconfirmed",
+  "updated": "2026-12-20"
+ },
+ {
+  "side": "home",
+  "team_name": "Buffalo Sabres",
+  "goalie": "Ukko-Pekka Luukkonen",
+  "status": "Likely",
+  "updated": "2026-12-20T14:32:01.746Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Los Angeles Kings",
+  "goalie": "Carter George",
+  "status": "Unconfirmed",
+  "updated": "2026-12-20"
+ },
+ {
+  "side": "home",
+  "team_name": "Edmonton Oilers",
+  "goalie": "Devon Levi",
+  "status": "Confirmed",
+  "updated": "2026-12-20T16:32:18.236Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Anaheim Ducks",
+  "goalie": "Ville Husso",
+  "status": "Unconfirmed",
+  "updated": "2026-12-20"
+ },
+ {
+  "side": "home",
+  "team_name": "New York Islanders",
+  "goalie": "Ilya Sorokin",
+  "status": "Unconfirmed",
+  "updated": "2026-12-20"
+ },
+ {
+  "side": "away",
+  "team_name": "New York Rangers",
+  "goalie": "Dylan Garand",
+  "status": "Confirmed",
+  "updated": "2026-12-20T16:54:31.568Z"
+ },
+ {
+  "side": "home",
+  "team_name": "New Jersey Devils",
+  "goalie": "Connor Hellebuyck",
+  "status": "Confirmed",
+  "updated": "2026-12-20T14:34:29.947Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Nashville Predators",
+  "goalie": "Justus Annunen",
+  "status": "Confirmed",
+  "updated": "2026-12-20T16:36:09.961Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Colorado Avalanche",
+  "goalie": "Ilya Nabokov",
+  "status": "Confirmed",
+  "updated": "2026-12-19T20:23:23.640Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Seattle Kraken",
+  "goalie": "Philipp Grubauer",
+  "status": "Unconfirmed",
+  "updated": "2026-12-20"
+ }
+]
