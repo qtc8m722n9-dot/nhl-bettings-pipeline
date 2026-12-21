@@ -11,6 +11,7 @@ Each source fails independently.
 """
 import json
 import sys
+import time
 import traceback
 from datetime import datetime
 from pathlib import Path
@@ -114,7 +115,14 @@ def run(mode: str = "main", probe: bool = False) -> None:
 
     # --- Kalshi game markets (public, no key, no credits) -----------------
     # Underdog/PrizePicks come through The Odds API above.
-    km = _try(status, "kalshi_markets", lambda: kalshi.open_markets(kalshi.GAME_SERIES)) or []
+    km = _try(status, "kalshi", lambda: kalshi.open_markets(kalshi.GAME_SERIES)) or []
+    if not km and status.get("games_today"):
+        # 2026-12-15: Kalshi returned no open markets (no error) on an 11-game day and
+        # the shadow board / H1 lost every game market. Retry once, then flag it.
+        time.sleep(60)
+        km = _try(status, "kalshi", lambda: kalshi.open_markets(kalshi.GAME_SERIES)) or []
+        if not km and status.get("kalshi") == "ok":
+            status["kalshi"] = "EMPTY: 0 open markets on a game day (after one retry)"
     if km:
         pd.DataFrame(km).assign(snapshot_et=snap).to_csv(out / "kalshi.csv", index=False)
     status["kalshi_markets"] = len(km)

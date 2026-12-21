@@ -1,6 +1,6 @@
 # Status and next steps (read this first in a new session)
 
-Last updated: 2026-12-09. Paper bets only. Owner: Evan (Montreal, Quebec).
+Last updated: 2026-12-21. Paper bets only. Owner: Evan (Montreal, Quebec).
 
 ## 2026-12-09: old models retired (Evan's decision) - READ FIRST
 - **No method makes picks any more** (B0, C1, M1-M9, T1-T2): `methods.ALL_RETIRED = True`. None showed an edge. Set it to False to resume.
@@ -113,6 +113,12 @@ a multiple-testing correction; penalty edge is closest, p 0.009).
 - No picks since 12-08 (all methods retired 12-09), so nothing to grade or slice; scoreboard/diagnostics frozen at 12-08 by design. No Odds API credits used (48,104 left on 12-14).
 - Ops (getting worse): GitHub creates scheduled runs 14-17 h late (data pull cron 14:30 UTC created ~05:00-09:00 UTC next day). Pulls and odds snapshots now land ~0:15-3:45 AM ET on game day. Effects: 12-09 never pulled (no slate, odds, results, shadow); 12-07 slate pulled during games, no odds; Pinnacle props mostly not posted overnight, so shadow-board rows with a fair price fell from ~56% (12-05) to 8-14% (12-08..12-13); Underdog/PrizePicks points have none, Underdog SOG 18-35% (was ~95%). H1 unaffected except lost days (Kalshi ML fair still 100%).
 - A manual `workflow_dispatch` of pull.yml (12-14 20:39 UTC) started at once, so an external trigger that dispatches pull/picks at the intended times would fix this. Evan's decision.
+
+## Weekly flaw review 2026-12-21
+- Still no picks (all methods retired); scoreboard/diagnostics frozen at 12-08. Nothing to slice; no method beats the close (season avg fair CLV negative for every single-bet method).
+- Bug (data, fixed): on 12-15 Kalshi returned 0 open markets with no error and the status file just said `kalshi_markets: 0`, so the shadow board had no game markets that day and H1 lost all 11 games. `pull_odds` now retries once after 60 s when Kalshi is empty on a game day and writes `kalshi: EMPTY ...` (or the error) in status.json. Kalshi isn't reachable from the review sandbox, so 12-15 was not backfilled.
+- Ops: GitHub schedule lag eased from 14-17 h to ~4-5 h (pulls ~1:45-2:15 PM ET, locks 2:15-4:30 PM ET; 12-16 still ran at 3 AM). Games already started at the snapshot and lost: 12-18 1, 12-19 2, 12-20 2. Shadow SOG fair coverage back to 84-93% from 12-17 (8-21% the week before). An external dispatch trigger would still fix it (Evan's decision).
+- H1 (interim): 34 away-b2b games, home +4.0 pts vs fair (95% -11 to +19); control -6.1. Far from the ~400 needed. Odds API 45,615 credits left (12-20); none used this review.
 
 ## Next steps (in order)
 1. Let the shadow board accumulate (every priced line graded nightly from 2026-11-04).
