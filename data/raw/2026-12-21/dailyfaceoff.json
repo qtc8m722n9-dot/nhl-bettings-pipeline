@@ -1,0 +1,72 @@
+[
+ {
+  "side": "home",
+  "team_name": "Toronto Maple Leafs",
+  "goalie": "Sergei Bobrovsky",
+  "status": "Confirmed",
+  "updated": "2026-12-21T16:50:15.040Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Washington Capitals",
+  "goalie": "Logan Thompson",
+  "status": "Confirmed",
+  "updated": "2026-12-21T17:33:29.966Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Florida Panthers",
+  "goalie": "Jacob Markstrom",
+  "status": "Confirmed",
+  "updated": "2026-12-21T15:53:04.340Z"
+ },
+ {
+  "side": "away",
+  "team_name": "St Louis Blues",
+  "goalie": "Jordan Binnington",
+  "status": "Confirmed",
+  "updated": "2026-12-21T17:15:26.222Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Philadelphia Flyers",
+  "goalie": "Joseph Woll",
+  "status": "Confirmed",
+  "updated": "2026-12-21T21:53:37.042Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Columbus Blue Jackets",
+  "goalie": "Cam Talbot",
+  "status": "Confirmed",
+  "updated": "2026-12-21T16:34:08.542Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Vancouver Canucks",
+  "goalie": "Leevi Merilainen",
+  "status": "Confirmed",
+  "updated": "2026-12-21T20:01:29.222Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Utah Mammoth",
+  "goalie": "Karel Vejmelka",
+  "status": "Unconfirmed",
+  "updated": "2026-12-21"
+ },
+ {
+  "side": "home",
+  "team_name": "Vegas Golden Knights",
+  "goalie": "Adin Hill",
+  "status": "Confirmed",
+  "updated": "2026-12-21T19:20:46.636Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Carolina Hurricanes",
+  "goalie": "Brandon Bussi",
+  "status": "Likely",
+  "updated": "2026-12-21T19:52:03.811Z"
+ }
+]
