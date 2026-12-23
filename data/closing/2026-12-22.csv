@@ -1,0 +1,1350 @@
+cand_id,game_key,close_bid,close_ask,close_mid,kalshi_close_source,kalshi_close_min_before,close_fair,close_fair_source,fair_close_from,fair_close_snapshot,fair_close_min_before
+kalshi|BOS@NYI|spread|BOS|1.5|yes,BOS@NYI,0.3,0.31,0.305,candle,0.0,0.2962009072395354,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|david pastrnak|1.5|yes,BOS@NYI,0.33,0.34,0.335,candle,0.0,0.3620786141911938,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|jean gabriel pageau|0.5|yes,BOS@NYI,0.35,0.36,0.355,candle,1.0,0.38332711861875024,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|mathew barzal|0.5|no,BOS@NYI,0.36,0.37,0.365,candle,2.0,0.35880714776276434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|matthew schaefer|0.5|no,BOS@NYI,0.36,0.37,0.365,candle,0.0,0.33678106925784457,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|fraser minten|0.5|yes,BOS@NYI,0.36,0.37,0.365,candle,0.0,0.3490956530687314,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|james hagens|0.5|yes,BOS@NYI,0.37,0.39,0.38,candle,1.0,0.37047156717415386,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|emil heineman|0.5|yes,BOS@NYI,0.39,0.4,0.395,candle,0.0,0.38385233546996933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|ondrej palat|0.5|yes,BOS@NYI,0.4,0.41,0.405,candle,0.0,0.4102728719156813,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|matthew schaefer|0.5|no,BOS@NYI,,,,,,0.33678106925784457,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|pavel zacha|0.5|no,BOS@NYI,0.43,0.45,0.44,candle,0.0,0.44582631543951323,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|fraser minten|0.5|yes,BOS@NYI,,,,,,0.3490956530687314,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|victor eklund|0.5|yes,BOS@NYI,0.44,0.45,0.445,candle,0.0,0.46554581376951243,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|p1_total||1.5|no,BOS@NYI,0.44,0.45,0.445,candle,0.0,0.44324758989767266,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|brayden schenn|0.5|yes,BOS@NYI,0.45,0.46,0.455,candle,0.0,0.43565210675575,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|ondrej palat|0.5|yes,BOS@NYI,,,,,,0.4102728719156813,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|mathew barzal|0.5|no,BOS@NYI,,,,,,0.35880714776276434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|david pastrnak|1.5|yes,BOS@NYI,,,,,,0.3620786141911938,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|james hagens|1.5|no,BOS@NYI,,,,,,0.4131081911044129,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|ondrej palat|1.5|yes,BOS@NYI,,,,,,0.45571529562802393,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|jj peterka|2.5|yes,BOS@NYI,,,,,,0.40372814629413967,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|brayden schenn|0.5|yes,BOS@NYI,,,,,,0.43565210675575,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|morgan geekie|0.5|no,BOS@NYI,0.46,0.47,0.46499999999999997,candle,1.0,0.4775741803428999,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|total||6.5|yes,BOS@NYI,0.46,0.47,0.46499999999999997,candle,0.0,0.459709364107924,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|matias maccelli|0.5|yes,BOS@NYI,0.46,0.47,0.46499999999999997,candle,1.0,0.5022711430265538,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|casey mittelstadt|0.5|yes,BOS@NYI,0.46,0.48,0.47,candle,0.0,0.4787708928615623,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|pavel zacha|1.5|no,BOS@NYI,,,,,,0.44127700111107226,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|david pastrnak|3.5|yes,BOS@NYI,,,,,,0.45573220514560503,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|fraser minten|1.5|yes,BOS@NYI,,,,,,0.4567019794890118,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|casey mittelstadt|1.5|yes,BOS@NYI,,,,,,0.4242805895768471,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|emil heineman|1.5|no,BOS@NYI,,,,,,0.44582631543951323,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|james hagens|0.5|yes,BOS@NYI,,,,,,0.37047156717415386,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|casey mittelstadt|0.5|yes,BOS@NYI,,,,,,0.4787708928615623,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|pavel zacha|0.5|no,BOS@NYI,,,,,,0.44582631543951323,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|morgan geekie|2.5|yes,BOS@NYI,,,,,,0.3881857666460476,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|simon holmstrom|0.5|no,BOS@NYI,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|jj peterka|0.5|no,BOS@NYI,0.48,0.49,0.485,candle,0.0,0.494493774937512,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|simon holmstrom|0.5|no,BOS@NYI,0.47,0.48,0.475,candle,0.0,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|charlie mcavoy|0.5|no,BOS@NYI,0.48,0.49,0.485,candle,1.0,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|ml|NYI|nan|yes,BOS@NYI,0.49,0.5,0.495,candle,0.0,0.4728252038726608,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|ml|BOS|nan|no,BOS@NYI,0.49,0.5,0.495,candle,0.0,0.4728252038726608,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|simon holmstrom|1.5|no,BOS@NYI,,,,,,0.4087720613950304,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|victor eklund|0.5|yes,BOS@NYI,,,,,,0.46554581376951243,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|mathew barzal|2.5|yes,BOS@NYI,,,,,,0.476531314912484,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|emil heineman|0.5|yes,BOS@NYI,,,,,,0.38385233546996933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|victor eklund|1.5|yes,BOS@NYI,,,,,,0.4167344644351149,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|matias maccelli|0.5|no,BOS@NYI,,,,,,0.49772885697344615,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|morgan geekie|0.5|yes,BOS@NYI,,,,,,0.5224258196571001,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|morgan geekie|0.5|no,BOS@NYI,,,,,,0.4775741803428999,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|jj peterka|0.5|no,BOS@NYI,,,,,,0.494493774937512,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|charlie mcavoy|0.5|yes,BOS@NYI,,,,,,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|charlie mcavoy|0.5|no,BOS@NYI,,,,,,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|jj peterka|0.5|yes,BOS@NYI,,,,,,0.505506225062488,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|brayden schenn|1.5|yes,BOS@NYI,,,,,,0.5201791728358752,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|brayden schenn|1.5|no,BOS@NYI,,,,,,0.4798208271641248,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|matias maccelli|0.5|yes,BOS@NYI,,,,,,0.5022711430265538,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|matthew schaefer|3.5|no,BOS@NYI,,,,,,0.5022402345832417,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|matthew schaefer|3.5|yes,BOS@NYI,,,,,,0.4977597654167582,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|matias maccelli|1.5|yes,BOS@NYI,,,,,,0.5019051943719518,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|charlie mcavoy|1.5|no,BOS@NYI,,,,,,0.4765313149124838,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|charlie mcavoy|1.5|yes,BOS@NYI,,,,,,0.5234686850875162,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|matias maccelli|1.5|no,BOS@NYI,,,,,,0.4980948056280482,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|charlie mcavoy|0.5|yes,BOS@NYI,0.51,0.52,0.515,candle,1.0,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|ml|BOS|nan|yes,BOS@NYI,0.5,0.51,0.505,candle,0.0,0.5271747961273392,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|ml|NYI|nan|no,BOS@NYI,0.5,0.51,0.505,candle,0.0,0.5271747961273392,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|jj peterka|0.5|yes,BOS@NYI,0.51,0.52,0.515,candle,0.0,0.505506225062488,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|simon holmstrom|0.5|yes,BOS@NYI,0.52,0.53,0.525,candle,0.0,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|matias maccelli|0.5|no,BOS@NYI,0.53,0.54,0.535,candle,1.0,0.49772885697344615,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|morgan geekie|0.5|yes,BOS@NYI,0.53,0.54,0.535,candle,1.0,0.5224258196571001,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|casey mittelstadt|0.5|no,BOS@NYI,0.52,0.54,0.53,candle,0.0,0.5212291071384376,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|total||6.5|no,BOS@NYI,0.53,0.54,0.535,candle,0.0,0.540290635892076,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|victor eklund|0.5|no,BOS@NYI,,,,,,0.5344541862304876,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|brayden schenn|0.5|no,BOS@NYI,0.54,0.55,0.545,candle,0.0,0.56434789324425,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|victor eklund|0.5|no,BOS@NYI,0.55,0.56,0.555,candle,0.0,0.5344541862304876,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|p1_total||1.5|yes,BOS@NYI,0.55,0.56,0.555,candle,0.0,0.5567524101023273,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|matias maccelli|0.5|yes,BOS@NYI,,,,,,0.5022711430265538,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|matias maccelli|0.5|no,BOS@NYI,,,,,,0.49772885697344615,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|charlie mcavoy|0.5|yes,BOS@NYI,,,,,,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|charlie mcavoy|0.5|no,BOS@NYI,,,,,,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|morgan geekie|0.5|yes,BOS@NYI,,,,,,0.5224258196571001,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|morgan geekie|0.5|no,BOS@NYI,,,,,,0.4775741803428999,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|brayden schenn|1.5|no,BOS@NYI,,,,,,0.4798208271641248,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|charlie mcavoy|1.5|yes,BOS@NYI,,,,,,0.5234686850875162,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|charlie mcavoy|1.5|no,BOS@NYI,,,,,,0.4765313149124838,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|matias maccelli|1.5|no,BOS@NYI,,,,,,0.4980948056280482,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|mathew barzal|2.5|yes,BOS@NYI,,,,,,0.476531314912484,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|mathew barzal|2.5|no,BOS@NYI,,,,,,0.523468685087516,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|brayden schenn|1.5|yes,BOS@NYI,,,,,,0.5201791728358752,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|jj peterka|0.5|no,BOS@NYI,,,,,,0.494493774937512,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|jj peterka|0.5|yes,BOS@NYI,,,,,,0.505506225062488,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|matias maccelli|1.5|yes,BOS@NYI,,,,,,0.5019051943719518,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|matthew schaefer|3.5|no,BOS@NYI,,,,,,0.5022402345832417,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_sog|matthew schaefer|3.5|yes,BOS@NYI,,,,,,0.4977597654167582,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|simon holmstrom|0.5|no,BOS@NYI,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BOS@NYI|player_points|simon holmstrom|0.5|yes,BOS@NYI,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|pavel zacha|0.5|yes,BOS@NYI,0.55,0.57,0.56,candle,0.0,0.5541736845604868,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|mathew barzal|2.5|no,BOS@NYI,,,,,,0.523468685087516,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|simon holmstrom|0.5|yes,BOS@NYI,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|fraser minten|1.5|no,BOS@NYI,,,,,,0.5432980205109882,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|casey mittelstadt|1.5|no,BOS@NYI,,,,,,0.5757194104231529,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|pavel zacha|0.5|yes,BOS@NYI,,,,,,0.5541736845604868,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|casey mittelstadt|0.5|no,BOS@NYI,,,,,,0.5212291071384376,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|david pastrnak|3.5|no,BOS@NYI,,,,,,0.544267794854395,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|pavel zacha|1.5|yes,BOS@NYI,,,,,,0.5587229988889277,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|ondrej palat|0.5|no,BOS@NYI,0.59,0.6,0.595,candle,0.0,0.5897271280843187,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|brayden schenn|0.5|no,BOS@NYI,,,,,,0.56434789324425,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|ondrej palat|1.5|no,BOS@NYI,,,,,,0.5442847043719761,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|emil heineman|0.5|no,BOS@NYI,0.6,0.61,0.605,candle,0.0,0.6161476645300307,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|emil heineman|1.5|yes,BOS@NYI,,,,,,0.5541736845604868,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|james hagens|1.5|yes,BOS@NYI,,,,,,0.5868918088955871,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|james hagens|0.5|no,BOS@NYI,0.61,0.63,0.62,candle,1.0,0.6295284328258461,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|ondrej palat|0.5|no,BOS@NYI,,,,,,0.5897271280843187,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|mathew barzal|0.5|yes,BOS@NYI,0.63,0.64,0.635,candle,2.0,0.6411928522372357,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|fraser minten|0.5|no,BOS@NYI,0.63,0.64,0.635,candle,0.0,0.6509043469312685,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|matthew schaefer|0.5|yes,BOS@NYI,0.63,0.64,0.635,candle,0.0,0.6632189307421554,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|victor eklund|1.5|no,BOS@NYI,,,,,,0.583265535564885,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|emil heineman|0.5|no,BOS@NYI,,,,,,0.6161476645300307,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|jean gabriel pageau|0.5|no,BOS@NYI,0.64,0.65,0.645,candle,1.0,0.6166728813812498,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|simon holmstrom|1.5|yes,BOS@NYI,,,,,,0.5912279386049696,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|james hagens|0.5|no,BOS@NYI,,,,,,0.6295284328258461,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|morgan geekie|2.5|no,BOS@NYI,,,,,,0.6118142333539525,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|player_points|david pastrnak|1.5|no,BOS@NYI,0.66,0.67,0.665,candle,0.0,0.6379213858088062,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_sog|jj peterka|2.5|no,BOS@NYI,,,,,,0.5962718537058603,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|mathew barzal|0.5|yes,BOS@NYI,,,,,,0.6411928522372357,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|david pastrnak|1.5|no,BOS@NYI,,,,,,0.6379213858088062,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|fraser minten|0.5|no,BOS@NYI,,,,,,0.6509043469312685,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BOS@NYI|player_points|matthew schaefer|0.5|yes,BOS@NYI,,,,,,0.6632189307421554,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BOS@NYI|spread|BOS|1.5|no,BOS@NYI,0.69,0.7,0.695,candle,0.0,0.7037990927604646,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|olen zellweger|0.5|yes,BUF@PIT,0.26,0.3,0.28,candle,1.0,0.2896219932971257,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|spread|BUF|1.5|yes,BUF@PIT,0.31,0.32,0.315,candle,0.0,0.3108768246276241,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|tage thompson|1.5|yes,BUF@PIT,0.35,0.37,0.36,candle,0.0,0.34712699895430305,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|ville koivunen|0.5|yes,BUF@PIT,0.33,0.37,0.35,candle,0.0,0.36916443882065275,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|hendrix lapierre|0.5|yes,BUF@PIT,0.32,0.37,0.345,candle,0.0,0.3420738027704435,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|kris letang|0.5|yes,BUF@PIT,0.34,0.38,0.36,candle,1.0,0.3903391331422995,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|zach benson|0.5|no,BUF@PIT,0.36,0.37,0.365,candle,0.0,0.3844882739372564,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|rasmus dahlin|0.5|no,BUF@PIT,0.35,0.37,0.36,candle,1.0,0.35880714776276434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|jack quinn|0.5|no,BUF@PIT,0.37,0.38,0.375,candle,0.0,0.3690446653593862,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|peyton krebs|0.5|yes,BUF@PIT,0.38,0.39,0.385,candle,4.0,0.3993920994343877,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|owen power|0.5|yes,BUF@PIT,0.38,0.4,0.39,candle,0.0,0.37920171489269594,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|sidney crosby|0.5|no,BUF@PIT,0.35,0.37,0.36,candle,0.0,0.3690446653593862,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|konsta helenius|0.5|yes,BUF@PIT,0.36,0.41,0.385,candle,0.0,0.39207169404597564,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|p1_total||1.5|no,BUF@PIT,0.4,0.41,0.405,candle,0.0,0.401130892163427,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|erik karlsson|0.5|no,BUF@PIT,0.4,0.41,0.405,candle,1.0,0.42595302205891217,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|bryan rust|0.5|no,BUF@PIT,0.41,0.43,0.42,candle,0.0,0.43565210675574984,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|josh norris|0.5|yes,BUF@PIT,0.42,0.43,0.425,candle,1.0,0.4613383948539638,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|jack quinn|2.5|no,BUF@PIT,,,,,,0.44127700111107226,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|bryan rust|2.5|yes,BUF@PIT,,,,,,0.40693184292542445,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|sidney crosby|0.5|no,BUF@PIT,,,,,,0.3690446653593862,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|erik karlsson|2.5|yes,BUF@PIT,,,,,,0.4086597222209717,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|rutger mcgroarty|1.5|yes,BUF@PIT,,,,,,0.4288232322598526,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|jack quinn|0.5|no,BUF@PIT,,,,,,0.3690446653593862,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|zach benson|2.5|yes,BUF@PIT,,,,,,0.4147689084285538,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|peyton krebs|0.5|yes,BUF@PIT,,,,,,0.3993920994343877,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|nick robertson|1.5|yes,BUF@PIT,,,,,,0.44583188749291897,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|total||6.5|no,BUF@PIT,0.45,0.46,0.455,candle,0.0,0.45230804981850126,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|tommy novak|0.5|no,BUF@PIT,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|zach benson|0.5|no,BUF@PIT,,,,,,0.3844882739372564,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|olen zellweger|1.5|yes,BUF@PIT,,,,,,0.40369317829864393,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|bryan rust|0.5|no,BUF@PIT,,,,,,0.43565210675574984,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|tage thompson|3.5|yes,BUF@PIT,,,,,,0.43437940823263305,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|konsta helenius|1.5|yes,BUF@PIT,,,,,,0.4143914070437263,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|tommy novak|1.5|no,BUF@PIT,,,,,,0.4239126061707226,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|kris letang|1.5|yes,BUF@PIT,,,,,,0.4560775136645055,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|konsta helenius|0.5|yes,BUF@PIT,,,,,,0.39207169404597564,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|ml|BUF|nan|no,BUF@PIT,0.47,0.48,0.475,candle,0.0,0.47739492066196665,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|josh doan|0.5|no,BUF@PIT,0.46,0.47,0.46499999999999997,candle,0.0,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|ml|PIT|nan|yes,BUF@PIT,0.47,0.48,0.475,candle,0.0,0.4773949206619668,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|josh doan|2.5|yes,BUF@PIT,,,,,,0.3906700141318153,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|rasmus dahlin|0.5|no,BUF@PIT,,,,,,0.35880714776276434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|kris letang|0.5|yes,BUF@PIT,,,,,,0.3903391331422995,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|tage thompson|1.5|yes,BUF@PIT,,,,,,0.34712699895430305,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|sidney crosby|2.5|yes,BUF@PIT,,,,,,0.3881857666460476,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|ben kindel|0.5|yes,BUF@PIT,0.5,0.51,0.505,candle,0.0,0.4944937749375121,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|ben kindel|2.5|yes,BUF@PIT,,,,,,0.3852200050347326,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|erik karlsson|0.5|no,BUF@PIT,,,,,,0.42595302205891217,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|owen power|0.5|yes,BUF@PIT,,,,,,0.37920171489269594,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|ben kindel|0.5|no,BUF@PIT,0.49,0.5,0.495,candle,0.0,0.5055062250624879,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|rasmus dahlin|2.5|yes,BUF@PIT,,,,,,0.4887959885212434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|rasmus dahlin|2.5|no,BUF@PIT,,,,,,0.5112040114787566,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|josh doan|0.5|no,BUF@PIT,,,,,,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|ben kindel|0.5|no,BUF@PIT,,,,,,0.5055062250624879,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|josh doan|0.5|yes,BUF@PIT,,,,,,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|ben kindel|0.5|yes,BUF@PIT,,,,,,0.4944937749375121,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|ml|BUF|nan|yes,BUF@PIT,0.52,0.53,0.525,candle,0.0,0.5226050793380334,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|josh doan|0.5|yes,BUF@PIT,0.53,0.54,0.535,candle,0.0,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|ml|PIT|nan|no,BUF@PIT,0.52,0.53,0.525,candle,0.0,0.5226050793380332,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|total||6.5|yes,BUF@PIT,0.54,0.55,0.545,candle,0.0,0.5476919501814987,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|josh norris|0.5|no,BUF@PIT,0.57,0.58,0.575,candle,1.0,0.5386616051460362,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BUF@PIT|player_points|josh doan|0.5|yes,BUF@PIT,,,,,,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BUF@PIT|player_points|josh doan|0.5|no,BUF@PIT,,,,,,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BUF@PIT|player_sog|rasmus dahlin|2.5|no,BUF@PIT,,,,,,0.5112040114787566,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BUF@PIT|player_points|ben kindel|0.5|yes,BUF@PIT,,,,,,0.4944937749375121,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BUF@PIT|player_sog|rasmus dahlin|2.5|yes,BUF@PIT,,,,,,0.4887959885212434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|BUF@PIT|player_points|ben kindel|0.5|no,BUF@PIT,,,,,,0.5055062250624879,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|bryan rust|0.5|yes,BUF@PIT,0.57,0.59,0.58,candle,0.0,0.5643478932442502,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|tage thompson|3.5|no,BUF@PIT,,,,,,0.5656205917673669,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|erik karlsson|0.5|yes,BUF@PIT,0.59,0.6,0.595,candle,1.0,0.5740469779410878,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|p1_total||1.5|yes,BUF@PIT,0.59,0.6,0.595,candle,0.0,0.598869107836573,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|kris letang|1.5|no,BUF@PIT,,,,,,0.5439224863354946,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|tommy novak|0.5|yes,BUF@PIT,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|nick robertson|1.5|no,BUF@PIT,,,,,,0.554168112507081,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|rutger mcgroarty|1.5|no,BUF@PIT,,,,,,0.5711767677401474,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|tommy novak|1.5|yes,BUF@PIT,,,,,,0.5760873938292774,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|konsta helenius|1.5|no,BUF@PIT,,,,,,0.5856085929562738,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|bryan rust|0.5|yes,BUF@PIT,,,,,,0.5643478932442502,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|olen zellweger|1.5|no,BUF@PIT,,,,,,0.5963068217013561,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|peyton krebs|0.5|no,BUF@PIT,0.61,0.62,0.615,candle,4.0,0.6006079005656123,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|konsta helenius|0.5|no,BUF@PIT,0.59,0.64,0.615,candle,0.0,0.6079283059540244,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|jack quinn|0.5|yes,BUF@PIT,0.62,0.63,0.625,candle,0.0,0.6309553346406138,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|owen power|0.5|no,BUF@PIT,0.6,0.62,0.61,candle,0.0,0.6207982851073041,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|sidney crosby|0.5|yes,BUF@PIT,0.63,0.65,0.64,candle,0.0,0.6309553346406138,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|zach benson|2.5|no,BUF@PIT,,,,,,0.5852310915714463,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|rasmus dahlin|0.5|yes,BUF@PIT,0.63,0.65,0.64,candle,1.0,0.6411928522372357,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|jack quinn|2.5|yes,BUF@PIT,,,,,,0.5587229988889277,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|erik karlsson|2.5|no,BUF@PIT,,,,,,0.5913402777790283,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|bryan rust|2.5|no,BUF@PIT,,,,,,0.5930681570745755,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|zach benson|0.5|yes,BUF@PIT,0.63,0.64,0.635,candle,0.0,0.6155117260627436,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|kris letang|0.5|no,BUF@PIT,0.62,0.66,0.64,candle,1.0,0.6096608668577005,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|ben kindel|2.5|no,BUF@PIT,,,,,,0.6147799949652675,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|owen power|0.5|no,BUF@PIT,,,,,,0.6207982851073041,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|erik karlsson|0.5|yes,BUF@PIT,,,,,,0.5740469779410878,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|hendrix lapierre|0.5|no,BUF@PIT,0.63,0.68,0.655,candle,0.0,0.6579261972295565,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|ville koivunen|0.5|no,BUF@PIT,0.63,0.67,0.65,candle,0.0,0.6308355611793472,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|tage thompson|1.5|no,BUF@PIT,,,,,,0.6528730010456969,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|rasmus dahlin|0.5|yes,BUF@PIT,,,,,,0.6411928522372357,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|kris letang|0.5|no,BUF@PIT,,,,,,0.6096608668577005,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|sidney crosby|2.5|no,BUF@PIT,,,,,,0.6118142333539525,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|tage thompson|1.5|no,BUF@PIT,0.63,0.65,0.64,candle,0.0,0.6528730010456969,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_sog|josh doan|2.5|no,BUF@PIT,,,,,,0.6093299858681847,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|konsta helenius|0.5|no,BUF@PIT,,,,,,0.6079283059540244,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|zach benson|0.5|yes,BUF@PIT,,,,,,0.6155117260627436,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|peyton krebs|0.5|no,BUF@PIT,,,,,,0.6006079005656123,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|sidney crosby|0.5|yes,BUF@PIT,,,,,,0.6309553346406138,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|BUF@PIT|player_points|jack quinn|0.5|yes,BUF@PIT,,,,,,0.6309553346406138,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|spread|BUF|1.5|no,BUF@PIT,0.68,0.69,0.685,candle,0.0,0.6891231753723759,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|BUF@PIT|player_points|olen zellweger|0.5|no,BUF@PIT,0.7,0.74,0.72,candle,1.0,0.7103780067028743,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|CGY@DAL|player_points|mikael backlund|0.5|yes,CGY@DAL,0.32,0.33,0.325,candle,1.0,0.3281608375486102,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|ml|CGY|nan|yes,CGY@DAL,0.31,0.32,0.315,candle,0.0,0.31062386426161703,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|ml|DAL|nan|no,CGY@DAL,0.31,0.32,0.315,candle,0.0,0.3106238642616169,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|wyatt johnston|1.5|yes,CGY@DAL,0.33,0.35,0.33999999999999997,candle,0.0,0.3385570912791218,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|roope hintz|0.5|no,CGY@DAL,0.34,0.36,0.35,candle,0.0,0.3409709868221742,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|simon nemec|0.5|yes,CGY@DAL,0.38,0.39,0.385,candle,0.0,0.3917333819353326,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|jonathan huberdeau|0.5|yes,CGY@DAL,0.38,0.4,0.39,candle,1.0,0.3762962986172152,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|jason robertson|1.5|yes,CGY@DAL,0.4,0.42,0.41000000000000003,candle,0.0,0.40452244648815144,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|mikael backlund|0.5|yes,CGY@DAL,,,,,,0.3281608375486102,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|morgan frost|0.5|yes,CGY@DAL,0.4,0.43,0.41500000000000004,candle,0.0,0.4148934804922928,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|miro heiskanen|0.5|no,CGY@DAL,0.38,0.41,0.395,candle,0.0,0.4078470894747359,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|roope hintz|0.5|no,CGY@DAL,,,,,,0.3409709868221742,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|arttu hyry|0.5|yes,CGY@DAL,0.41,0.43,0.42,candle,1.0,0.4261735226658505,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|thomas harley|0.5|yes,CGY@DAL,0.4,0.42,0.41000000000000003,candle,0.0,0.4148934804922928,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|wyatt johnston|1.5|yes,CGY@DAL,,,,,,0.3385570912791218,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|matvei gridin|0.5|yes,CGY@DAL,0.42,0.43,0.425,candle,1.0,0.42492709244653293,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|spread|DAL|1.5|yes,CGY@DAL,0.45,0.46,0.455,candle,0.0,0.4523080498185013,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|jason robertson|1.5|yes,CGY@DAL,,,,,,0.40452244648815144,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|arttu hyry|0.5|yes,CGY@DAL,,,,,,0.4261735226658505,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|thomas harley|0.5|yes,CGY@DAL,,,,,,0.4148934804922928,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|wyatt johnston|2.5|no,CGY@DAL,,,,,,0.4020351291037719,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|joel farabee|1.5|no,CGY@DAL,,,,,,0.4105206079290886,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|miro heiskanen|1.5|no,CGY@DAL,,,,,,0.3814279825833423,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|matt coronato|0.5|yes,CGY@DAL,0.44,0.45,0.445,candle,0.0,0.43834847357823925,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|jamie benn|0.5|no,CGY@DAL,0.44,0.46,0.45,candle,0.0,0.44127700111107226,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|joel farabee|0.5|yes,CGY@DAL,0.45,0.47,0.45999999999999996,candle,0.0,0.4724269137319091,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|simon nemec|0.5|yes,CGY@DAL,,,,,,0.3917333819353326,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|jonathan huberdeau|1.5|yes,CGY@DAL,,,,,,0.3826995977470667,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|aydar suniev|1.5|yes,CGY@DAL,,,,,,0.40788474831475696,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|jonathan huberdeau|0.5|yes,CGY@DAL,,,,,,0.3762962986172152,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|arttu hyry|1.5|no,CGY@DAL,,,,,,0.4354790580085882,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|yegor sharangovich|1.5|yes,CGY@DAL,,,,,,0.4618487426836327,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|matt coronato|1.5|no,CGY@DAL,,,,,,0.3761634358697118,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|mikael backlund|1.5|no,CGY@DAL,,,,,,0.4392579960949785,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|roope hintz|2.5|yes,CGY@DAL,,,,,,0.3881857666460476,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|jamie benn|1.5|no,CGY@DAL,,,,,,0.43437940823263277,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|thomas harley|1.5|no,CGY@DAL,,,,,,0.44331547946030037,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|morgan frost|0.5|yes,CGY@DAL,,,,,,0.4148934804922928,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|jamie benn|0.5|no,CGY@DAL,,,,,,0.44127700111107226,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|matvei gridin|0.5|yes,CGY@DAL,,,,,,0.42492709244653293,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|total||5.5|no,CGY@DAL,0.47,0.48,0.475,candle,0.0,0.47517457654030615,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|matvei gridin|1.5|no,CGY@DAL,,,,,,0.4504960980130702,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|morgan frost|1.5|yes,CGY@DAL,,,,,,0.4588829279935451,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|matt coronato|0.5|yes,CGY@DAL,,,,,,0.43834847357823925,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|jason robertson|3.5|yes,CGY@DAL,,,,,,0.5089623572108329,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|joel farabee|0.5|yes,CGY@DAL,,,,,,0.4724269137319091,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|p1_total||1.5|no,CGY@DAL,0.47,0.48,0.475,candle,0.0,0.49764602098551525,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|miro heiskanen|0.5|no,CGY@DAL,,,,,,0.4078470894747359,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|p1_total||1.5|yes,CGY@DAL,0.52,0.53,0.525,candle,0.0,0.5023539790144848,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|simon nemec|1.5|no,CGY@DAL,,,,,,0.4899514888844043,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|simon nemec|1.5|yes,CGY@DAL,,,,,,0.5100485111155957,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|total||5.5|yes,CGY@DAL,0.52,0.53,0.525,candle,0.0,0.5248254234596939,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|jamie benn|0.5|yes,CGY@DAL,0.54,0.56,0.55,candle,0.0,0.5587229988889277,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|joel farabee|0.5|no,CGY@DAL,0.53,0.55,0.54,candle,0.0,0.527573086268091,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|joel farabee|0.5|no,CGY@DAL,,,,,,0.527573086268091,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|matt coronato|0.5|no,CGY@DAL,0.55,0.56,0.555,candle,0.0,0.5616515264217607,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|spread|DAL|1.5|no,CGY@DAL,0.54,0.55,0.545,candle,0.0,0.5476919501814987,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|CGY@DAL|player_sog|simon nemec|1.5|yes,CGY@DAL,,,,,,0.5100485111155957,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|CGY@DAL|player_sog|simon nemec|1.5|no,CGY@DAL,,,,,,0.4899514888844043,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|CGY@DAL|player_sog|jason robertson|3.5|yes,CGY@DAL,,,,,,0.5089623572108329,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|CGY@DAL|player_sog|jason robertson|3.5|no,CGY@DAL,,,,,,0.49103764278916706,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|jason robertson|3.5|no,CGY@DAL,,,,,,0.49103764278916706,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|matt coronato|0.5|no,CGY@DAL,,,,,,0.5616515264217607,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|matvei gridin|1.5|yes,CGY@DAL,,,,,,0.5495039019869298,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|morgan frost|1.5|no,CGY@DAL,,,,,,0.5411170720064549,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|matvei gridin|0.5|no,CGY@DAL,0.57,0.58,0.575,candle,1.0,0.5750729075534671,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|mikael backlund|1.5|yes,CGY@DAL,,,,,,0.5607420039050215,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|jamie benn|1.5|yes,CGY@DAL,,,,,,0.5656205917673672,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|arttu hyry|0.5|no,CGY@DAL,0.57,0.59,0.58,candle,1.0,0.5738264773341495,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|thomas harley|0.5|no,CGY@DAL,0.58,0.6,0.59,candle,0.0,0.5851065195077072,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|jamie benn|0.5|yes,CGY@DAL,,,,,,0.5587229988889277,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|matvei gridin|0.5|no,CGY@DAL,,,,,,0.5750729075534671,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|miro heiskanen|0.5|yes,CGY@DAL,0.59,0.62,0.605,candle,0.0,0.5921529105252641,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|morgan frost|0.5|no,CGY@DAL,0.57,0.6,0.585,candle,0.0,0.5851065195077072,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|arttu hyry|1.5|yes,CGY@DAL,,,,,,0.5645209419914118,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|yegor sharangovich|1.5|no,CGY@DAL,,,,,,0.5381512573163674,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|jason robertson|1.5|no,CGY@DAL,0.58,0.6,0.59,candle,0.0,0.5954775535118486,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|morgan frost|0.5|no,CGY@DAL,,,,,,0.5851065195077072,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|thomas harley|1.5|yes,CGY@DAL,,,,,,0.5566845205396996,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|aydar suniev|1.5|no,CGY@DAL,,,,,,0.592115251685243,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|simon nemec|0.5|no,CGY@DAL,,,,,,0.6082666180646674,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|miro heiskanen|1.5|yes,CGY@DAL,,,,,,0.6185720174166577,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|jonathan huberdeau|0.5|no,CGY@DAL,0.6,0.62,0.61,candle,1.0,0.6237037013827849,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|simon nemec|0.5|no,CGY@DAL,0.61,0.62,0.615,candle,0.0,0.6082666180646674,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|jason robertson|1.5|no,CGY@DAL,,,,,,0.5954775535118486,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|arttu hyry|0.5|no,CGY@DAL,,,,,,0.5738264773341495,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|joel farabee|1.5|yes,CGY@DAL,,,,,,0.5894793920709114,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|wyatt johnston|2.5|yes,CGY@DAL,,,,,,0.5979648708962281,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|thomas harley|0.5|no,CGY@DAL,,,,,,0.5851065195077072,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|miro heiskanen|0.5|yes,CGY@DAL,,,,,,0.5921529105252641,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|roope hintz|0.5|yes,CGY@DAL,0.64,0.66,0.65,candle,0.0,0.6590290131778258,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|roope hintz|2.5|no,CGY@DAL,,,,,,0.6118142333539525,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|matt coronato|1.5|yes,CGY@DAL,,,,,,0.6238365641302882,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|jonathan huberdeau|0.5|no,CGY@DAL,,,,,,0.6237037013827849,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_sog|jonathan huberdeau|1.5|no,CGY@DAL,,,,,,0.6173004022529334,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|wyatt johnston|1.5|no,CGY@DAL,0.65,0.67,0.66,candle,0.0,0.6614429087208782,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|ml|DAL|nan|yes,CGY@DAL,0.68,0.69,0.685,candle,0.0,0.6893761357383831,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|ml|CGY|nan|no,CGY@DAL,0.68,0.69,0.685,candle,0.0,0.689376135738383,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|CGY@DAL|player_points|mikael backlund|0.5|no,CGY@DAL,0.67,0.68,0.675,candle,1.0,0.6718391624513897,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|wyatt johnston|1.5|no,CGY@DAL,,,,,,0.6614429087208782,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|roope hintz|0.5|yes,CGY@DAL,,,,,,0.6590290131778258,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|CGY@DAL|player_points|mikael backlund|0.5|no,CGY@DAL,,,,,,0.6718391624513897,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|drew doughty|0.5|yes,LAK@MIN,0.21,0.24,0.22499999999999998,candle,0.0,0.232702446924874,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|trevor moore|0.5|yes,LAK@MIN,0.3,0.31,0.305,candle,6.0,0.30129323284669085,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|erik gustafsson|0.5|yes,LAK@MIN,0.29,0.32,0.305,candle,0.0,0.33700196740453914,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|quinn hughes|1.5|yes,LAK@MIN,0.33,0.35,0.33999999999999997,candle,0.0,0.3367810692578446,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|matt boldy|1.5|yes,LAK@MIN,0.32,0.34,0.33,candle,0.0,0.3226164067529369,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|ml|LAK|nan|yes,LAK@MIN,0.33,0.34,0.335,candle,0.0,0.34339111346481,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|ml|MIN|nan|no,LAK@MIN,0.33,0.34,0.335,candle,0.0,0.34339111346480977,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|mats zuccarello|0.5|yes,LAK@MIN,0.38,0.4,0.39,candle,1.0,0.37770717896550643,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|kirill kaprizov|1.5|yes,LAK@MIN,0.38,0.39,0.385,candle,0.0,0.39550619600676973,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|bobby brink|0.5|yes,LAK@MIN,0.37,0.39,0.38,candle,1.0,0.35550388937736827,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|artemi panarin|0.5|no,LAK@MIN,0.37,0.39,0.38,candle,0.0,0.3690446653593862,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|brandt clarke|0.5|yes,LAK@MIN,0.39,0.41,0.4,candle,0.0,0.3917333819353326,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|brock faber|0.5|yes,LAK@MIN,0.41,0.43,0.42,candle,0.0,0.40385080525541167,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|joel eriksson ek|0.5|no,LAK@MIN,0.39,0.4,0.395,candle,1.0,0.39550619600676973,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|spread|MIN|1.5|yes,LAK@MIN,0.42,0.43,0.425,candle,0.0,0.418684931475673,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|matt boldy|1.5|yes,LAK@MIN,,,,,,0.3226164067529369,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|ryan hartman|0.5|yes,LAK@MIN,0.43,0.44,0.435,candle,0.0,0.44582631543951334,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|blake coleman|0.5|yes,LAK@MIN,0.42,0.43,0.425,candle,1.0,0.4020351291037719,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|kirill kaprizov|1.5|yes,LAK@MIN,,,,,,0.39550619600676973,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|total||5.5|no,LAK@MIN,0.44,0.45,0.445,candle,0.0,0.4474496598097053,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|kevin fiala|1.5|no,LAK@MIN,,,,,,0.4038508052554115,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|mats zuccarello|0.5|yes,LAK@MIN,,,,,,0.37770717896550643,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|brock faber|1.5|no,LAK@MIN,,,,,,0.3890852488612554,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|joel eriksson ek|0.5|no,LAK@MIN,,,,,,0.39550619600676973,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|quinn hughes|1.5|yes,LAK@MIN,,,,,,0.3367810692578446,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|adrian kempe|0.5|no,LAK@MIN,0.44,0.45,0.445,candle,0.0,0.4324228695985066,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|mats zuccarello|1.5|yes,LAK@MIN,,,,,,0.4110456197318124,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|adrian kempe|0.5|no,LAK@MIN,,,,,,0.4324228695985066,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|blake coleman|2.5|yes,LAK@MIN,,,,,,0.37036778031967105,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|quinton byfield|0.5|yes,LAK@MIN,0.47,0.48,0.475,candle,0.0,0.4977597654167582,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|artemi panarin|0.5|no,LAK@MIN,,,,,,0.3690446653593862,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|quinn hughes|2.5|yes,LAK@MIN,,,,,,0.46878765056355093,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|maxim shabanov|0.5|yes,LAK@MIN,,,,,,0.43565210675575,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|kirill kaprizov|2.5|no,LAK@MIN,,,,,,0.42753701123094867,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|blake coleman|0.5|yes,LAK@MIN,,,,,,0.4020351291037719,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|ryan hartman|0.5|yes,LAK@MIN,,,,,,0.44582631543951334,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|quinton byfield|2.5|yes,LAK@MIN,,,,,,0.37036778031967105,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|ryan hartman|2.5|yes,LAK@MIN,,,,,,0.38751383053299265,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|matt boldy|3.5|yes,LAK@MIN,,,,,,0.4567019794890118,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|brandt clarke|1.5|no,LAK@MIN,,,,,,0.48100912698938614,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|joel eriksson ek|2.5|no,LAK@MIN,,,,,,0.45124352919264166,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|bobby brink|0.5|yes,LAK@MIN,,,,,,0.35550388937736827,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|p1_total||1.5|no,LAK@MIN,0.47,0.48,0.475,candle,0.0,0.48239759988539044,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|maxim shabanov|1.5|yes,LAK@MIN,,,,,,0.49164488172937776,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|brandt clarke|0.5|yes,LAK@MIN,,,,,,0.3917333819353326,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|alex laferriere|0.5|no,LAK@MIN,0.48,0.49,0.485,candle,1.0,0.48347295800639933,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|brock faber|0.5|yes,LAK@MIN,,,,,,0.40385080525541167,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|alex laferriere|0.5|yes,LAK@MIN,0.51,0.52,0.515,candle,1.0,0.5165270419936007,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|alex laferriere|2.5|yes,LAK@MIN,,,,,,0.5289747037251118,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|alex laferriere|2.5|no,LAK@MIN,,,,,,0.4710252962748882,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|adrian kempe|2.5|yes,LAK@MIN,,,,,,0.48548213791308764,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|artemi panarin|2.5|no,LAK@MIN,,,,,,0.5389142706646185,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|artemi panarin|2.5|yes,LAK@MIN,,,,,,0.4610857293353815,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|adrian kempe|2.5|no,LAK@MIN,,,,,,0.5145178620869124,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|quinton byfield|0.5|yes,LAK@MIN,,,,,,0.4977597654167582,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|quinton byfield|0.5|no,LAK@MIN,,,,,,0.5022402345832417,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|alex laferriere|0.5|yes,LAK@MIN,,,,,,0.5165270419936007,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|alex laferriere|0.5|no,LAK@MIN,,,,,,0.48347295800639933,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|p1_total||1.5|yes,LAK@MIN,0.52,0.53,0.525,candle,0.0,0.5176024001146096,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|quinton byfield|0.5|no,LAK@MIN,0.52,0.53,0.525,candle,0.0,0.5022402345832417,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|adrian kempe|0.5|yes,LAK@MIN,0.55,0.56,0.555,candle,0.0,0.5675771304014934,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|total||5.5|yes,LAK@MIN,0.55,0.56,0.555,candle,0.0,0.5525503401902947,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|quinn hughes|2.5|no,LAK@MIN,,,,,,0.5312123494364491,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|brandt clarke|1.5|no,LAK@MIN,,,,,,0.48100912698938614,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_points|quinton byfield|0.5|yes,LAK@MIN,,,,,,0.4977597654167582,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|adrian kempe|2.5|no,LAK@MIN,,,,,,0.5145178620869124,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|adrian kempe|2.5|yes,LAK@MIN,,,,,,0.48548213791308764,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|artemi panarin|2.5|no,LAK@MIN,,,,,,0.5389142706646185,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|artemi panarin|2.5|yes,LAK@MIN,,,,,,0.4610857293353815,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|alex laferriere|2.5|yes,LAK@MIN,,,,,,0.5289747037251118,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_points|quinton byfield|0.5|no,LAK@MIN,,,,,,0.5022402345832417,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_points|alex laferriere|0.5|no,LAK@MIN,,,,,,0.48347295800639933,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_points|alex laferriere|0.5|yes,LAK@MIN,,,,,,0.5165270419936007,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|maxim shabanov|1.5|yes,LAK@MIN,,,,,,0.49164488172937776,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|maxim shabanov|1.5|no,LAK@MIN,,,,,,0.5083551182706223,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|brandt clarke|1.5|yes,LAK@MIN,,,,,,0.5189908730106139,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|alex laferriere|2.5|no,LAK@MIN,,,,,,0.4710252962748882,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|quinn hughes|2.5|yes,LAK@MIN,,,,,,0.46878765056355093,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|matt boldy|3.5|yes,LAK@MIN,,,,,,0.4567019794890118,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|LAK@MIN|player_sog|matt boldy|3.5|no,LAK@MIN,,,,,,0.5432980205109882,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|blake coleman|0.5|no,LAK@MIN,0.57,0.58,0.575,candle,1.0,0.5979648708962281,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|ryan hartman|0.5|no,LAK@MIN,0.56,0.57,0.565,candle,0.0,0.5541736845604867,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|maxim shabanov|1.5|no,LAK@MIN,,,,,,0.5083551182706223,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|matt boldy|3.5|no,LAK@MIN,,,,,,0.5432980205109882,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|brandt clarke|1.5|yes,LAK@MIN,,,,,,0.5189908730106139,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|joel eriksson ek|2.5|yes,LAK@MIN,,,,,,0.5487564708073583,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|spread|MIN|1.5|no,LAK@MIN,0.57,0.58,0.575,candle,0.0,0.581315068524327,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|brock faber|0.5|no,LAK@MIN,0.57,0.59,0.58,candle,0.0,0.5961491947445883,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|joel eriksson ek|0.5|yes,LAK@MIN,0.6,0.61,0.605,candle,1.0,0.6044938039932303,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|blake coleman|0.5|no,LAK@MIN,,,,,,0.5979648708962281,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|ryan hartman|0.5|no,LAK@MIN,,,,,,0.5541736845604867,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|kirill kaprizov|2.5|yes,LAK@MIN,,,,,,0.5724629887690513,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|quinn hughes|2.5|no,LAK@MIN,,,,,,0.5312123494364491,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|adrian kempe|0.5|yes,LAK@MIN,,,,,,0.5675771304014934,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|brandt clarke|0.5|no,LAK@MIN,0.59,0.61,0.6,candle,0.0,0.6082666180646674,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|maxim shabanov|0.5|no,LAK@MIN,,,,,,0.56434789324425,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|mats zuccarello|1.5|no,LAK@MIN,,,,,,0.5889543802681876,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|artemi panarin|0.5|yes,LAK@MIN,0.61,0.63,0.62,candle,0.0,0.6309553346406138,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|mats zuccarello|0.5|no,LAK@MIN,0.6,0.62,0.61,candle,1.0,0.6222928210344936,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|kirill kaprizov|1.5|no,LAK@MIN,0.61,0.62,0.615,candle,0.0,0.6044938039932303,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|bobby brink|0.5|no,LAK@MIN,0.61,0.63,0.62,candle,1.0,0.6444961106226317,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|joel eriksson ek|0.5|yes,LAK@MIN,,,,,,0.6044938039932303,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|kevin fiala|1.5|yes,LAK@MIN,,,,,,0.5961491947445885,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|mats zuccarello|0.5|no,LAK@MIN,,,,,,0.6222928210344936,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|brock faber|1.5|yes,LAK@MIN,,,,,,0.6109147511387446,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|brock faber|0.5|no,LAK@MIN,,,,,,0.5961491947445883,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|brandt clarke|0.5|no,LAK@MIN,,,,,,0.6082666180646674,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|kirill kaprizov|1.5|no,LAK@MIN,,,,,,0.6044938039932303,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|bobby brink|0.5|no,LAK@MIN,,,,,,0.6444961106226317,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|ml|MIN|nan|yes,LAK@MIN,0.66,0.67,0.665,candle,0.0,0.6566088865351902,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|ryan hartman|2.5|no,LAK@MIN,,,,,,0.6124861694670074,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|quinton byfield|2.5|no,LAK@MIN,,,,,,0.629632219680329,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_sog|blake coleman|2.5|no,LAK@MIN,,,,,,0.629632219680329,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|artemi panarin|0.5|yes,LAK@MIN,,,,,,0.6309553346406138,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|ml|LAK|nan|no,LAK@MIN,0.66,0.67,0.665,candle,0.0,0.65660888653519,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|quinn hughes|1.5|no,LAK@MIN,,,,,,0.6632189307421554,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|matt boldy|1.5|no,LAK@MIN,0.66,0.68,0.67,candle,0.0,0.6773835932470631,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|quinn hughes|1.5|no,LAK@MIN,0.65,0.67,0.66,candle,0.0,0.6632189307421554,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|erik gustafsson|0.5|no,LAK@MIN,0.68,0.71,0.6950000000000001,candle,0.0,0.6629980325954609,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|LAK@MIN|player_points|matt boldy|1.5|no,LAK@MIN,,,,,,0.6773835932470631,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|trevor moore|0.5|no,LAK@MIN,0.69,0.7,0.695,candle,6.0,0.6987067671533091,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|LAK@MIN|player_points|drew doughty|0.5|no,LAK@MIN,0.76,0.79,0.775,candle,0.0,0.767297553075126,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|nick suzuki|0.5|no,MTL@CBJ,0.32,0.33,0.325,candle,1.0,0.3226164067529368,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|noah dobson|0.5|yes,MTL@CBJ,0.35,0.36,0.355,candle,1.0,0.33972015196293404,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|spread|MTL|1.5|yes,MTL@CBJ,0.37,0.38,0.375,candle,0.0,0.3705117588649203,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|cole caufield|0.5|no,MTL@CBJ,0.37,0.38,0.375,candle,0.0,0.383852335469969,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|lane hutson|0.5|no,MTL@CBJ,0.37,0.38,0.375,candle,1.0,0.3807086475713988,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|dylan larkin|0.5|no,MTL@CBJ,0.39,0.4,0.395,candle,4.0,0.3875138305329925,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|ml|MTL|nan|no,MTL@CBJ,0.39,0.4,0.395,candle,0.0,0.39760123904837663,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|ml|CBJ|nan|yes,MTL@CBJ,0.39,0.4,0.395,candle,0.0,0.3976012390483766,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|nick suzuki|0.5|no,MTL@CBJ,,,,,,0.3226164067529368,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|zach werenski|0.5|no,MTL@CBJ,0.38,0.39,0.385,candle,6.0,0.383852335469969,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|valeri nichushkin|0.5|yes,MTL@CBJ,0.41,0.42,0.415,candle,1.0,0.3890852488612556,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|noah dobson|0.5|yes,MTL@CBJ,,,,,,0.33972015196293404,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|total||5.5|no,MTL@CBJ,0.44,0.45,0.445,candle,0.0,0.44674294684337734,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|juraj slafkovsky|0.5|no,MTL@CBJ,0.44,0.45,0.445,candle,1.0,0.4493361435062362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|lane hutson|1.5|no,MTL@CBJ,,,,,,0.41669493857595097,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|nick suzuki|2.5|yes,MTL@CBJ,,,,,,0.41669493857595097,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|zach werenski|0.5|no,MTL@CBJ,,,,,,0.383852335469969,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|zach werenski|3.5|yes,MTL@CBJ,,,,,,0.39550619600676973,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|p1_total||1.5|no,MTL@CBJ,0.44,0.46,0.45,candle,0.0,0.4514108228168804,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|sean monahan|1.5|yes,MTL@CBJ,,,,,,0.4598475939015176,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|valeri nichushkin|0.5|yes,MTL@CBJ,,,,,,0.3890852488612556,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|noah dobson|2.5|yes,MTL@CBJ,,,,,,0.37552177383199536,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|alex newhook|1.5|yes,MTL@CBJ,,,,,,0.43539253363500774,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|charlie coyle|0.5|yes,MTL@CBJ,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|lane hutson|0.5|no,MTL@CBJ,,,,,,0.3807086475713988,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|charlie coyle|1.5|no,MTL@CBJ,,,,,,0.44127700111107226,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|adam fantilli|0.5|yes,MTL@CBJ,0.46,0.48,0.47,candle,0.0,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|matthew knies|1.5|no,MTL@CBJ,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|kent johnson|2.5|yes,MTL@CBJ,,,,,,0.3825541548733924,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|adam fantilli|2.5|yes,MTL@CBJ,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|cole caufield|2.5|no,MTL@CBJ,,,,,,0.45573220514560486,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|cole caufield|0.5|no,MTL@CBJ,,,,,,0.383852335469969,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|matthew knies|0.5|no,MTL@CBJ,0.48,0.49,0.485,candle,1.0,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|charlie coyle|0.5|yes,MTL@CBJ,0.48,0.49,0.485,candle,0.0,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|dylan larkin|0.5|no,MTL@CBJ,,,,,,0.3875138305329925,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|juraj slafkovsky|0.5|no,MTL@CBJ,,,,,,0.4493361435062362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|valeri nichushkin|1.5|no,MTL@CBJ,,,,,,0.47204754827767115,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|matthew knies|0.5|no,MTL@CBJ,,,,,,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|juraj slafkovsky|2.5|yes,MTL@CBJ,,,,,,0.4302318315742409,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|kent johnson|0.5|no,MTL@CBJ,0.47,0.48,0.475,candle,1.0,0.46878765056355076,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|kent johnson|0.5|yes,MTL@CBJ,0.52,0.53,0.525,candle,1.0,0.5312123494364492,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|ivan provorov|1.5|yes,MTL@CBJ,,,,,,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|ivan provorov|1.5|no,MTL@CBJ,,,,,,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|kent johnson|0.5|yes,MTL@CBJ,,,,,,0.5312123494364492,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|kent johnson|0.5|no,MTL@CBJ,,,,,,0.46878765056355076,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|adam fantilli|0.5|yes,MTL@CBJ,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|dylan larkin|2.5|no,MTL@CBJ,,,,,,0.494493774937512,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|dylan larkin|2.5|yes,MTL@CBJ,,,,,,0.505506225062488,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|charlie coyle|0.5|no,MTL@CBJ,0.51,0.52,0.515,candle,0.0,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|matthew knies|0.5|yes,MTL@CBJ,0.51,0.52,0.515,candle,1.0,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|adam fantilli|0.5|no,MTL@CBJ,0.52,0.54,0.53,candle,0.0,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|p1_total||1.5|yes,MTL@CBJ,0.54,0.56,0.55,candle,0.0,0.5485891771831196,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|valeri nichushkin|1.5|yes,MTL@CBJ,,,,,,0.5279524517223289,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|juraj slafkovsky|0.5|yes,MTL@CBJ,,,,,,0.5506638564937638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|juraj slafkovsky|0.5|yes,MTL@CBJ,0.55,0.56,0.555,candle,1.0,0.5506638564937638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_sog|dylan larkin|2.5|yes,MTL@CBJ,,,,,,0.505506225062488,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|charlie coyle|0.5|no,MTL@CBJ,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|adam fantilli|0.5|yes,MTL@CBJ,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_sog|dylan larkin|2.5|no,MTL@CBJ,,,,,,0.494493774937512,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|adam fantilli|0.5|no,MTL@CBJ,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|charlie coyle|0.5|yes,MTL@CBJ,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|kent johnson|0.5|no,MTL@CBJ,,,,,,0.46878765056355076,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|kent johnson|0.5|yes,MTL@CBJ,,,,,,0.5312123494364492,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|matthew knies|0.5|no,MTL@CBJ,,,,,,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_points|matthew knies|0.5|yes,MTL@CBJ,,,,,,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_sog|valeri nichushkin|1.5|yes,MTL@CBJ,,,,,,0.5279524517223289,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_sog|ivan provorov|1.5|no,MTL@CBJ,,,,,,0.4887959885212432,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_sog|ivan provorov|1.5|yes,MTL@CBJ,,,,,,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|MTL@CBJ|player_sog|valeri nichushkin|1.5|no,MTL@CBJ,,,,,,0.47204754827767115,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|total||5.5|yes,MTL@CBJ,0.55,0.56,0.555,candle,0.0,0.5532570531566227,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|matthew knies|0.5|yes,MTL@CBJ,,,,,,0.5112040114787568,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|cole caufield|2.5|yes,MTL@CBJ,,,,,,0.5442677948543951,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|matthew knies|1.5|yes,MTL@CBJ,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|adam fantilli|2.5|no,MTL@CBJ,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|valeri nichushkin|0.5|no,MTL@CBJ,0.58,0.59,0.585,candle,1.0,0.6109147511387444,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|charlie coyle|0.5|no,MTL@CBJ,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|zach werenski|0.5|yes,MTL@CBJ,0.61,0.62,0.615,candle,6.0,0.616147664530031,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|sean monahan|1.5|no,MTL@CBJ,,,,,,0.5401524060984824,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|ml|MTL|nan|yes,MTL@CBJ,0.6,0.61,0.605,candle,0.0,0.6023987609516234,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|dylan larkin|0.5|yes,MTL@CBJ,0.6,0.61,0.605,candle,4.0,0.6124861694670075,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|ml|CBJ|nan|no,MTL@CBJ,0.6,0.61,0.605,candle,0.0,0.6023987609516235,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|charlie coyle|1.5|yes,MTL@CBJ,,,,,,0.5587229988889277,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|valeri nichushkin|0.5|no,MTL@CBJ,,,,,,0.6109147511387444,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|lane hutson|0.5|yes,MTL@CBJ,0.62,0.63,0.625,candle,1.0,0.6192913524286012,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|zach werenski|3.5|no,MTL@CBJ,,,,,,0.6044938039932303,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|spread|MTL|1.5|no,MTL@CBJ,0.62,0.63,0.625,candle,0.0,0.6294882411350797,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|cole caufield|0.5|yes,MTL@CBJ,0.62,0.63,0.625,candle,0.0,0.616147664530031,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|lane hutson|1.5|yes,MTL@CBJ,,,,,,0.583305061424049,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|nick suzuki|2.5|no,MTL@CBJ,,,,,,0.583305061424049,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|juraj slafkovsky|2.5|no,MTL@CBJ,,,,,,0.5697681684257592,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|noah dobson|0.5|no,MTL@CBJ,0.64,0.65,0.645,candle,1.0,0.660279848037066,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|kent johnson|2.5|no,MTL@CBJ,,,,,,0.6174458451266076,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|cole caufield|0.5|yes,MTL@CBJ,,,,,,0.616147664530031,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|dylan larkin|0.5|yes,MTL@CBJ,,,,,,0.6124861694670075,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|lane hutson|0.5|yes,MTL@CBJ,,,,,,0.6192913524286012,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|alex newhook|1.5|no,MTL@CBJ,,,,,,0.5646074663649923,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_sog|noah dobson|2.5|no,MTL@CBJ,,,,,,0.6244782261680046,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|zach werenski|0.5|yes,MTL@CBJ,,,,,,0.616147664530031,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|MTL@CBJ|player_points|nick suzuki|0.5|yes,MTL@CBJ,0.67,0.68,0.675,candle,1.0,0.6773835932470632,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|noah dobson|0.5|no,MTL@CBJ,,,,,,0.660279848037066,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|MTL@CBJ|player_points|nick suzuki|0.5|yes,MTL@CBJ,,,,,,0.6773835932470632,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|cody glass|0.5|yes,NJD@NYR,0.25,0.26,0.255,candle,0.0,0.2401895499432345,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|evan rodrigues|0.5|yes,NJD@NYR,0.31,0.33,0.32,candle,1.0,0.32969873800539073,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|jack hughes|1.5|yes,NJD@NYR,0.36,0.38,0.37,candle,0.0,0.37770717896550643,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|spread|NJD|1.5|yes,NJD@NYR,0.37,0.38,0.375,candle,0.0,0.37332329989478413,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|nico hischier|0.5|no,NJD@NYR,0.38,0.39,0.385,candle,7.0,0.3656783058868516,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|anthony mantha|0.5|yes,NJD@NYR,0.38,0.4,0.39,candle,0.0,0.40385080525541167,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|dougie hamilton|0.5|yes,NJD@NYR,0.4,0.41,0.405,candle,1.0,0.39550619600676973,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|ml|NYR|nan|yes,NJD@NYR,0.41,0.42,0.415,candle,0.0,0.4083149864254688,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|ml|NJD|nan|no,NJD@NYR,0.41,0.42,0.415,candle,0.0,0.4083149864254687,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|gabe perreault|0.5|yes,NJD@NYR,0.41,0.45,0.43,candle,0.0,0.46980306747531037,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|mika zibanejad|0.5|no,NJD@NYR,0.42,0.44,0.43,candle,0.0,0.43565210675574984,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|pavel dorofeyev|0.5|yes,NJD@NYR,0.43,0.45,0.44,candle,0.0,0.4392579960949788,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|p1_total||1.5|no,NJD@NYR,0.43,0.44,0.435,candle,0.0,0.4442827475634181,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|j t miller|0.5|no,NJD@NYR,0.43,0.44,0.435,candle,0.0,0.4038508052554115,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|timo meier|0.5|no,NJD@NYR,0.42,0.43,0.425,candle,1.0,0.42595302205891217,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|luke hughes|0.5|no,NJD@NYR,0.44,0.45,0.445,candle,1.0,0.4392579960949785,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|vladimir tarasenko|1.5|yes,NJD@NYR,,,,,,0.4129615173923152,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|j t miller|0.5|no,NJD@NYR,,,,,,0.4038508052554115,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|dougie hamilton|2.5|yes,NJD@NYR,,,,,,0.4125727301166773,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|jesper bratt|0.5|no,NJD@NYR,0.46,0.47,0.46499999999999997,candle,1.0,0.4724269137319089,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|adam fox|0.5|no,NJD@NYR,0.45,0.47,0.45999999999999996,candle,0.0,0.44630677582075406,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|evan rodrigues|1.5|yes,NJD@NYR,,,,,,0.42937558706724593,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|nico hischier|0.5|no,NJD@NYR,,,,,,0.3656783058868516,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|will cuylle|1.5|no,NJD@NYR,,,,,,0.43837366505513975,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|tye kartye|1.5|yes,NJD@NYR,,,,,,0.45222217935937903,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|luke hughes|0.5|no,NJD@NYR,,,,,,0.4392579960949785,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|alexis lafreniere|0.5|no,NJD@NYR,0.46,0.48,0.47,candle,0.0,0.44582631543951323,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|jack hughes|3.5|yes,NJD@NYR,,,,,,0.44017298355747725,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|timo meier|0.5|no,NJD@NYR,,,,,,0.42595302205891217,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|mika zibanejad|0.5|no,NJD@NYR,,,,,,0.43565210675574984,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|gabe perreault|0.5|yes,NJD@NYR,,,,,,0.46980306747531037,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|connor brown|1.5|no,NJD@NYR,,,,,,0.41669493857595097,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|timo meier|2.5|no,NJD@NYR,,,,,,0.4324228695985066,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|pavel dorofeyev|2.5|yes,NJD@NYR,,,,,,0.45454254417645334,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|luke hughes|2.5|yes,NJD@NYR,,,,,,0.476531314912484,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|gabe perreault|1.5|no,NJD@NYR,,,,,,0.45357916385292485,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|adam fox|0.5|no,NJD@NYR,,,,,,0.44630677582075406,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|connor brown|0.5|no,NJD@NYR,0.48,0.49,0.485,candle,1.0,0.4854821379130875,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|pavel dorofeyev|0.5|yes,NJD@NYR,,,,,,0.4392579960949788,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|alexis lafreniere|0.5|no,NJD@NYR,,,,,,0.44582631543951323,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|adam fox|1.5|yes,NJD@NYR,,,,,,0.4962593972738856,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|jesper bratt|0.5|no,NJD@NYR,,,,,,0.4724269137319089,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|luke evangelista|1.5|no,NJD@NYR,,,,,,0.3875138305329925,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|jack hughes|1.5|yes,NJD@NYR,,,,,,0.37770717896550643,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|alexis lafreniere|2.5|yes,NJD@NYR,,,,,,0.4087720613950305,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|anthony mantha|0.5|yes,NJD@NYR,,,,,,0.40385080525541167,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|vladislav gavrikov|1.5|yes,NJD@NYR,,,,,,0.4299965612146793,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|j t miller|1.5|no,NJD@NYR,,,,,,0.383852335469969,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|mika zibanejad|2.5|yes,NJD@NYR,,,,,,0.37047156717415386,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|arseny gritsyuk|0.5|no,NJD@NYR,0.49,0.5,0.495,candle,4.0,0.5134463767111876,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|total||6.5|yes,NJD@NYR,0.49,0.5,0.495,candle,0.0,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|arseny gritsyuk|2.5|yes,NJD@NYR,,,,,,0.36555276969379014,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|nico hischier|2.5|yes,NJD@NYR,,,,,,0.40385080525541167,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|dougie hamilton|0.5|yes,NJD@NYR,,,,,,0.39550619600676973,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|luke evangelista|0.5|no,NJD@NYR,0.5,0.51,0.505,candle,1.0,0.5112040114787566,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|luke evangelista|0.5|yes,NJD@NYR,0.49,0.5,0.495,candle,1.0,0.4887959885212434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|total||6.5|no,NJD@NYR,0.5,0.51,0.505,candle,0.0,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|arseny gritsyuk|0.5|yes,NJD@NYR,0.5,0.51,0.505,candle,4.0,0.4865536232888124,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|luke evangelista|0.5|yes,NJD@NYR,,,,,,0.4887959885212434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|luke evangelista|0.5|no,NJD@NYR,,,,,,0.5112040114787566,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|arseny gritsyuk|0.5|no,NJD@NYR,,,,,,0.5134463767111876,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|jesper bratt|1.5|no,NJD@NYR,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|arseny gritsyuk|0.5|yes,NJD@NYR,,,,,,0.4865536232888124,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|connor brown|0.5|no,NJD@NYR,,,,,,0.4854821379130875,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|connor brown|0.5|yes,NJD@NYR,,,,,,0.5145178620869125,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|jesper bratt|1.5|yes,NJD@NYR,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|connor brown|0.5|yes,NJD@NYR,0.51,0.52,0.515,candle,1.0,0.5145178620869125,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|alexis lafreniere|0.5|yes,NJD@NYR,0.52,0.54,0.53,candle,0.0,0.5541736845604868,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|adam fox|0.5|yes,NJD@NYR,0.53,0.55,0.54,candle,0.0,0.5536932241792459,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|jesper bratt|0.5|yes,NJD@NYR,0.53,0.54,0.535,candle,1.0,0.5275730862680911,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|adam fox|1.5|no,NJD@NYR,,,,,,0.5037406027261144,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|pavel dorofeyev|0.5|no,NJD@NYR,,,,,,0.5607420039050213,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|alexis lafreniere|0.5|yes,NJD@NYR,,,,,,0.5541736845604868,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|jesper bratt|0.5|yes,NJD@NYR,,,,,,0.5275730862680911,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|luke hughes|0.5|yes,NJD@NYR,0.55,0.56,0.555,candle,1.0,0.5607420039050215,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|luke evangelista|0.5|yes,NJD@NYR,,,,,,0.4887959885212434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|jesper bratt|0.5|no,NJD@NYR,,,,,,0.4724269137319089,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|jesper bratt|0.5|yes,NJD@NYR,,,,,,0.5275730862680911,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|connor brown|0.5|no,NJD@NYR,,,,,,0.4854821379130875,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|connor brown|0.5|yes,NJD@NYR,,,,,,0.5145178620869125,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|luke evangelista|0.5|no,NJD@NYR,,,,,,0.5112040114787566,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|arseny gritsyuk|0.5|yes,NJD@NYR,,,,,,0.4865536232888124,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_points|arseny gritsyuk|0.5|no,NJD@NYR,,,,,,0.5134463767111876,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_sog|jesper bratt|1.5|yes,NJD@NYR,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_sog|jesper bratt|1.5|no,NJD@NYR,,,,,,0.5,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_sog|adam fox|1.5|yes,NJD@NYR,,,,,,0.4962593972738856,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|NJD@NYR|player_sog|adam fox|1.5|no,NJD@NYR,,,,,,0.5037406027261144,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|p1_total||1.5|yes,NJD@NYR,0.56,0.57,0.565,candle,0.0,0.5557172524365819,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|gabe perreault|0.5|no,NJD@NYR,0.55,0.59,0.5700000000000001,candle,0.0,0.5301969325246896,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|mika zibanejad|0.5|yes,NJD@NYR,0.56,0.58,0.5700000000000001,candle,0.0,0.5643478932442502,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|pavel dorofeyev|0.5|no,NJD@NYR,0.55,0.57,0.56,candle,0.0,0.5607420039050213,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|j t miller|0.5|yes,NJD@NYR,0.56,0.57,0.565,candle,0.0,0.5961491947445885,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|adam fox|0.5|yes,NJD@NYR,,,,,,0.5536932241792459,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|timo meier|0.5|yes,NJD@NYR,0.57,0.58,0.575,candle,1.0,0.5740469779410878,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|luke hughes|2.5|no,NJD@NYR,,,,,,0.523468685087516,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|ml|NJD|nan|yes,NJD@NYR,0.58,0.59,0.585,candle,0.0,0.5916850135745313,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|ml|NYR|nan|no,NJD@NYR,0.58,0.59,0.585,candle,0.0,0.5916850135745312,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|gabe perreault|0.5|no,NJD@NYR,,,,,,0.5301969325246896,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|pavel dorofeyev|2.5|no,NJD@NYR,,,,,,0.5454574558235467,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|jack hughes|3.5|no,NJD@NYR,,,,,,0.5598270164425228,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|will cuylle|1.5|yes,NJD@NYR,,,,,,0.5616263349448603,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|luke hughes|0.5|yes,NJD@NYR,,,,,,0.5607420039050215,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|tye kartye|1.5|no,NJD@NYR,,,,,,0.547777820640621,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|dougie hamilton|0.5|no,NJD@NYR,0.59,0.6,0.595,candle,1.0,0.6044938039932303,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|anthony mantha|0.5|no,NJD@NYR,0.6,0.62,0.61,candle,0.0,0.5961491947445883,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|gabe perreault|1.5|yes,NJD@NYR,,,,,,0.5464208361470752,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|timo meier|2.5|yes,NJD@NYR,,,,,,0.5675771304014934,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|mika zibanejad|0.5|yes,NJD@NYR,,,,,,0.5643478932442502,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|timo meier|0.5|yes,NJD@NYR,,,,,,0.5740469779410878,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|connor brown|1.5|yes,NJD@NYR,,,,,,0.583305061424049,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|evan rodrigues|1.5|no,NJD@NYR,,,,,,0.570624412932754,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|nico hischier|0.5|yes,NJD@NYR,0.61,0.62,0.615,candle,7.0,0.6343216941131484,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|j t miller|0.5|yes,NJD@NYR,,,,,,0.5961491947445885,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|dougie hamilton|2.5|no,NJD@NYR,,,,,,0.5874272698833227,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|spread|NJD|1.5|no,NJD@NYR,0.62,0.63,0.625,candle,0.0,0.6266767001052158,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|vladimir tarasenko|1.5|no,NJD@NYR,,,,,,0.5870384826076849,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|jack hughes|1.5|no,NJD@NYR,0.62,0.64,0.63,candle,0.0,0.6222928210344936,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|alexis lafreniere|2.5|no,NJD@NYR,,,,,,0.5912279386049695,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|j t miller|1.5|yes,NJD@NYR,,,,,,0.616147664530031,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|anthony mantha|0.5|no,NJD@NYR,,,,,,0.5961491947445883,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|dougie hamilton|0.5|no,NJD@NYR,,,,,,0.6044938039932303,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|vladislav gavrikov|1.5|no,NJD@NYR,,,,,,0.5700034387853208,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|nico hischier|2.5|no,NJD@NYR,,,,,,0.5961491947445883,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|jack hughes|1.5|no,NJD@NYR,,,,,,0.6222928210344936,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|mika zibanejad|2.5|no,NJD@NYR,,,,,,0.6295284328258461,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|arseny gritsyuk|2.5|no,NJD@NYR,,,,,,0.6344472303062099,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_sog|luke evangelista|1.5|yes,NJD@NYR,,,,,,0.6124861694670075,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|NJD@NYR|player_points|nico hischier|0.5|yes,NJD@NYR,,,,,,0.6343216941131484,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|evan rodrigues|0.5|no,NJD@NYR,0.67,0.69,0.6799999999999999,candle,1.0,0.6703012619946093,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|NJD@NYR|player_points|cody glass|0.5|no,NJD@NYR,0.74,0.75,0.745,candle,0.0,0.7598104500567655,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|SJS@SEA|player_points|jacob trouba|0.5|yes,SJS@SEA,0.28,0.32,0.30000000000000004,candle,0.0,0.3038001108604034,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|spread|SJS|1.5|yes,SJS@SEA,0.32,0.33,0.325,candle,0.0,0.31960929187559123,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|dmitry orlov|0.5|yes,SJS@SEA,0.36,0.37,0.365,candle,0.0,0.3490085948109166,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|bobby mcmann|0.5|yes,SJS@SEA,0.38,0.4,0.39,candle,0.0,0.3762962986172152,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|matthew wood|0.5|yes,SJS@SEA,0.37,0.39,0.38,candle,0.0,0.38967926573836953,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|collin graf|0.5|yes,SJS@SEA,0.25,0.38,0.315,candle,0.0,0.4058489473650739,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|kiefer sherwood|0.5|yes,SJS@SEA,0.35,0.41,0.38,candle,0.0,0.39207169404597564,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|p1_total||1.5|no,SJS@SEA,0.38,0.39,0.385,candle,0.0,0.39503531675601555,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|will smith|0.5|no,SJS@SEA,0.36,0.38,0.37,candle,0.0,0.4038508052554115,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|michael misa|0.5|yes,SJS@SEA,0.41,0.44,0.425,candle,0.0,0.42305316710022633,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|macklin celebrini|1.5|yes,SJS@SEA,0.42,0.45,0.435,candle,0.0,0.4392579960949788,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|luca cagnoni|0.5|yes,SJS@SEA,0.41,0.42,0.415,candle,0.0,0.4140649548636218,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|jordan eberle|0.5|no,SJS@SEA,0.4,0.42,0.41000000000000003,candle,0.0,0.40623533228704123,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|ivar stenberg|0.5|no,SJS@SEA,0.4,0.68,0.54,candle,0.0,0.3938803038608255,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|matty beniers|0.5|no,SJS@SEA,0.44,0.46,0.45,candle,0.0,0.42595302205891217,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|tyler toffoli|0.5|yes,SJS@SEA,0.43,0.45,0.44,candle,0.0,0.43635451655530266,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|total||6.5|no,SJS@SEA,0.42,0.43,0.425,candle,0.0,0.43429832515075695,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|matthew wood|0.5|yes,SJS@SEA,,,,,,0.38967926573836953,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|matty beniers|1.5|no,SJS@SEA,,,,,,0.39704378186544864,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|jordan eberle|1.5|no,SJS@SEA,,,,,,0.3867738372500048,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|ivar stenberg|1.5|no,SJS@SEA,,,,,,0.4038508052554115,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|will smith|0.5|no,SJS@SEA,,,,,,0.4038508052554115,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|vince dunn|1.5|no,SJS@SEA,,,,,,0.4078470894747359,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|ivar stenberg|0.5|no,SJS@SEA,,,,,,0.3938803038608255,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|mason marchment|0.5|yes,SJS@SEA,0.46,0.49,0.475,candle,0.0,0.4724269137319091,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|luca cagnoni|0.5|yes,SJS@SEA,,,,,,0.4140649548636218,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|will smith|2.5|yes,SJS@SEA,,,,,,0.42007778585515276,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|jared mccann|0.5|no,SJS@SEA,,,,,,0.43565210675574984,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|kiefer sherwood|0.5|yes,SJS@SEA,,,,,,0.39207169404597564,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|bobby mcmann|2.5|yes,SJS@SEA,,,,,,0.37387908753127225,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|ml|SEA|nan|yes,SJS@SEA,0.47,0.48,0.475,candle,0.0,0.4694832098992012,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|kaapo kakko|0.5|yes,SJS@SEA,0.48,0.5,0.49,candle,0.0,0.49327872882454105,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|jared mccann|0.5|no,SJS@SEA,0.44,0.46,0.45,candle,0.0,0.43565210675574984,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|tyler toffoli|1.5|no,SJS@SEA,,,,,,0.44705748619479413,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|bobby mcmann|0.5|yes,SJS@SEA,,,,,,0.3762962986172152,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|michael misa|0.5|yes,SJS@SEA,,,,,,0.42305316710022633,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|dmitry orlov|0.5|yes,SJS@SEA,,,,,,0.3490085948109166,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|matty beniers|0.5|no,SJS@SEA,,,,,,0.42595302205891217,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|kiefer sherwood|1.5|no,SJS@SEA,,,,,,0.44582631543951323,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|jordan eberle|0.5|no,SJS@SEA,,,,,,0.40623533228704123,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|tyler toffoli|0.5|yes,SJS@SEA,,,,,,0.43635451655530266,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|vince dunn|0.5|yes,SJS@SEA,0.47,0.48,0.475,candle,0.0,0.49327872882454105,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|ml|SJS|nan|no,SJS@SEA,0.47,0.48,0.475,candle,0.0,0.469483209899201,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|chandler stephenson|0.5|yes,SJS@SEA,0.49,0.51,0.5,candle,0.0,0.5067212711754592,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|kaapo kakko|0.5|yes,SJS@SEA,,,,,,0.49327872882454105,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|matthew wood|1.5|yes,SJS@SEA,,,,,,0.4917364790031997,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|mason marchment|0.5|yes,SJS@SEA,,,,,,0.4724269137319091,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|kaapo kakko|1.5|yes,SJS@SEA,,,,,,0.472162251846588,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|frederick gaudreau|1.5|yes,SJS@SEA,,,,,,0.4213239803174317,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|mason marchment|1.5|no,SJS@SEA,,,,,,0.4724269137319089,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|jared mccann|2.5|yes,SJS@SEA,,,,,,0.4257920123432041,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|brandon montour|0.5|yes,SJS@SEA,0.49,0.5,0.495,candle,0.0,0.4910376427891673,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|macklin celebrini|1.5|yes,SJS@SEA,,,,,,0.4392579960949788,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|brandon montour|2.5|yes,SJS@SEA,,,,,,0.37616343586971196,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|frederick gaudreau|0.5|yes,SJS@SEA,,,,,,0.4155791513812599,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|brandon montour|0.5|no,SJS@SEA,0.5,0.51,0.505,candle,0.0,0.5089623572108327,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|vince dunn|0.5|yes,SJS@SEA,,,,,,0.49327872882454105,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|brandon montour|0.5|yes,SJS@SEA,,,,,,0.4910376427891673,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|vince dunn|0.5|no,SJS@SEA,,,,,,0.506721271175459,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|michael kesselring|1.5|no,SJS@SEA,,,,,,0.5019051943719517,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|darnell nurse|1.5|no,SJS@SEA,,,,,,0.4704464963095908,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|luca cagnoni|1.5|yes,SJS@SEA,,,,,,0.49141300513054365,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|luca cagnoni|1.5|no,SJS@SEA,,,,,,0.5085869948694564,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|jacob trouba|1.5|yes,SJS@SEA,,,,,,0.4721058628935706,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|michael kesselring|1.5|yes,SJS@SEA,,,,,,0.4980948056280483,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|chandler stephenson|0.5|yes,SJS@SEA,,,,,,0.5067212711754592,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|chandler stephenson|0.5|no,SJS@SEA,,,,,,0.4932787288245408,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|michael misa|1.5|no,SJS@SEA,,,,,,0.522083915104262,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|michael misa|1.5|yes,SJS@SEA,,,,,,0.47791608489573795,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|brandon montour|0.5|no,SJS@SEA,,,,,,0.5089623572108327,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|darnell nurse|1.5|yes,SJS@SEA,,,,,,0.5295535036904092,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|macklin celebrini|3.5|no,SJS@SEA,,,,,,0.536689269213763,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|macklin celebrini|3.5|yes,SJS@SEA,,,,,,0.4633107307862369,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|jacob trouba|1.5|no,SJS@SEA,,,,,,0.5278941371064294,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|chandler stephenson|0.5|no,SJS@SEA,0.49,0.51,0.5,candle,0.0,0.4932787288245408,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|ml|SJS|nan|yes,SJS@SEA,0.52,0.53,0.525,candle,0.0,0.530516790100799,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|vince dunn|0.5|no,SJS@SEA,0.52,0.53,0.525,candle,0.0,0.506721271175459,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|ml|SEA|nan|no,SJS@SEA,0.52,0.53,0.525,candle,0.0,0.5305167901007988,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|jared mccann|0.5|yes,SJS@SEA,0.54,0.56,0.55,candle,0.0,0.5643478932442502,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|kaapo kakko|0.5|no,SJS@SEA,0.5,0.52,0.51,candle,0.0,0.506721271175459,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|mason marchment|0.5|no,SJS@SEA,0.51,0.54,0.525,candle,0.0,0.527573086268091,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|matthew wood|1.5|no,SJS@SEA,,,,,,0.5082635209968003,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|mason marchment|0.5|no,SJS@SEA,,,,,,0.527573086268091,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|mason marchment|1.5|yes,SJS@SEA,,,,,,0.5275730862680911,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|kaapo kakko|1.5|no,SJS@SEA,,,,,,0.527837748153412,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|kaapo kakko|0.5|no,SJS@SEA,,,,,,0.506721271175459,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|jacob trouba|1.5|no,SJS@SEA,,,,,,0.5278941371064294,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|mason marchment|1.5|no,SJS@SEA,,,,,,0.4724269137319089,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|mason marchment|1.5|yes,SJS@SEA,,,,,,0.5275730862680911,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|luca cagnoni|1.5|no,SJS@SEA,,,,,,0.5085869948694564,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|michael kesselring|1.5|yes,SJS@SEA,,,,,,0.4980948056280483,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|michael kesselring|1.5|no,SJS@SEA,,,,,,0.5019051943719517,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|vince dunn|0.5|yes,SJS@SEA,,,,,,0.49327872882454105,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|vince dunn|0.5|no,SJS@SEA,,,,,,0.506721271175459,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|mason marchment|0.5|yes,SJS@SEA,,,,,,0.4724269137319091,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|mason marchment|0.5|no,SJS@SEA,,,,,,0.527573086268091,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|kaapo kakko|0.5|yes,SJS@SEA,,,,,,0.49327872882454105,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|kaapo kakko|0.5|no,SJS@SEA,,,,,,0.506721271175459,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|chandler stephenson|0.5|no,SJS@SEA,,,,,,0.4932787288245408,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|chandler stephenson|0.5|yes,SJS@SEA,,,,,,0.5067212711754592,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|darnell nurse|1.5|no,SJS@SEA,,,,,,0.4704464963095908,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|luca cagnoni|1.5|yes,SJS@SEA,,,,,,0.49141300513054365,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|darnell nurse|1.5|yes,SJS@SEA,,,,,,0.5295535036904092,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|brandon montour|0.5|yes,SJS@SEA,,,,,,0.4910376427891673,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|macklin celebrini|3.5|yes,SJS@SEA,,,,,,0.4633107307862369,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|macklin celebrini|3.5|no,SJS@SEA,,,,,,0.536689269213763,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_points|brandon montour|0.5|no,SJS@SEA,,,,,,0.5089623572108327,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|matthew wood|1.5|yes,SJS@SEA,,,,,,0.4917364790031997,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|matthew wood|1.5|no,SJS@SEA,,,,,,0.5082635209968003,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|michael misa|1.5|yes,SJS@SEA,,,,,,0.47791608489573795,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|michael misa|1.5|no,SJS@SEA,,,,,,0.522083915104262,consensus,archive,2026-12-23T02:35:36Z,4.4
+prizepicks|SJS@SEA|player_sog|jacob trouba|1.5|yes,SJS@SEA,,,,,,0.4721058628935706,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|total||6.5|yes,SJS@SEA,0.57,0.58,0.575,candle,0.0,0.565701674849243,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|tyler toffoli|0.5|no,SJS@SEA,0.55,0.57,0.56,candle,0.0,0.5636454834446973,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|matty beniers|0.5|yes,SJS@SEA,0.54,0.56,0.55,candle,0.0,0.5740469779410878,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|tyler toffoli|0.5|no,SJS@SEA,,,,,,0.5636454834446973,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|luca cagnoni|0.5|no,SJS@SEA,0.58,0.59,0.585,candle,0.0,0.5859350451363782,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|jordan eberle|0.5|yes,SJS@SEA,0.58,0.6,0.59,candle,0.0,0.5937646677129588,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|ivar stenberg|0.5|yes,SJS@SEA,0.32,0.6,0.45999999999999996,candle,0.0,0.6061196961391745,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|michael misa|0.5|no,SJS@SEA,0.56,0.59,0.575,candle,0.0,0.5769468328997737,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|macklin celebrini|1.5|no,SJS@SEA,0.55,0.58,0.565,candle,0.0,0.5607420039050213,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|will smith|0.5|yes,SJS@SEA,0.62,0.64,0.63,candle,0.0,0.5961491947445885,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|jared mccann|0.5|yes,SJS@SEA,,,,,,0.5643478932442502,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|p1_total||1.5|yes,SJS@SEA,0.61,0.62,0.615,candle,0.0,0.6049646832439844,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|tyler toffoli|1.5|yes,SJS@SEA,,,,,,0.5529425138052059,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|jordan eberle|0.5|yes,SJS@SEA,,,,,,0.5937646677129588,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|michael misa|0.5|no,SJS@SEA,,,,,,0.5769468328997737,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|matty beniers|0.5|yes,SJS@SEA,,,,,,0.5740469779410878,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|will smith|2.5|no,SJS@SEA,,,,,,0.5799222141448472,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|luca cagnoni|0.5|no,SJS@SEA,,,,,,0.5859350451363782,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|collin graf|0.5|no,SJS@SEA,0.62,0.75,0.685,candle,0.0,0.5941510526349261,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|kiefer sherwood|0.5|no,SJS@SEA,0.59,0.65,0.62,candle,0.0,0.6079283059540244,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|bobby mcmann|0.5|no,SJS@SEA,0.6,0.62,0.61,candle,0.0,0.6237037013827849,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|matthew wood|0.5|no,SJS@SEA,0.61,0.63,0.62,candle,0.0,0.6103207342616305,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|will smith|0.5|yes,SJS@SEA,,,,,,0.5961491947445885,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|ivar stenberg|0.5|yes,SJS@SEA,,,,,,0.6061196961391745,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|jordan eberle|1.5|yes,SJS@SEA,,,,,,0.6132261627499952,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|ivar stenberg|1.5|yes,SJS@SEA,,,,,,0.5961491947445885,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|vince dunn|1.5|yes,SJS@SEA,,,,,,0.5921529105252641,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|jared mccann|2.5|no,SJS@SEA,,,,,,0.5742079876567959,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|matty beniers|1.5|yes,SJS@SEA,,,,,,0.6029562181345514,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|macklin celebrini|1.5|no,SJS@SEA,,,,,,0.5607420039050213,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|brandon montour|2.5|no,SJS@SEA,,,,,,0.6238365641302881,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|frederick gaudreau|0.5|no,SJS@SEA,,,,,,0.5844208486187401,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|dmitry orlov|0.5|no,SJS@SEA,0.63,0.64,0.635,candle,0.0,0.6509914051890834,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|matthew wood|0.5|no,SJS@SEA,,,,,,0.6103207342616305,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|frederick gaudreau|1.5|no,SJS@SEA,,,,,,0.5786760196825683,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|bobby mcmann|0.5|no,SJS@SEA,,,,,,0.6237037013827849,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_sog|bobby mcmann|2.5|no,SJS@SEA,,,,,,0.6261209124687277,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|kiefer sherwood|0.5|no,SJS@SEA,,,,,,0.6079283059540244,consensus,archive,2026-12-23T02:35:36Z,4.4
+underdog|SJS@SEA|player_points|dmitry orlov|0.5|no,SJS@SEA,,,,,,0.6509914051890834,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|spread|SJS|1.5|no,SJS@SEA,0.67,0.68,0.675,candle,0.0,0.6803907081244087,pinnacle,archive,2026-12-23T02:35:36Z,4.4
+kalshi|SJS@SEA|player_points|jacob trouba|0.5|no,SJS@SEA,0.68,0.72,0.7,candle,0.0,0.6961998891395966,consensus,archive,2026-12-23T02:35:36Z,4.4
+kalshi|STL@TBL|player_points|jake guentzel|1.5|yes,STL@TBL,0.3,0.32,0.31,candle,0.0,0.30173209504043375,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|connor mcmichael|0.5|yes,STL@TBL,0.3,0.33,0.315,candle,0.0,0.3214140426449936,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|ml|STL|nan|yes,STL@TBL,0.31,0.32,0.315,candle,0.0,0.3177378822614951,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|ml|TBL|nan|no,STL@TBL,0.31,0.32,0.315,candle,0.0,0.3177378822614949,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|victor hedman|0.5|yes,STL@TBL,0.32,0.33,0.325,candle,0.0,0.3452646048338741,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|brayden point|0.5|no,STL@TBL,0.36,0.37,0.365,candle,1.0,0.35220063099197174,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|charle edouard d astous|0.5|yes,STL@TBL,0.38,0.39,0.385,candle,0.0,0.41052060792908873,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|mason mctavish|0.5|yes,STL@TBL,0.38,0.4,0.39,candle,0.0,0.40385080525541167,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|pavel buchnevich|0.5|yes,STL@TBL,0.38,0.4,0.39,candle,0.0,0.3986931458475813,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|dylan holloway|0.5|yes,STL@TBL,0.39,0.41,0.4,candle,0.0,0.38677383725000497,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|brayden point|0.5|no,STL@TBL,,,,,,0.35220063099197174,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|victor hedman|0.5|yes,STL@TBL,,,,,,0.3452646048338741,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|ilya mikheyev|0.5|yes,STL@TBL,0.4,0.41,0.405,candle,1.0,0.4087720613950305,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|philip broberg|0.5|yes,STL@TBL,0.4,0.43,0.41500000000000004,candle,0.0,0.421699627813042,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|nikita kucherov|1.5|yes,STL@TBL,0.42,0.43,0.425,candle,0.0,0.4257920123432041,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|gage goncalves|0.5|yes,STL@TBL,0.42,0.43,0.425,candle,0.0,0.4504960980130702,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|pavel buchnevich|1.5|yes,STL@TBL,,,,,,0.34815083701061206,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|j j moser|1.5|yes,STL@TBL,,,,,,0.3642484648045936,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|spread|TBL|1.5|yes,STL@TBL,0.45,0.46,0.455,candle,0.0,0.43921892493184905,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|robert thomas|0.5|no,STL@TBL,0.44,0.46,0.45,candle,0.0,0.4442424572003739,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|mason mctavish|0.5|yes,STL@TBL,,,,,,0.40385080525541167,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|dylan holloway|1.5|no,STL@TBL,,,,,,0.41669493857595097,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|gage goncalves|0.5|yes,STL@TBL,,,,,,0.4504960980130702,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|philip broberg|0.5|yes,STL@TBL,,,,,,0.421699627813042,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|john carlson|2.5|yes,STL@TBL,,,,,,0.4567019794890118,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|mason mctavish|1.5|no,STL@TBL,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|john carlson|0.5|no,STL@TBL,0.45,0.46,0.455,candle,1.0,0.4216996278130418,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|total||5.5|no,STL@TBL,0.45,0.46,0.455,candle,0.0,0.45970936410792396,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|jake neighbours|0.5|yes,STL@TBL,0.45,0.47,0.45999999999999996,candle,0.0,0.48347295800639944,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|victor hedman|1.5|yes,STL@TBL,,,,,,0.4402420759834265,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|pavel buchnevich|0.5|yes,STL@TBL,,,,,,0.3986931458475813,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|john carlson|0.5|no,STL@TBL,,,,,,0.4216996278130418,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|jimmy snuggerud|2.5|yes,STL@TBL,,,,,,0.4097069317564287,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|nikita kucherov|1.5|yes,STL@TBL,,,,,,0.4257920123432041,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|philip broberg|1.5|yes,STL@TBL,,,,,,0.45357916385292496,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|robert thomas|0.5|no,STL@TBL,,,,,,0.4442424572003739,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|ilya mikheyev|1.5|no,STL@TBL,,,,,,0.4765313149124838,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|brayden point|2.5|yes,STL@TBL,,,,,,0.44630677582075434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|charle edouard d astous|1.5|no,STL@TBL,,,,,,0.4742946002453472,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|anthony cirelli|0.5|yes,STL@TBL,0.47,0.48,0.475,candle,15.0,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|p1_total||1.5|no,STL@TBL,0.47,0.48,0.475,candle,0.0,0.4777070595892635,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|anthony cirelli|0.5|yes,STL@TBL,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|sam o reilly|1.5|yes,STL@TBL,,,,,,0.4446193848623641,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|jake neighbours|1.5|yes,STL@TBL,,,,,,0.4437743827371401,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|jake neighbours|0.5|yes,STL@TBL,,,,,,0.48347295800639944,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|erik cernak|1.5|yes,STL@TBL,,,,,,0.38385233546996933,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|anthony cirelli|1.5|yes,STL@TBL,,,,,,0.4887959885212434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|maxwell crozier|1.5|yes,STL@TBL,,,,,,0.49705061116825033,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|nikita kucherov|3.5|yes,STL@TBL,,,,,,0.476531314912484,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|dylan holloway|0.5|yes,STL@TBL,,,,,,0.38677383725000497,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|robert thomas|1.5|yes,STL@TBL,,,,,,0.4244275899814725,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|ilya mikheyev|0.5|yes,STL@TBL,,,,,,0.4087720613950305,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|gage goncalves|1.5|yes,STL@TBL,,,,,,0.4504960980130702,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|charle edouard d astous|0.5|yes,STL@TBL,,,,,,0.41052060792908873,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|jimmy snuggerud|0.5|no,STL@TBL,0.49,0.51,0.5,candle,0.0,0.5044806110005342,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|jimmy snuggerud|0.5|yes,STL@TBL,0.49,0.51,0.5,candle,0.0,0.49551938899946574,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|jake guentzel|2.5|yes,STL@TBL,,,,,,0.5257097514378678,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|jimmy snuggerud|0.5|yes,STL@TBL,,,,,,0.49551938899946574,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|jimmy snuggerud|0.5|no,STL@TBL,,,,,,0.5044806110005342,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|jake guentzel|2.5|no,STL@TBL,,,,,,0.4742902485621322,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|p1_total||1.5|yes,STL@TBL,0.52,0.53,0.525,candle,0.0,0.5222929404107365,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|anthony cirelli|0.5|no,STL@TBL,0.52,0.53,0.525,candle,15.0,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|john carlson|0.5|yes,STL@TBL,0.54,0.55,0.545,candle,1.0,0.5783003721869582,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|total||5.5|yes,STL@TBL,0.54,0.55,0.545,candle,0.0,0.540290635892076,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|jake neighbours|0.5|no,STL@TBL,0.53,0.55,0.54,candle,0.0,0.5165270419936006,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|maxwell crozier|1.5|no,STL@TBL,,,,,,0.5029493888317497,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|gage goncalves|1.5|no,STL@TBL,,,,,,0.5495039019869298,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|anthony cirelli|1.5|no,STL@TBL,,,,,,0.5112040114787566,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|spread|TBL|1.5|no,STL@TBL,0.54,0.55,0.545,candle,0.0,0.560781075068151,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|robert thomas|0.5|yes,STL@TBL,0.54,0.56,0.55,candle,0.0,0.5557575427996261,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_points|anthony cirelli|0.5|no,STL@TBL,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|nikita kucherov|3.5|yes,STL@TBL,,,,,,0.476531314912484,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|nikita kucherov|3.5|no,STL@TBL,,,,,,0.523468685087516,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|jake guentzel|2.5|yes,STL@TBL,,,,,,0.5257097514378678,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_points|anthony cirelli|0.5|yes,STL@TBL,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_points|jimmy snuggerud|0.5|no,STL@TBL,,,,,,0.5044806110005342,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_points|jimmy snuggerud|0.5|yes,STL@TBL,,,,,,0.49551938899946574,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|jake guentzel|2.5|no,STL@TBL,,,,,,0.4742902485621322,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|anthony cirelli|1.5|no,STL@TBL,,,,,,0.5112040114787566,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|charle edouard d astous|1.5|yes,STL@TBL,,,,,,0.5257053997546528,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|anthony cirelli|1.5|yes,STL@TBL,,,,,,0.4887959885212434,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|maxwell crozier|1.5|no,STL@TBL,,,,,,0.5029493888317497,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|charle edouard d astous|1.5|no,STL@TBL,,,,,,0.4742946002453472,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|zemgus girgensons|1.5|yes,STL@TBL,,,,,,0.4504960980130702,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|zemgus girgensons|1.5|no,STL@TBL,,,,,,0.5495039019869298,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|STL@TBL|player_sog|maxwell crozier|1.5|yes,STL@TBL,,,,,,0.49705061116825033,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|nikita kucherov|3.5|no,STL@TBL,,,,,,0.523468685087516,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|jake neighbours|1.5|no,STL@TBL,,,,,,0.5562256172628599,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|anthony cirelli|0.5|no,STL@TBL,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|sam o reilly|1.5|no,STL@TBL,,,,,,0.5553806151376359,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|gage goncalves|0.5|no,STL@TBL,0.57,0.58,0.575,candle,0.0,0.5495039019869298,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|charle edouard d astous|1.5|yes,STL@TBL,,,,,,0.5257053997546528,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|ilya mikheyev|1.5|yes,STL@TBL,,,,,,0.5234686850875162,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|philip broberg|1.5|no,STL@TBL,,,,,,0.546420836147075,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|nikita kucherov|1.5|no,STL@TBL,0.57,0.58,0.575,candle,0.0,0.5742079876567959,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|ilya mikheyev|0.5|no,STL@TBL,0.59,0.6,0.595,candle,1.0,0.5912279386049695,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|philip broberg|0.5|no,STL@TBL,0.57,0.6,0.585,candle,0.0,0.578300372186958,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|brayden point|2.5|no,STL@TBL,,,,,,0.5536932241792456,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|nikita kucherov|1.5|no,STL@TBL,,,,,,0.5742079876567959,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|dylan holloway|0.5|no,STL@TBL,0.59,0.61,0.6,candle,0.0,0.6132261627499951,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|john carlson|0.5|yes,STL@TBL,,,,,,0.5783003721869582,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|jimmy snuggerud|2.5|no,STL@TBL,,,,,,0.5902930682435713,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|pavel buchnevich|0.5|no,STL@TBL,0.6,0.62,0.61,candle,0.0,0.6013068541524187,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|john carlson|2.5|no,STL@TBL,,,,,,0.5432980205109882,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|gage goncalves|0.5|no,STL@TBL,,,,,,0.5495039019869298,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|mason mctavish|1.5|yes,STL@TBL,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|robert thomas|0.5|yes,STL@TBL,,,,,,0.5557575427996261,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|victor hedman|1.5|no,STL@TBL,,,,,,0.5597579240165735,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|mason mctavish|0.5|no,STL@TBL,0.6,0.62,0.61,candle,0.0,0.5961491947445883,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|philip broberg|0.5|no,STL@TBL,,,,,,0.578300372186958,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|brayden point|0.5|yes,STL@TBL,0.63,0.64,0.635,candle,1.0,0.6477993690080283,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|charle edouard d astous|0.5|no,STL@TBL,0.61,0.62,0.615,candle,0.0,0.5894793920709113,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|dylan holloway|1.5|yes,STL@TBL,,,,,,0.583305061424049,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|mason mctavish|0.5|no,STL@TBL,,,,,,0.5961491947445883,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|charle edouard d astous|0.5|no,STL@TBL,,,,,,0.5894793920709113,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|ilya mikheyev|0.5|no,STL@TBL,,,,,,0.5912279386049695,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|dylan holloway|0.5|no,STL@TBL,,,,,,0.6132261627499951,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|robert thomas|1.5|no,STL@TBL,,,,,,0.5755724100185275,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|erik cernak|1.5|no,STL@TBL,,,,,,0.6161476645300307,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|pavel buchnevich|0.5|no,STL@TBL,,,,,,0.6013068541524187,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|victor hedman|0.5|no,STL@TBL,0.67,0.68,0.675,candle,0.0,0.6547353951661259,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|ml|TBL|nan|yes,STL@TBL,0.68,0.69,0.685,candle,0.0,0.6822621177385051,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|ml|STL|nan|no,STL@TBL,0.68,0.69,0.685,candle,0.0,0.6822621177385049,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|connor mcmichael|0.5|no,STL@TBL,0.67,0.7,0.685,candle,0.0,0.6785859573550064,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|STL@TBL|player_points|jake guentzel|1.5|no,STL@TBL,0.68,0.7,0.69,candle,0.0,0.6982679049595663,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|pavel buchnevich|1.5|no,STL@TBL,,,,,,0.6518491629893879,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_sog|j j moser|1.5|no,STL@TBL,,,,,,0.6357515351954064,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|brayden point|0.5|yes,STL@TBL,,,,,,0.6477993690080283,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|STL@TBL|player_points|victor hedman|0.5|no,STL@TBL,,,,,,0.6547353951661259,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|simon edvinsson|0.5|yes,TOR@DET,0.3,0.31,0.305,candle,0.0,0.2844244708110323,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|j t compher|0.5|yes,TOR@DET,0.33,0.34,0.335,candle,0.0,0.36044288097697913,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|easton cowan|0.5|yes,TOR@DET,0.33,0.34,0.335,candle,1.0,0.3284921883897325,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|justin faulk|0.5|yes,TOR@DET,0.36,0.37,0.365,candle,0.0,0.33394049475577214,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|spread|DET|1.5|yes,TOR@DET,0.37,0.38,0.375,candle,0.0,0.3670234568856707,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|auston matthews|0.5|no,TOR@DET,0.37,0.38,0.375,candle,0.0,0.3690446653593862,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|lucas raymond|0.5|no,TOR@DET,0.36,0.37,0.365,candle,1.0,0.36283673920508464,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|alex debrincat|0.5|no,TOR@DET,0.38,0.39,0.385,candle,0.0,0.39173338193533236,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|michael brandsegg nygard|0.5|yes,TOR@DET,0.39,0.4,0.395,candle,1.0,0.3890852488612556,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|john tavares|0.5|yes,TOR@DET,0.4,0.41,0.405,candle,0.0,0.3899210823409914,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|gavin mckenna|0.5|yes,TOR@DET,0.41,0.42,0.415,candle,1.0,0.4213239803174317,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|jack roslovic|0.5|yes,TOR@DET,0.4,0.41,0.405,candle,1.0,0.40623533228704134,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|ml|DET|nan|no,TOR@DET,0.39,0.4,0.395,candle,0.0,0.40331265478413014,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|ml|TOR|nan|yes,TOR@DET,0.38,0.4,0.39,candle,0.0,0.40331265478413014,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|easton cowan|0.5|yes,TOR@DET,,,,,,0.3284921883897325,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|j t compher|0.5|yes,TOR@DET,,,,,,0.36044288097697913,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|viktor arvidsson|0.5|no,TOR@DET,0.43,0.44,0.435,candle,0.0,0.4125727301166773,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|justin faulk|0.5|yes,TOR@DET,,,,,,0.33394049475577214,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|gavin mckenna|1.5|yes,TOR@DET,,,,,,0.4042828309192297,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|darren raddysh|2.5|yes,TOR@DET,,,,,,0.38751383053299265,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|moritz seider|2.5|yes,TOR@DET,,,,,,0.38677383725000497,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|andrew copp|0.5|yes,TOR@DET,0.45,0.47,0.45999999999999996,candle,1.0,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|viktor arvidsson|0.5|no,TOR@DET,,,,,,0.4125727301166773,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|lucas raymond|0.5|no,TOR@DET,,,,,,0.36283673920508464,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|auston matthews|2.5|no,TOR@DET,,,,,,0.44582631543951323,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|gavin mckenna|0.5|yes,TOR@DET,,,,,,0.4213239803174317,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|kirill marchenko|0.5|no,TOR@DET,0.45,0.46,0.455,candle,1.0,0.4504960980130702,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|total||5.5|no,TOR@DET,0.47,0.48,0.475,candle,0.0,0.47399290176346665,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|moritz seider|0.5|no,TOR@DET,0.46,0.47,0.46499999999999997,candle,0.0,0.4765313149124838,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|jack roslovic|0.5|yes,TOR@DET,,,,,,0.40623533228704134,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|kirill marchenko|0.5|no,TOR@DET,,,,,,0.4504960980130702,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|lucas raymond|2.5|yes,TOR@DET,,,,,,0.4514472515969499,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|emmitt finnie|0.5|no,TOR@DET,0.47,0.48,0.475,candle,0.0,0.4579067075572798,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|kirill marchenko|1.5|no,TOR@DET,,,,,,0.37985091262685966,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|moritz seider|0.5|no,TOR@DET,,,,,,0.4765313149124838,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|michael brandsegg nygard|0.5|yes,TOR@DET,,,,,,0.3890852488612556,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|andrew copp|0.5|yes,TOR@DET,,,,,,0.4613383948539638,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|auston matthews|0.5|no,TOR@DET,,,,,,0.3690446653593862,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|michael brandsegg nygard|1.5|no,TOR@DET,,,,,,0.4545425441764531,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|william nylander|0.5|yes,TOR@DET,0.49,0.5,0.495,candle,1.0,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|darren raddysh|0.5|yes,TOR@DET,0.49,0.5,0.495,candle,0.0,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|jack roslovic|1.5|no,TOR@DET,,,,,,0.4724269137319089,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|john tavares|1.5|yes,TOR@DET,,,,,,0.48347295800639944,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|emmitt finnie|1.5|no,TOR@DET,,,,,,0.39464238800807416,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|alex debrincat|0.5|no,TOR@DET,,,,,,0.39173338193533236,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|p1_total||1.5|no,TOR@DET,0.49,0.5,0.495,candle,0.0,0.4905823952063406,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|william nylander|1.5|no,TOR@DET,,,,,,0.3995765306992204,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|john tavares|0.5|yes,TOR@DET,,,,,,0.3899210823409914,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|p1_total||1.5|yes,TOR@DET,0.5,0.51,0.505,candle,0.0,0.5094176047936594,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|william nylander|0.5|yes,TOR@DET,,,,,,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|william nylander|0.5|no,TOR@DET,,,,,,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|emmitt finnie|0.5|yes,TOR@DET,,,,,,0.5420932924427202,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|emmitt finnie|0.5|no,TOR@DET,,,,,,0.4579067075572798,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|darren raddysh|0.5|yes,TOR@DET,,,,,,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|darren raddysh|0.5|no,TOR@DET,,,,,,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|alex debrincat|3.5|yes,TOR@DET,,,,,,0.502240234583242,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|alex debrincat|3.5|no,TOR@DET,,,,,,0.49775976541675804,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|justin faulk|1.5|yes,TOR@DET,,,,,,0.5278377481534121,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|justin faulk|1.5|no,TOR@DET,,,,,,0.4721622518465879,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|viktor arvidsson|2.5|no,TOR@DET,,,,,,0.4932787288245408,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|viktor arvidsson|2.5|yes,TOR@DET,,,,,,0.5067212711754592,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|andrew copp|1.5|yes,TOR@DET,,,,,,0.5212291071384377,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|andrew copp|1.5|no,TOR@DET,,,,,,0.47877089286156227,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|darren raddysh|0.5|no,TOR@DET,0.5,0.51,0.505,candle,0.0,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|william nylander|0.5|no,TOR@DET,0.5,0.51,0.505,candle,1.0,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|emmitt finnie|0.5|yes,TOR@DET,0.52,0.53,0.525,candle,0.0,0.5420932924427202,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|total||5.5|yes,TOR@DET,0.52,0.53,0.525,candle,0.0,0.5260070982365334,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|kirill marchenko|0.5|yes,TOR@DET,0.54,0.55,0.545,candle,1.0,0.5495039019869298,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|moritz seider|0.5|yes,TOR@DET,0.53,0.54,0.535,candle,0.0,0.5234686850875162,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|andrew copp|0.5|no,TOR@DET,0.53,0.55,0.54,candle,1.0,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|john tavares|1.5|no,TOR@DET,,,,,,0.5165270419936006,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|jack roslovic|1.5|yes,TOR@DET,,,,,,0.5275730862680911,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|alex debrincat|3.5|yes,TOR@DET,,,,,,0.502240234583242,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|viktor arvidsson|2.5|yes,TOR@DET,,,,,,0.5067212711754592,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|alex debrincat|3.5|no,TOR@DET,,,,,,0.49775976541675804,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|john tavares|1.5|no,TOR@DET,,,,,,0.5165270419936006,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|andrew copp|1.5|yes,TOR@DET,,,,,,0.5212291071384377,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|andrew copp|1.5|no,TOR@DET,,,,,,0.47877089286156227,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|jack roslovic|1.5|yes,TOR@DET,,,,,,0.5275730862680911,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|darren raddysh|0.5|no,TOR@DET,,,,,,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|john tavares|1.5|yes,TOR@DET,,,,,,0.48347295800639944,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|william nylander|0.5|no,TOR@DET,,,,,,0.48347295800639933,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|william nylander|0.5|yes,TOR@DET,,,,,,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|jack roslovic|1.5|no,TOR@DET,,,,,,0.4724269137319089,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|darren raddysh|0.5|yes,TOR@DET,,,,,,0.5165270419936007,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|emmitt finnie|0.5|no,TOR@DET,,,,,,0.4579067075572798,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|moritz seider|0.5|yes,TOR@DET,,,,,,0.5234686850875162,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|emmitt finnie|0.5|yes,TOR@DET,,,,,,0.5420932924427202,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|viktor arvidsson|2.5|no,TOR@DET,,,,,,0.4932787288245408,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|justin faulk|1.5|yes,TOR@DET,,,,,,0.5278377481534121,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|justin faulk|1.5|no,TOR@DET,,,,,,0.4721622518465879,consensus,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|lucas raymond|2.5|no,TOR@DET,,,,,,0.5485527484030501,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_sog|lucas raymond|2.5|yes,TOR@DET,,,,,,0.4514472515969499,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+prizepicks|TOR@DET|player_points|moritz seider|0.5|no,TOR@DET,,,,,,0.4765313149124838,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|viktor arvidsson|0.5|yes,TOR@DET,0.56,0.57,0.565,candle,0.0,0.5874272698833227,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|moritz seider|0.5|yes,TOR@DET,,,,,,0.5234686850875162,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|andrew copp|0.5|no,TOR@DET,,,,,,0.5386616051460362,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|michael brandsegg nygard|1.5|yes,TOR@DET,,,,,,0.5454574558235469,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|kirill marchenko|0.5|yes,TOR@DET,,,,,,0.5495039019869298,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|lucas raymond|2.5|no,TOR@DET,,,,,,0.5485527484030501,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|jack roslovic|0.5|no,TOR@DET,0.59,0.6,0.595,candle,1.0,0.5937646677129587,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|gavin mckenna|0.5|no,TOR@DET,0.58,0.59,0.585,candle,1.0,0.5786760196825683,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|ml|DET|nan|yes,TOR@DET,0.6,0.61,0.605,candle,0.0,0.5966873452158699,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|ml|TOR|nan|no,TOR@DET,0.6,0.62,0.61,candle,0.0,0.5966873452158699,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|john tavares|0.5|no,TOR@DET,0.59,0.6,0.595,candle,0.0,0.6100789176590087,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|auston matthews|2.5|yes,TOR@DET,,,,,,0.5541736845604868,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|viktor arvidsson|0.5|yes,TOR@DET,,,,,,0.5874272698833227,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|gavin mckenna|0.5|no,TOR@DET,,,,,,0.5786760196825683,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|michael brandsegg nygard|0.5|no,TOR@DET,0.6,0.61,0.605,candle,1.0,0.6109147511387444,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|jack roslovic|0.5|no,TOR@DET,,,,,,0.5937646677129587,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|alex debrincat|0.5|yes,TOR@DET,0.61,0.62,0.615,candle,0.0,0.6082666180646676,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|moritz seider|2.5|no,TOR@DET,,,,,,0.6132261627499951,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|lucas raymond|0.5|yes,TOR@DET,0.63,0.64,0.635,candle,1.0,0.6371632607949154,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|auston matthews|0.5|yes,TOR@DET,0.62,0.63,0.625,candle,0.0,0.6309553346406138,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|darren raddysh|2.5|no,TOR@DET,,,,,,0.6124861694670074,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|gavin mckenna|1.5|no,TOR@DET,,,,,,0.5957171690807703,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|alex debrincat|0.5|yes,TOR@DET,,,,,,0.6082666180646676,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|william nylander|1.5|yes,TOR@DET,,,,,,0.6004234693007796,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|john tavares|0.5|no,TOR@DET,,,,,,0.6100789176590087,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|spread|DET|1.5|no,TOR@DET,0.62,0.63,0.625,candle,0.0,0.6329765431143293,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|justin faulk|0.5|no,TOR@DET,0.63,0.64,0.635,candle,0.0,0.6660595052442279,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|emmitt finnie|1.5|yes,TOR@DET,,,,,,0.6053576119919258,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|auston matthews|0.5|yes,TOR@DET,,,,,,0.6309553346406138,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|michael brandsegg nygard|0.5|no,TOR@DET,,,,,,0.6109147511387444,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_sog|kirill marchenko|1.5|yes,TOR@DET,,,,,,0.6201490873731403,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|lucas raymond|0.5|yes,TOR@DET,,,,,,0.6371632607949154,pinnacle,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|j t compher|0.5|no,TOR@DET,0.66,0.67,0.665,candle,0.0,0.6395571190230209,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|easton cowan|0.5|no,TOR@DET,0.66,0.67,0.665,candle,1.0,0.6715078116102675,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|justin faulk|0.5|no,TOR@DET,,,,,,0.6660595052442279,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|j t compher|0.5|no,TOR@DET,,,,,,0.6395571190230209,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|TOR@DET|player_points|simon edvinsson|0.5|no,TOR@DET,0.69,0.7,0.695,candle,0.0,0.7155755291889677,consensus,archive,2026-12-22T23:55:36Z,4.4
+underdog|TOR@DET|player_points|easton cowan|0.5|no,TOR@DET,,,,,,0.6715078116102675,consensus,archive,2026-12-22T23:55:36Z,4.4
+kalshi|VGK@ANA|spread|VGK|1.5|yes,VGK@ANA,0.3,0.31,0.305,candle,0.0,0.30032492191788157,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|mitch marner|0.5|no,VGK@ANA,0.32,0.33,0.325,candle,0.0,0.33678106925784457,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|cutter gauthier|0.5|no,VGK@ANA,0.32,0.33,0.325,candle,0.0,0.33678106925784457,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|mark stone|0.5|no,VGK@ANA,0.34,0.35,0.345,candle,1.0,0.34282268163453555,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|stian solberg|0.5|yes,VGK@ANA,0.35,0.36,0.355,candle,0.0,0.33394049475577214,consensus,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|jack eichel|1.5|yes,VGK@ANA,0.36,0.37,0.365,candle,0.0,0.37405566205779583,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|alex killorn|0.5|yes,VGK@ANA,0.37,0.39,0.38,candle,0.0,0.3917333819353326,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|beckett sennecke|0.5|no,VGK@ANA,0.37,0.38,0.375,candle,1.0,0.37629629861721525,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|leo carlsson|0.5|no,VGK@ANA,0.38,0.39,0.385,candle,1.0,0.3852200050347325,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|shea theodore|0.5|yes,VGK@ANA,0.39,0.4,0.395,candle,0.0,0.37985091262685977,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|mitch marner|0.5|no,VGK@ANA,,,,,,0.33678106925784457,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|cutter gauthier|0.5|no,VGK@ANA,,,,,,0.33678106925784457,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|mikael granlund|0.5|no,VGK@ANA,0.4,0.42,0.41000000000000003,candle,0.0,0.39550619600676973,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|p1_total||1.5|no,VGK@ANA,0.4,0.41,0.405,candle,0.0,0.41612665876154187,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|stian solberg|0.5|yes,VGK@ANA,,,,,,0.33394049475577214,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|mark stone|0.5|no,VGK@ANA,,,,,,0.34282268163453555,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|jackson lacombe|0.5|no,VGK@ANA,0.43,0.44,0.435,candle,1.0,0.4304846274213333,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|leo carlsson|2.5|yes,VGK@ANA,,,,,,0.3814279825833423,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|william karlsson|0.5|yes,VGK@ANA,0.45,0.46,0.455,candle,0.0,0.44839121913796026,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|mitch marner|2.5|yes,VGK@ANA,,,,,,0.4122848317400967,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|total||6.5|no,VGK@ANA,0.46,0.47,0.46499999999999997,candle,0.0,0.46293229408119696,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|leo carlsson|0.5|no,VGK@ANA,,,,,,0.3852200050347325,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|william karlsson|1.5|no,VGK@ANA,,,,,,0.39791756705889336,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|mikael granlund|1.5|no,VGK@ANA,,,,,,0.45357916385292485,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|jackson lacombe|0.5|no,VGK@ANA,,,,,,0.4304846274213333,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|william karlsson|0.5|yes,VGK@ANA,,,,,,0.44839121913796026,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|ivan barbashev|0.5|yes,VGK@ANA,,,,,,0.46980306747531037,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|ivan barbashev|1.5|yes,VGK@ANA,,,,,,0.4422052025095127,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|tomas hertl|1.5|no,VGK@ANA,,,,,,0.39550619600676973,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|ivan barbashev|0.5|yes,VGK@ANA,0.48,0.5,0.49,candle,0.0,0.46980306747531037,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|tomas hertl|0.5|no,VGK@ANA,0.45,0.47,0.45999999999999996,candle,0.0,0.4724269137319089,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|mark stone|1.5|no,VGK@ANA,,,,,,0.44582631543951323,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|alex killorn|0.5|yes,VGK@ANA,,,,,,0.3917333819353326,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|alex killorn|1.5|yes,VGK@ANA,,,,,,0.44559660540410045,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|stian solberg|1.5|no,VGK@ANA,,,,,,0.4505446024898737,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|jack eichel|2.5|no,VGK@ANA,,,,,,0.4567019794890117,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|ml|ANA|nan|yes,VGK@ANA,0.49,0.5,0.495,candle,0.0,0.49518666681443513,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|shea theodore|0.5|yes,VGK@ANA,,,,,,0.37985091262685977,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|jack eichel|1.5|yes,VGK@ANA,,,,,,0.37405566205779583,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|cutter gauthier|3.5|no,VGK@ANA,,,,,,0.46878765056355076,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|trevor connelly|1.5|no,VGK@ANA,,,,,,0.38007431704359207,consensus,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|trevor connelly|0.5|no,VGK@ANA,0.48,0.49,0.485,candle,0.0,0.494493774937512,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|ml|VGK|nan|no,VGK@ANA,0.49,0.5,0.495,candle,0.0,0.495186666814435,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|mikael granlund|0.5|no,VGK@ANA,,,,,,0.39550619600676973,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|jackson lacombe|1.5|yes,VGK@ANA,,,,,,0.396020368192971,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|beckett sennecke|0.5|no,VGK@ANA,,,,,,0.37629629861721525,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|ml|VGK|nan|yes,VGK@ANA,0.5,0.51,0.505,candle,0.0,0.504813333185565,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|trevor connelly|0.5|yes,VGK@ANA,0.51,0.52,0.515,candle,0.0,0.505506225062488,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|beckett sennecke|2.5|yes,VGK@ANA,,,,,,0.5044806110005343,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|shea theodore|1.5|no,VGK@ANA,,,,,,0.49775976541675804,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|shea theodore|1.5|yes,VGK@ANA,,,,,,0.502240234583242,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|beckett sennecke|2.5|no,VGK@ANA,,,,,,0.4955193889994657,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|tomas hertl|0.5|yes,VGK@ANA,,,,,,0.5275730862680911,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|tomas hertl|0.5|no,VGK@ANA,,,,,,0.4724269137319089,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|trevor connelly|0.5|no,VGK@ANA,,,,,,0.494493774937512,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|trevor connelly|0.5|yes,VGK@ANA,,,,,,0.505506225062488,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|ml|ANA|nan|no,VGK@ANA,0.5,0.51,0.505,candle,0.0,0.5048133331855649,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|ivan barbashev|0.5|no,VGK@ANA,0.5,0.52,0.51,candle,0.0,0.5301969325246896,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|tomas hertl|0.5|yes,VGK@ANA,0.53,0.55,0.54,candle,0.0,0.5275730862680911,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|total||6.5|yes,VGK@ANA,0.53,0.54,0.535,candle,0.0,0.537067705918803,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|william karlsson|0.5|no,VGK@ANA,0.54,0.55,0.545,candle,0.0,0.5516087808620398,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|cutter gauthier|3.5|yes,VGK@ANA,,,,,,0.5312123494364492,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_sog|cutter gauthier|3.5|no,VGK@ANA,,,,,,0.46878765056355076,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_sog|beckett sennecke|2.5|no,VGK@ANA,,,,,,0.4955193889994657,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_sog|beckett sennecke|2.5|yes,VGK@ANA,,,,,,0.5044806110005343,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_points|tomas hertl|0.5|no,VGK@ANA,,,,,,0.4724269137319089,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_points|tomas hertl|0.5|yes,VGK@ANA,,,,,,0.5275730862680911,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_points|trevor connelly|0.5|no,VGK@ANA,,,,,,0.494493774937512,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_points|trevor connelly|0.5|yes,VGK@ANA,,,,,,0.505506225062488,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_sog|shea theodore|1.5|no,VGK@ANA,,,,,,0.49775976541675804,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_sog|shea theodore|1.5|yes,VGK@ANA,,,,,,0.502240234583242,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+prizepicks|VGK@ANA|player_sog|cutter gauthier|3.5|yes,VGK@ANA,,,,,,0.5312123494364492,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|jackson lacombe|0.5|yes,VGK@ANA,0.56,0.57,0.565,candle,1.0,0.5695153725786667,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|jack eichel|2.5|yes,VGK@ANA,,,,,,0.5432980205109883,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|stian solberg|1.5|yes,VGK@ANA,,,,,,0.5494553975101263,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|alex killorn|1.5|no,VGK@ANA,,,,,,0.5544033945958995,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|mark stone|1.5|yes,VGK@ANA,,,,,,0.5541736845604868,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|mikael granlund|0.5|yes,VGK@ANA,0.58,0.6,0.59,candle,0.0,0.6044938039932303,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|p1_total||1.5|yes,VGK@ANA,0.59,0.6,0.595,candle,0.0,0.5838733412384581,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|ivan barbashev|1.5|no,VGK@ANA,,,,,,0.5577947974904873,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|ivan barbashev|0.5|no,VGK@ANA,,,,,,0.5301969325246896,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|jackson lacombe|0.5|yes,VGK@ANA,,,,,,0.5695153725786667,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|tomas hertl|1.5|yes,VGK@ANA,,,,,,0.6044938039932303,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|mitch marner|2.5|no,VGK@ANA,,,,,,0.5877151682599033,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|shea theodore|0.5|no,VGK@ANA,0.6,0.61,0.605,candle,0.0,0.6201490873731402,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|mikael granlund|1.5|yes,VGK@ANA,,,,,,0.5464208361470752,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|william karlsson|0.5|no,VGK@ANA,,,,,,0.5516087808620398,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|william karlsson|1.5|yes,VGK@ANA,,,,,,0.6020824329411066,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|leo carlsson|0.5|yes,VGK@ANA,0.61,0.62,0.615,candle,1.0,0.6147799949652675,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|alex killorn|0.5|no,VGK@ANA,0.61,0.63,0.62,candle,0.0,0.6082666180646674,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|beckett sennecke|0.5|yes,VGK@ANA,0.62,0.63,0.625,candle,1.0,0.6237037013827847,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|jack eichel|1.5|no,VGK@ANA,0.63,0.64,0.635,candle,0.0,0.6259443379422042,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|beckett sennecke|0.5|yes,VGK@ANA,,,,,,0.6237037013827847,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|trevor connelly|1.5|yes,VGK@ANA,,,,,,0.6199256829564079,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|leo carlsson|2.5|no,VGK@ANA,,,,,,0.6185720174166577,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|mikael granlund|0.5|yes,VGK@ANA,,,,,,0.6044938039932303,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_sog|jackson lacombe|1.5|no,VGK@ANA,,,,,,0.603979631807029,consensus,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|stian solberg|0.5|no,VGK@ANA,0.64,0.65,0.645,candle,0.0,0.6660595052442279,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|shea theodore|0.5|no,VGK@ANA,,,,,,0.6201490873731402,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|alex killorn|0.5|no,VGK@ANA,,,,,,0.6082666180646674,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|jack eichel|1.5|no,VGK@ANA,,,,,,0.6259443379422042,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|mark stone|0.5|yes,VGK@ANA,0.65,0.66,0.655,candle,1.0,0.6571773183654644,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|leo carlsson|0.5|yes,VGK@ANA,,,,,,0.6147799949652675,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|cutter gauthier|0.5|yes,VGK@ANA,0.67,0.68,0.675,candle,0.0,0.6632189307421554,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|player_points|mitch marner|0.5|yes,VGK@ANA,0.67,0.68,0.675,candle,0.0,0.6632189307421554,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|mark stone|0.5|yes,VGK@ANA,,,,,,0.6571773183654644,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|VGK@ANA|spread|VGK|1.5|no,VGK@ANA,0.69,0.7,0.695,candle,0.0,0.6996750780821184,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|stian solberg|0.5|no,VGK@ANA,,,,,,0.6660595052442279,consensus,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|cutter gauthier|0.5|yes,VGK@ANA,,,,,,0.6632189307421554,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+underdog|VGK@ANA|player_points|mitch marner|0.5|yes,VGK@ANA,,,,,,0.6632189307421554,pinnacle,archive,2026-12-23T02:25:36Z,4.4
+kalshi|WPG@NSH|player_points|adam wilsby|0.5|yes,WPG@NSH,0.28,0.29,0.28500000000000003,candle,1.0,0.2779430132915398,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|jack drury|0.5|yes,WPG@NSH,0.28,0.3,0.29000000000000004,candle,0.0,0.2886167718065603,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|neal pionk|0.5|yes,WPG@NSH,0.31,0.32,0.315,candle,1.0,0.3108282603320598,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|brady skjei|0.5|yes,WPG@NSH,0.31,0.33,0.32,candle,1.0,0.3382506106103893,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|ross colton|0.5|yes,WPG@NSH,0.29,0.33,0.31,candle,0.0,0.3257241584996109,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|dawson mercer|0.5|yes,WPG@NSH,0.31,0.35,0.32999999999999996,candle,0.0,0.345119725869902,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|alexander kerfoot|0.5|yes,WPG@NSH,0.29,0.34,0.315,candle,0.0,0.32969873800539073,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|morgan barron|0.5|yes,WPG@NSH,0.32,0.34,0.33,candle,1.0,0.31054690576402,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|filip forsberg|0.5|no,WPG@NSH,0.34,0.35,0.345,candle,0.0,0.3321232877006022,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|kyle connor|0.5|no,WPG@NSH,0.35,0.36,0.355,candle,0.0,0.34909565306873114,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|steven stamkos|0.5|no,WPG@NSH,0.36,0.38,0.37,candle,0.0,0.3656783058868516,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|spread|NSH|1.5|yes,WPG@NSH,0.36,0.37,0.365,candle,0.0,0.36162685888260887,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|shane wright|0.5|yes,WPG@NSH,0.36,0.37,0.365,candle,1.0,0.3800743170435923,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|jack drury|0.5|yes,WPG@NSH,,,,,,0.2886167718065603,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|mark scheifele|0.5|no,WPG@NSH,0.36,0.37,0.365,candle,1.0,0.35945505019302315,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|roman josi|0.5|no,WPG@NSH,0.38,0.39,0.385,candle,0.0,0.4020351291037719,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|viggo bjorck|0.5|yes,WPG@NSH,0.39,0.4,0.395,candle,1.0,0.3780257181236919,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|ryan o reilly|0.5|no,WPG@NSH,0.38,0.39,0.385,candle,0.0,0.35880714776276434,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|neal pionk|0.5|yes,WPG@NSH,,,,,,0.3108282603320598,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|ml|NSH|nan|no,WPG@NSH,0.4,0.41,0.405,candle,0.0,0.39920914003765506,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|ml|WPG|nan|yes,WPG@NSH,0.4,0.41,0.405,candle,0.0,0.3992091400376551,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|kyle connor|0.5|no,WPG@NSH,,,,,,0.34909565306873114,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|filip forsberg|0.5|no,WPG@NSH,,,,,,0.3321232877006022,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|ross colton|0.5|yes,WPG@NSH,,,,,,0.3257241584996109,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|filip forsberg|2.5|no,WPG@NSH,,,,,,0.40372814629413944,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|adam wilsby|1.5|yes,WPG@NSH,,,,,,0.4009116418824299,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|mark scheifele|1.5|no,WPG@NSH,,,,,,0.39464238800807416,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|morgan barron|0.5|yes,WPG@NSH,,,,,,0.31054690576402,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|roman josi|0.5|no,WPG@NSH,,,,,,0.4020351291037719,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|alexander kerfoot|0.5|yes,WPG@NSH,,,,,,0.32969873800539073,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|ryan o reilly|0.5|no,WPG@NSH,,,,,,0.35880714776276434,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|cole perfetti|1.5|no,WPG@NSH,,,,,,0.4038508052554115,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|viggo bjorck|0.5|yes,WPG@NSH,,,,,,0.3780257181236919,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|p1_total||1.5|no,WPG@NSH,0.44,0.45,0.445,candle,0.0,0.4344352512161679,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|total||6.5|yes,WPG@NSH,0.45,0.46,0.455,candle,0.0,0.4585201193223007,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|mavrik bourque|0.5|yes,WPG@NSH,0.44,0.47,0.45499999999999996,candle,0.0,0.43565210675575,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|josh morrissey|1.5|no,WPG@NSH,,,,,,0.4504960980130702,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|steven stamkos|2.5|yes,WPG@NSH,,,,,,0.4493361435062362,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|mark scheifele|0.5|no,WPG@NSH,,,,,,0.35945505019302315,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|steven stamkos|0.5|no,WPG@NSH,,,,,,0.3656783058868516,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|jonathan marchessault|0.5|yes,WPG@NSH,,,,,,0.4613383948539638,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|mavrik bourque|1.5|no,WPG@NSH,,,,,,0.4087720613950304,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|cole perfetti|0.5|yes,WPG@NSH,0.46,0.48,0.47,candle,0.0,0.47757418034290006,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|jonathan marchessault|0.5|yes,WPG@NSH,0.46,0.47,0.46499999999999997,candle,1.0,0.4613383948539638,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|jonathan marchessault|1.5|no,WPG@NSH,,,,,,0.37047156717415375,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|ryan o reilly|1.5|no,WPG@NSH,,,,,,0.44017298355747714,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|kyle connor|3.5|yes,WPG@NSH,,,,,,0.4412770011110723,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|gabriel vilardi|0.5|yes,WPG@NSH,,,,,,0.4787708928615623,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|shane wright|0.5|yes,WPG@NSH,,,,,,0.3800743170435923,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|roman josi|2.5|no,WPG@NSH,,,,,,0.4877171999629556,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|ross colton|1.5|no,WPG@NSH,,,,,,0.4598652923231362,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|cole perfetti|0.5|yes,WPG@NSH,,,,,,0.47757418034290006,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|mavrik bourque|0.5|yes,WPG@NSH,,,,,,0.43565210675575,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|josh morrissey|0.5|yes,WPG@NSH,0.48,0.5,0.49,candle,1.0,0.48771719996295576,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|gabriel vilardi|0.5|yes,WPG@NSH,0.49,0.5,0.495,candle,0.0,0.4787708928615623,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|gabriel vilardi|0.5|no,WPG@NSH,0.5,0.51,0.505,candle,0.0,0.5212291071384376,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|josh morrissey|0.5|no,WPG@NSH,0.5,0.52,0.51,candle,1.0,0.5122828000370443,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|neal pionk|1.5|yes,WPG@NSH,,,,,,0.4684096899342555,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|neal pionk|1.5|no,WPG@NSH,,,,,,0.5315903100657444,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|morgan barron|1.5|no,WPG@NSH,,,,,,0.49810073786124365,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|morgan barron|1.5|yes,WPG@NSH,,,,,,0.5018992621387564,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|gabriel vilardi|1.5|no,WPG@NSH,,,,,,0.47412851106775433,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|gabriel vilardi|1.5|yes,WPG@NSH,,,,,,0.5258714889322457,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|josh morrissey|0.5|yes,WPG@NSH,,,,,,0.48771719996295576,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|josh morrissey|0.5|no,WPG@NSH,,,,,,0.5122828000370443,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|jonathan marchessault|0.5|no,WPG@NSH,0.53,0.54,0.535,candle,1.0,0.5386616051460362,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|cole perfetti|0.5|no,WPG@NSH,0.52,0.54,0.53,candle,0.0,0.5224258196570999,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|total||6.5|no,WPG@NSH,0.54,0.55,0.545,candle,0.0,0.5414798806776993,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|p1_total||1.5|yes,WPG@NSH,0.55,0.56,0.555,candle,0.0,0.5655647487838321,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|mavrik bourque|0.5|no,WPG@NSH,0.53,0.56,0.545,candle,0.0,0.56434789324425,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|mavrik bourque|0.5|no,WPG@NSH,,,,,,0.56434789324425,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|cole perfetti|0.5|no,WPG@NSH,,,,,,0.5224258196570999,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|roman josi|2.5|yes,WPG@NSH,,,,,,0.5122828000370444,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|ross colton|1.5|yes,WPG@NSH,,,,,,0.5401347076768638,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|morgan barron|1.5|yes,WPG@NSH,,,,,,0.5018992621387564,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|gabriel vilardi|1.5|yes,WPG@NSH,,,,,,0.5258714889322457,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|morgan barron|1.5|no,WPG@NSH,,,,,,0.49810073786124365,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|gabriel vilardi|1.5|no,WPG@NSH,,,,,,0.47412851106775433,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_points|josh morrissey|0.5|yes,WPG@NSH,,,,,,0.48771719996295576,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_points|josh morrissey|0.5|no,WPG@NSH,,,,,,0.5122828000370443,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|neal pionk|1.5|yes,WPG@NSH,,,,,,0.4684096899342555,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|roman josi|2.5|yes,WPG@NSH,,,,,,0.5122828000370444,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|roman josi|2.5|no,WPG@NSH,,,,,,0.4877171999629556,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|neal pionk|1.5|no,WPG@NSH,,,,,,0.5315903100657444,consensus,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|ross colton|1.5|yes,WPG@NSH,,,,,,0.5401347076768638,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_sog|ross colton|1.5|no,WPG@NSH,,,,,,0.4598652923231362,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_points|cole perfetti|0.5|yes,WPG@NSH,,,,,,0.47757418034290006,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_points|gabriel vilardi|0.5|no,WPG@NSH,,,,,,0.5212291071384376,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_points|gabriel vilardi|0.5|yes,WPG@NSH,,,,,,0.4787708928615623,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+prizepicks|WPG@NSH|player_points|cole perfetti|0.5|no,WPG@NSH,,,,,,0.5224258196570999,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|gabriel vilardi|0.5|no,WPG@NSH,,,,,,0.5212291071384376,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|kyle connor|3.5|no,WPG@NSH,,,,,,0.5587229988889277,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|ml|WPG|nan|no,WPG@NSH,0.59,0.6,0.595,candle,0.0,0.6007908599623448,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|ml|NSH|nan|yes,WPG@NSH,0.59,0.6,0.595,candle,0.0,0.6007908599623449,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|mavrik bourque|1.5|yes,WPG@NSH,,,,,,0.5912279386049696,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|ryan o reilly|1.5|yes,WPG@NSH,,,,,,0.5598270164425229,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|steven stamkos|2.5|no,WPG@NSH,,,,,,0.5506638564937638,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|jonathan marchessault|0.5|no,WPG@NSH,,,,,,0.5386616051460362,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|josh morrissey|1.5|yes,WPG@NSH,,,,,,0.5495039019869298,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|viggo bjorck|0.5|no,WPG@NSH,0.6,0.61,0.605,candle,1.0,0.6219742818763081,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|roman josi|0.5|yes,WPG@NSH,0.61,0.62,0.615,candle,0.0,0.5979648708962281,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|ryan o reilly|0.5|yes,WPG@NSH,0.61,0.62,0.615,candle,0.0,0.6411928522372357,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|mark scheifele|0.5|yes,WPG@NSH,0.63,0.64,0.635,candle,1.0,0.6405449498069768,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|viggo bjorck|0.5|no,WPG@NSH,,,,,,0.6219742818763081,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|cole perfetti|1.5|yes,WPG@NSH,,,,,,0.5961491947445885,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|roman josi|0.5|yes,WPG@NSH,,,,,,0.5979648708962281,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|mark scheifele|1.5|yes,WPG@NSH,,,,,,0.6053576119919258,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|filip forsberg|2.5|yes,WPG@NSH,,,,,,0.5962718537058606,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|adam wilsby|1.5|no,WPG@NSH,,,,,,0.5990883581175701,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|spread|NSH|1.5|no,WPG@NSH,0.63,0.64,0.635,candle,0.0,0.6383731411173912,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|shane wright|0.5|no,WPG@NSH,0.63,0.64,0.635,candle,1.0,0.6199256829564077,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|steven stamkos|0.5|yes,WPG@NSH,0.62,0.64,0.63,candle,0.0,0.6343216941131484,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|kyle connor|0.5|yes,WPG@NSH,0.64,0.65,0.645,candle,0.0,0.6509043469312689,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|shane wright|0.5|no,WPG@NSH,,,,,,0.6199256829564077,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|filip forsberg|0.5|yes,WPG@NSH,0.65,0.66,0.655,candle,0.0,0.6678767122993978,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_sog|jonathan marchessault|1.5|yes,WPG@NSH,,,,,,0.6295284328258463,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|dawson mercer|0.5|no,WPG@NSH,0.65,0.69,0.6699999999999999,candle,0.0,0.654880274130098,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|alexander kerfoot|0.5|no,WPG@NSH,0.66,0.71,0.685,candle,0.0,0.6703012619946093,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|morgan barron|0.5|no,WPG@NSH,0.66,0.68,0.67,candle,1.0,0.68945309423598,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|mark scheifele|0.5|yes,WPG@NSH,,,,,,0.6405449498069768,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|ryan o reilly|0.5|yes,WPG@NSH,,,,,,0.6411928522372357,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|steven stamkos|0.5|yes,WPG@NSH,,,,,,0.6343216941131484,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|alexander kerfoot|0.5|no,WPG@NSH,,,,,,0.6703012619946093,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|brady skjei|0.5|no,WPG@NSH,0.67,0.69,0.6799999999999999,candle,1.0,0.6617493893896107,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|ross colton|0.5|no,WPG@NSH,0.67,0.71,0.69,candle,0.0,0.6742758415003891,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|morgan barron|0.5|no,WPG@NSH,,,,,,0.68945309423598,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|neal pionk|0.5|no,WPG@NSH,0.68,0.69,0.685,candle,1.0,0.6891717396679402,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|filip forsberg|0.5|yes,WPG@NSH,,,,,,0.6678767122993978,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|ross colton|0.5|no,WPG@NSH,,,,,,0.6742758415003891,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|kyle connor|0.5|yes,WPG@NSH,,,,,,0.6509043469312689,pinnacle,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|jack drury|0.5|no,WPG@NSH,0.7,0.72,0.71,candle,0.0,0.7113832281934397,consensus,archive,2026-12-23T00:55:36Z,4.4
+kalshi|WPG@NSH|player_points|adam wilsby|0.5|no,WPG@NSH,0.71,0.72,0.715,candle,1.0,0.7220569867084602,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|neal pionk|0.5|no,WPG@NSH,,,,,,0.6891717396679402,consensus,archive,2026-12-23T00:55:36Z,4.4
+underdog|WPG@NSH|player_points|jack drury|0.5|no,WPG@NSH,,,,,,0.7113832281934397,consensus,archive,2026-12-23T00:55:36Z,4.4
