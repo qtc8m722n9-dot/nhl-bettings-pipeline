@@ -593,14 +593,6 @@
  },
  {
   "team_name": "San Jose Sharks",
-  "player": "Ivar Stenberg",
-  "position": "LW",
-  "status": "Day-To-Day",
-  "detail": "Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday.",
-  "date": "2026-12-23T23:18Z"
- },
- {
-  "team_name": "San Jose Sharks",
   "player": "Michael Misa",
   "position": "C",
   "status": "Day-To-Day",
@@ -886,14 +878,6 @@
   "status": "Injured Reserve",
   "detail": "ir",
   "date": "2026-12-25T23:13Z"
- },
- {
-  "team_name": "Winnipeg Jets",
-  "player": "Elias Salomonsson",
-  "position": "D",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-23T12:24Z"
  },
  {
   "team_name": "Winnipeg Jets",
