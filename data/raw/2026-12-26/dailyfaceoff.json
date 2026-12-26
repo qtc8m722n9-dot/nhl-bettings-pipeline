@@ -115,15 +115,15 @@
   "side": "home",
   "team_name": "San Jose Sharks",
   "goalie": "Alex Nedeljkovic",
-  "status": "Unconfirmed",
-  "updated": "2026-12-26"
+  "status": "Confirmed",
+  "updated": "2026-12-26T19:01:56.776Z"
  },
  {
   "side": "away",
   "team_name": "Vegas Golden Knights",
   "goalie": "Adin Hill",
-  "status": "Unconfirmed",
-  "updated": "2026-12-26"
+  "status": "Likely",
+  "updated": "2026-12-26T19:50:31.071Z"
  },
  {
   "side": "home",
