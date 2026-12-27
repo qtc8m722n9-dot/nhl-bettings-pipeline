@@ -3,8 +3,8 @@
   "side": "home",
   "team_name": "Chicago Blackhawks",
   "goalie": "Spencer Knight",
-  "status": "Unconfirmed",
-  "updated": "2026-12-27"
+  "status": "Confirmed",
+  "updated": "2026-12-27T19:30:24.157Z"
  },
  {
   "side": "away",
@@ -23,9 +23,9 @@
  {
   "side": "away",
   "team_name": "New York Rangers",
-  "goalie": "Dylan Garand",
-  "status": "Unconfirmed",
-  "updated": "2026-12-27"
+  "goalie": "Joonas Korpisalo",
+  "status": "Confirmed",
+  "updated": "2026-12-27T19:43:35.601Z"
  },
  {
   "side": "home",
