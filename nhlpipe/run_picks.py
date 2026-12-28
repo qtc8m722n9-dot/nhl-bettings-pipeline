@@ -74,7 +74,12 @@ def run(day: date, force: bool = False) -> pd.DataFrame:
         print(f"Picks for {day} already locked: {picks_path}")
         return pd.read_csv(picks_path)
 
-    slate = pd.read_csv(DATA / "slates" / f"{day.isoformat()}.csv")
+    slate_path = DATA / "slates" / f"{day.isoformat()}.csv"
+    if not slate_path.exists():
+        # no-game day (e.g. holiday break): pull_daily writes no slate
+        print(f"No slate for {day} (no games); nothing to lock")
+        return pd.DataFrame()
+    slate = pd.read_csv(slate_path)
     odir = _latest_odds_dir(day)
     if odir is None:
         raise SystemExit(f"No odds snapshot for {day}")

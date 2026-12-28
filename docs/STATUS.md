@@ -1,6 +1,6 @@
 # Status and next steps (read this first in a new session)
 
-Last updated: 2026-12-21. Paper bets only. Owner: Evan (Montreal, Quebec).
+Last updated: 2026-12-28. Paper bets only. Owner: Evan (Montreal, Quebec).
 
 ## 2026-12-09: old models retired (Evan's decision) - READ FIRST
 - **No method makes picks any more** (B0, C1, M1-M9, T1-T2): `methods.ALL_RETIRED = True`. None showed an edge. Set it to False to resume.
@@ -119,6 +119,13 @@ a multiple-testing correction; penalty edge is closest, p 0.009).
 - Bug (data, fixed): on 12-15 Kalshi returned 0 open markets with no error and the status file just said `kalshi_markets: 0`, so the shadow board had no game markets that day and H1 lost all 11 games. `pull_odds` now retries once after 60 s when Kalshi is empty on a game day and writes `kalshi: EMPTY ...` (or the error) in status.json. Kalshi isn't reachable from the review sandbox, so 12-15 was not backfilled.
 - Ops: GitHub schedule lag eased from 14-17 h to ~4-5 h (pulls ~1:45-2:15 PM ET, locks 2:15-4:30 PM ET; 12-16 still ran at 3 AM). Games already started at the snapshot and lost: 12-18 1, 12-19 2, 12-20 2. Shadow SOG fair coverage back to 84-93% from 12-17 (8-21% the week before). An external dispatch trigger would still fix it (Evan's decision).
 - H1 (interim): 34 away-b2b games, home +4.0 pts vs fair (95% -11 to +19); control -6.1. Far from the ~400 needed. Odds API 45,615 credits left (12-20); none used this review.
+
+## Weekly flaw review 2026-12-28
+- Still no picks (all methods retired); scoreboard/diagnostics frozen at 12-08. Season avg CLV is negative for every single-bet method, so no method beats the close; nothing new to slice.
+- Bug (ops, fixed): on no-game days (12-23..12-25 holiday break; standings GP confirm no games) `pull_daily` writes no slate and the later pick lock crashed reading it (3 red "Pick lock" runs). `run_picks` now exits cleanly when there is no slate. No data lost.
+- Ops: GitHub lag ~4-5 h but no games lost 12-22..12-27 (every snapshot before first puck; Kalshi ok). 12-28 had no runs by 3:40 PM ET. Shadow board and H1 normal (H1 39 games, +6.4 pts, CI -8 to +20; far from ~400).
+- Favourite-parlay idea (not built), skip rules on fresh 2026-27 games (shadow board, 10-31..12-26, no credits): favourites >= 58%: 176, won 61.4% vs 64.6% priced. Kept 147: -3.7 pts; skipped 29: -0.9 pts (b2b 6: -28.6; backup goalie 24: +7.7). The skip rules are not confirmed on fresh games (small n, backup rule points the wrong way). Script logic: hypotheses.build + run_picks.backup_games definition.
+- Odds API 43,335 credits left (12-27); none used this review.
 
 ## Next steps (in order)
 1. Let the shadow board accumulate (every priced line graded nightly from 2026-11-04).
