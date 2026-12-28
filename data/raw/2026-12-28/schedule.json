@@ -1,0 +1,79 @@
+[
+ {
+  "game_id": 2026020619,
+  "start_utc": "2026-12-28T19:00:00Z",
+  "game_state": "OFF",
+  "home": "MIN",
+  "away": "VGK",
+  "home_name": "Minnesota Wild",
+  "away_name": "Vegas Golden Knights",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020620,
+  "start_utc": "2026-12-29T00:00:00Z",
+  "game_state": "PRE",
+  "home": "BUF",
+  "away": "DET",
+  "home_name": "Buffalo Sabres",
+  "away_name": "Detroit Red Wings",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020621,
+  "start_utc": "2026-12-29T00:00:00Z",
+  "game_state": "PRE",
+  "home": "FLA",
+  "away": "NSH",
+  "home_name": "Florida Panthers",
+  "away_name": "Nashville Predators",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020622,
+  "start_utc": "2026-12-29T00:00:00Z",
+  "game_state": "PRE",
+  "home": "WSH",
+  "away": "EDM",
+  "home_name": "Washington Capitals",
+  "away_name": "Edmonton Oilers",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020623,
+  "start_utc": "2026-12-29T00:00:00Z",
+  "game_state": "PRE",
+  "home": "CAR",
+  "away": "TBL",
+  "home_name": "Carolina Hurricanes",
+  "away_name": "Tampa Bay Lightning",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020624,
+  "start_utc": "2026-12-29T00:00:00Z",
+  "game_state": "PRE",
+  "home": "WPG",
+  "away": "SJS",
+  "home_name": "Winnipeg Jets",
+  "away_name": "San Jose Sharks",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020625,
+  "start_utc": "2026-12-29T02:30:00Z",
+  "game_state": "FUT",
+  "home": "VAN",
+  "away": "LAK",
+  "home_name": "Vancouver Canucks",
+  "away_name": "Los Angeles Kings",
+  "home_b2b": false,
+  "away_b2b": false
+ }
+]
