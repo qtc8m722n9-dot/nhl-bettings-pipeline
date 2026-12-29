@@ -617,6 +617,14 @@
  },
  {
   "team_name": "Tampa Bay Lightning",
+  "player": "Sam O'Reilly",
+  "position": "RW",
+  "status": "Injured Reserve",
+  "detail": "ir",
+  "date": "2026-12-29T21:24Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
   "player": "Yanni Gourde",
   "position": "C",
   "status": "Injured Reserve",
@@ -646,14 +654,6 @@
   "status": "Out",
   "detail": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus Nashville, Gabby Shirley of the Lightning's official site reports.",
   "date": "2026-12-29T03:36Z"
- },
- {
-  "team_name": "Tampa Bay Lightning",
-  "player": "Sam O'Reilly",
-  "position": "RW",
-  "status": "Out",
-  "detail": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
-  "date": "2026-12-28T16:14Z"
  },
  {
   "team_name": "Tampa Bay Lightning",

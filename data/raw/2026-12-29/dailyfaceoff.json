@@ -24,8 +24,8 @@
   "side": "away",
   "team_name": "Detroit Red Wings",
   "goalie": "Daniil Tarasov",
-  "status": "Unconfirmed",
-  "updated": "2026-12-29"
+  "status": "Confirmed",
+  "updated": "2026-12-29T22:39:32.315Z"
  },
  {
   "side": "home",
@@ -80,8 +80,8 @@
   "side": "away",
   "team_name": "San Jose Sharks",
   "goalie": "Eric Comrie",
-  "status": "Unconfirmed",
-  "updated": "2026-12-29"
+  "status": "Confirmed",
+  "updated": "2026-12-29T22:34:55.565Z"
  },
  {
   "side": "home",
