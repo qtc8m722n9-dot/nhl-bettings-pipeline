@@ -1,0 +1,357 @@
+cand_id,game_key,venue,market,team,player,line,side,price,cost,fair_prob,fair_source,model_raw,model_prob,sog_prob,multiplier,result,detail,close_fair,close_mid,close_bid,close_ask,date,y
+kalshi|LAK@VAN|player_goals|paul cotter|1.5|yes,LAK@VAN,kalshi,player_goals,,Paul Cotter,1.5,yes,0.02,0.021372000000000002,,,,,,,loss,Paul Cotter 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|linus karlsson|1.5|yes,LAK@VAN,kalshi,player_goals,,Linus Karlsson,1.5,yes,0.02,0.021372000000000002,,,,,,,loss,Linus Karlsson 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|artemi panarin|2.5|yes,LAK@VAN,kalshi,player_goals,,Artemi Panarin,2.5,yes,0.02,0.021372000000000002,,,,,,,loss,Artemi Panarin 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|alex turcotte|1.5|yes,LAK@VAN,kalshi,player_goals,,Alex Turcotte,1.5,yes,0.02,0.021372000000000002,,,,,,,loss,Alex Turcotte 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|brandt clarke|1.5|yes,LAK@VAN,kalshi,player_goals,,Brandt Clarke,1.5,yes,0.02,0.021372000000000002,,,,,,,loss,Brandt Clarke 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|alex laferriere|2.5|yes,LAK@VAN,kalshi,player_goals,,Alex Laferriere,2.5,yes,0.02,0.021372000000000002,,,,,,,loss,Alex Laferriere 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|joel armia|1.5|yes,LAK@VAN,kalshi,player_goals,,Joel Armia,1.5,yes,0.02,0.021372000000000002,,,,,,,loss,Joel Armia 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|scott laughton|1.5|yes,LAK@VAN,kalshi,player_goals,,Scott Laughton,1.5,yes,0.02,0.021372000000000002,,,,,,,loss,Scott Laughton 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|trevor moore|1.5|yes,LAK@VAN,kalshi,player_goals,,Trevor Moore,1.5,yes,0.03,0.03203720372037203,,,,,,,loss,Trevor Moore 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|mats zuccarello|1.5|yes,LAK@VAN,kalshi,player_goals,,Mats Zuccarello,1.5,yes,0.03,0.03203720372037203,,,,,,,loss,Mats Zuccarello 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|liam ohgren|1.5|yes,LAK@VAN,kalshi,player_goals,,Liam Ohgren,1.5,yes,0.03,0.03203720372037203,,,,,,,loss,Liam Ohgren 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|drew o connor|1.5|yes,LAK@VAN,kalshi,player_goals,,Drew O'Connor,1.5,yes,0.03,0.03203720372037203,,,,,,,loss,Drew O'Connor 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|erik haula|1.5|yes,LAK@VAN,kalshi,player_goals,,Erik Haula,1.5,yes,0.03,0.03203720372037203,,,,,,,loss,Erik Haula 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|total||2.5|no,LAK@VAN,kalshi,total,,,2.5,no,0.03,0.03203720372037203,,,0.024599999999999955,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|adrian kempe|2.5|yes,LAK@VAN,kalshi,player_goals,,Adrian Kempe,2.5,yes,0.03,0.03203720372037203,,,,,,,loss,Adrian Kempe 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|marco rossi|1.5|yes,LAK@VAN,kalshi,player_goals,,Marco Rossi,1.5,yes,0.04,0.042688000000000004,,,,,,,loss,Marco Rossi 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|filip hronek|2.5|yes,LAK@VAN,kalshi,player_points,,Filip Hronek,2.5,yes,0.04,0.042688000000000004,,,,,,,loss,Filip Hronek 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|jonathan lekkerimaki|1.5|yes,LAK@VAN,kalshi,player_goals,,Jonathan Lekkerimäki,1.5,yes,0.04,0.042688000000000004,,,,,,,loss,Jonathan Lekkerimäki 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|kevin fiala|1.5|yes,LAK@VAN,kalshi,player_goals,,Kevin Fiala,1.5,yes,0.04,0.042688000000000004,,,,,,,loss,Kevin Fiala 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|joel edmundson|0.5|yes,LAK@VAN,kalshi,player_goals,,Joel Edmundson,0.5,yes,0.05,0.053325000000000004,,,,,,,loss,Joel Edmundson 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|quinton byfield|1.5|yes,LAK@VAN,kalshi,player_goals,,Quinton Byfield,1.5,yes,0.05,0.053325000000000004,,,,,,,loss,Quinton Byfield 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|paul cotter|1.5|yes,LAK@VAN,kalshi,player_points,,Paul Cotter,1.5,yes,0.05,0.053325000000000004,,,,,,,loss,Paul Cotter 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|tom willander|0.5|yes,LAK@VAN,kalshi,player_goals,,Tom Willander,0.5,yes,0.05,0.053325000000000004,,,,,,,loss,Tom Willander 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|cody ceci|0.5|yes,LAK@VAN,kalshi,player_goals,,Cody Ceci,0.5,yes,0.05,0.053325000000000004,,,,,,,loss,Cody Ceci 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|luke schenn|0.5|yes,LAK@VAN,kalshi,player_goals,,Luke Schenn,0.5,yes,0.05,0.053325000000000004,,,,,,,loss,Luke Schenn 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|jamie oleksiak|0.5|yes,LAK@VAN,kalshi,player_goals,,Jamie Oleksiak,0.5,yes,0.05,0.053325000000000004,,,,,,,loss,Jamie Oleksiak 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|kevin fiala|2.5|yes,LAK@VAN,kalshi,player_points,,Kevin Fiala,2.5,yes,0.05,0.053325000000000004,,,,,,,loss,Kevin Fiala 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|team_total|VAN|5.5|yes,LAK@VAN,kalshi,team_total,VAN,,5.5,yes,0.05,0.053325000000000004,,,0.06245,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|marco rossi|2.5|yes,LAK@VAN,kalshi,player_points,,Marco Rossi,2.5,yes,0.05,0.053325000000000004,,,,,,,loss,Marco Rossi 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|brock boeser|1.5|yes,LAK@VAN,kalshi,player_goals,,Brock Boeser,1.5,yes,0.05,0.053325000000000004,,,,,,,loss,Brock Boeser 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|artemi panarin|3.5|yes,LAK@VAN,kalshi,player_points,,Artemi Panarin,3.5,yes,0.05,0.053325000000000004,,,,,,,loss,Artemi Panarin 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|brian dumoulin|0.5|yes,LAK@VAN,kalshi,player_goals,,Brian Dumoulin,0.5,yes,0.05,0.053325000000000004,,,,,,,loss,Brian Dumoulin 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|quinton byfield|2.5|yes,LAK@VAN,kalshi,player_points,,Quinton Byfield,2.5,yes,0.06,0.06394957983193277,,,,,,,loss,Quinton Byfield 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|brock boeser|2.5|yes,LAK@VAN,kalshi,player_points,,Brock Boeser,2.5,yes,0.06,0.06394957983193277,,,,,,,loss,Brock Boeser 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|drew doughty|1.5|yes,LAK@VAN,kalshi,player_points,,Drew Doughty,1.5,yes,0.06,0.06394957983193277,,,,,,,loss,Drew Doughty 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|elias pettersson 25|0.5|yes,LAK@VAN,kalshi,player_goals,,Elias Pettersson (#25),0.5,yes,0.06,0.06394957983193277,,,,,,,loss,Elias Pettersson 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|artemi panarin|1.5|yes,LAK@VAN,kalshi,player_goals,,Artemi Panarin,1.5,yes,0.07,0.07455882352941177,,,,,,,loss,Artemi Panarin 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|alex laferriere|1.5|yes,LAK@VAN,kalshi,player_goals,,Alex Laferriere,1.5,yes,0.07,0.07455882352941177,,,,,,,loss,Alex Laferriere 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|drew doughty|0.5|yes,LAK@VAN,kalshi,player_goals,,Drew Doughty,0.5,yes,0.07,0.07455882352941177,,,,,,,win,Drew Doughty 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|linus karlsson|1.5|yes,LAK@VAN,kalshi,player_points,,Linus Karlsson,1.5,yes,0.08,0.085152,,,,,,,loss,Linus Karlsson 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|alex laferriere|2.5|yes,LAK@VAN,kalshi,player_points,,Alex Laferriere,2.5,yes,0.08,0.085152,,,,,,,loss,Alex Laferriere 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|trevor moore|1.5|yes,LAK@VAN,kalshi,player_points,,Trevor Moore,1.5,yes,0.08,0.085152,,,,,,,loss,Trevor Moore 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|drew o connor|1.5|yes,LAK@VAN,kalshi,player_points,,Drew O'Connor,1.5,yes,0.08,0.085152,,,,,,,loss,Drew O'Connor 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|erik haula|1.5|yes,LAK@VAN,kalshi,player_points,,Erik Haula,1.5,yes,0.08,0.085152,,,,,,,loss,Erik Haula 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|erik gustafsson|0.5|yes,LAK@VAN,kalshi,player_goals,,Erik Gustafsson,0.5,yes,0.08,0.085152,,,,,,,loss,Erik Gustafsson 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|adrian kempe|1.5|yes,LAK@VAN,kalshi,player_goals,,Adrian Kempe,1.5,yes,0.09,0.09573357335733573,,,,,,,loss,Adrian Kempe 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|erik gustafsson|1.5|yes,LAK@VAN,kalshi,player_points,,Erik Gustafsson,1.5,yes,0.09,0.09573357335733573,,,,,,,loss,Erik Gustafsson 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|total||9.5|yes,LAK@VAN,kalshi,total,,,9.5,yes,0.09,0.09573357335733573,,,0.105,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|andre lee|0.5|yes,LAK@VAN,kalshi,player_goals,,Andre Lee,0.5,yes,0.1,0.1063,,,,,,,loss,Andre Lee 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|filip hronek|0.5|yes,LAK@VAN,kalshi,player_goals,,Filip Hronek,0.5,yes,0.1,0.1063,,,,,,,loss,Filip Hronek 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|adrian kempe|2.5|yes,LAK@VAN,kalshi,player_points,,Adrian Kempe,2.5,yes,0.1,0.1063,,,,,,,loss,Adrian Kempe 2 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|jacob quillan|0.5|yes,LAK@VAN,kalshi,player_goals,,Jacob Quillan,0.5,yes,0.1,0.1063,,,,,,,loss,Jacob Quillan 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|spread|VAN|2.5|yes,LAK@VAN,kalshi,spread,VAN,,2.5,yes,0.1,0.1063,,,0.10045,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|jonathan lekkerimaki|1.5|yes,LAK@VAN,kalshi,player_points,,Jonathan Lekkerimäki,1.5,yes,0.11,0.11685368536853685,,,,,,,loss,Jonathan Lekkerimäki 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|alex turcotte|0.5|yes,LAK@VAN,kalshi,player_goals,,Alex Turcotte,0.5,yes,0.11,0.11685368536853685,,,,,,,loss,Alex Turcotte 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|team_total|LAK|1.5|no,LAK@VAN,kalshi,team_total,LAK,,1.5,no,0.11,0.11685368536853685,,,0.10785,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|scott laughton|0.5|yes,LAK@VAN,kalshi,player_goals,,Scott Laughton,0.5,yes,0.11,0.11685368536853685,,,,,,,loss,Scott Laughton 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|brandt clarke|0.5|yes,LAK@VAN,kalshi,player_goals,,Brandt Clarke,0.5,yes,0.12,0.12739495798319328,,,,,,,loss,Brandt Clarke 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|total||3.5|no,LAK@VAN,kalshi,total,,,3.5,no,0.12,0.12739495798319328,,,0.10970000000000002,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|brendan gallagher|0.5|yes,LAK@VAN,kalshi,player_goals,,Brendan Gallagher,0.5,yes,0.12,0.12739495798319328,,,,,,,loss,Brendan Gallagher 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|liam ohgren|1.5|yes,LAK@VAN,kalshi,player_points,,Liam Ohgren,1.5,yes,0.12,0.12739495798319328,,,,,,,loss,Liam Ohgren 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|paul cotter|0.5|yes,LAK@VAN,kalshi,player_goals,,Paul Cotter,0.5,yes,0.12,0.12739495798319328,,,,,,,loss,Paul Cotter 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|team_total|VAN|4.5|yes,LAK@VAN,kalshi,team_total,VAN,,4.5,yes,0.13,0.13791937581274383,,,0.1566,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|mats zuccarello|1.5|yes,LAK@VAN,kalshi,player_points,,Mats Zuccarello,1.5,yes,0.14,0.1484313725490196,,,,,,,loss,Mats Zuccarello 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|artemi panarin|2.5|yes,LAK@VAN,kalshi,player_points,,Artemi Panarin,2.5,yes,0.14,0.1484313725490196,,,,,,,loss,Artemi Panarin 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|filip hronek|1.5|yes,LAK@VAN,kalshi,player_points,,Filip Hronek,1.5,yes,0.14,0.1484313725490196,,,,,,,loss,Filip Hronek 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|marco rossi|1.5|yes,LAK@VAN,kalshi,player_points,,Marco Rossi,1.5,yes,0.15,0.15893393393393393,,,,,,,loss,Marco Rossi 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|brandt clarke|1.5|yes,LAK@VAN,kalshi,player_points,,Brandt Clarke,1.5,yes,0.15,0.15893393393393393,,,,,,,loss,Brandt Clarke 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|joel armia|0.5|yes,LAK@VAN,kalshi,player_goals,,Joel Armia,0.5,yes,0.15,0.15893393393393393,,,,,,,loss,Joel Armia 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|spread|VAN|1.5|yes,LAK@VAN,kalshi,spread,VAN,,1.5,yes,0.16,0.169408,,,0.1841,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|p1_total||0.5|no,LAK@VAN,kalshi,p1_total,,,0.5,no,0.16,0.169408,,,0.1461,,,,loss,1P 1-2,,,,,2026-12-28,0
+kalshi|LAK@VAN|team_total|LAK|5.5|yes,LAK@VAN,kalshi,team_total,LAK,,5.5,yes,0.17,0.1798809523809524,,,0.16935,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|linus karlsson|0.5|yes,LAK@VAN,kalshi,player_goals,,Linus Karlsson,0.5,yes,0.17,0.1798809523809524,,,,,,,loss,Linus Karlsson 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|erik haula|0.5|yes,LAK@VAN,kalshi,player_goals,,Erik Haula,0.5,yes,0.18,0.19034234234234235,,,,,,,loss,Erik Haula 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|drew o connor|0.5|yes,LAK@VAN,kalshi,player_goals,,Drew O'Connor,0.5,yes,0.18,0.19034234234234235,,,,,,,win,Drew O'Connor 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|kevin fiala|1.5|yes,LAK@VAN,kalshi,player_points,,Kevin Fiala,1.5,yes,0.18,0.19034234234234235,,,,,,,loss,Kevin Fiala 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|trevor moore|0.5|yes,LAK@VAN,kalshi,player_goals,,Trevor Moore,0.5,yes,0.19,0.20077946768060836,,,,,,,loss,Trevor Moore 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|brock boeser|1.5|yes,LAK@VAN,kalshi,player_points,,Brock Boeser,1.5,yes,0.19,0.20077946768060836,,,,,,,loss,Brock Boeser 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|total||8.5|yes,LAK@VAN,kalshi,total,,,8.5,yes,0.19,0.20077946768060836,,,0.2155,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|total||4.5|no,LAK@VAN,kalshi,total,,,4.5,no,0.21,0.22161764705882353,,,0.18725000000000003,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|quinton byfield|1.5|yes,LAK@VAN,kalshi,player_points,,Quinton Byfield,1.5,yes,0.21,0.22161764705882353,,,,,,,loss,Quinton Byfield 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|mats zuccarello|0.5|yes,LAK@VAN,kalshi,player_goals,,Mats Zuccarello,0.5,yes,0.21,0.22161764705882353,,,,,,,loss,Mats Zuccarello 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|elias pettersson 25|0.5|yes,LAK@VAN,kalshi,player_points,,Elias Pettersson (#25),0.5,yes,0.21,0.22161764705882353,,,,,,,loss,Elias Pettersson 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|liam ohgren|0.5|yes,LAK@VAN,kalshi,player_goals,,Liam Ohgren,0.5,yes,0.21,0.22161764705882353,,,,,,,win,Liam Ohgren 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|jonathan lekkerimaki|0.5|yes,LAK@VAN,kalshi,player_goals,,Jonathan Lekkerimäki,0.5,yes,0.22,0.23202643171806167,,,,,,,loss,Jonathan Lekkerimäki 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|brendan gallagher|0.5|yes,LAK@VAN,kalshi,player_points,,Brendan Gallagher,0.5,yes,0.23,0.2424193548387097,,,,,,,loss,Brendan Gallagher 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|jacob quillan|0.5|yes,LAK@VAN,kalshi,player_points,,Jacob Quillan,0.5,yes,0.24,0.2527884615384615,,,,,,,loss,Jacob Quillan 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|marco rossi|0.5|yes,LAK@VAN,kalshi,player_goals,,Marco Rossi,0.5,yes,0.24,0.2527884615384615,,,,,,,loss,Marco Rossi 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|alex laferriere|1.5|yes,LAK@VAN,kalshi,player_points,,Alex Laferriere,1.5,yes,0.27,0.28381081081081083,,,,,,,loss,Alex Laferriere 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|paul cotter|0.5|yes,LAK@VAN,kalshi,player_points,,Paul Cotter,0.5,yes,0.27,0.28381081081081083,,,,,,,loss,Paul Cotter 0 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|brock boeser|0.5|yes,LAK@VAN,kalshi,player_goals,,Brock Boeser,0.5,yes,0.27,0.28381081081081083,,,,,,,loss,Brock Boeser 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|p1_result|VAN|nan|yes,LAK@VAN,kalshi,p1_result,VAN,,,yes,0.27,0.28381081081081083,,,0.26505,,,,win,1P LAK 1-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|LAK|2.5|no,LAK@VAN,kalshi,team_total,LAK,,2.5,no,0.27,0.28381081081081083,,,0.25925,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|artemi panarin|0.5|no,LAK@VAN,kalshi,player_points,,Artemi Panarin,0.5,no,0.28,0.29411764705882354,,,,,,,loss,Artemi Panarin 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|p1_total||2.5|yes,LAK@VAN,kalshi,p1_total,,,2.5,yes,0.28,0.29411764705882354,,,0.2981,,,,win,1P 1-2,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|VAN|3.5|yes,LAK@VAN,kalshi,team_total,VAN,,3.5,yes,0.28,0.29411764705882354,,,0.31325,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|total||7.5|yes,LAK@VAN,kalshi,total,,,7.5,yes,0.28,0.29411764705882354,,,0.29945,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|team_total|VAN|1.5|no,LAK@VAN,kalshi,team_total,VAN,,1.5,no,0.29,0.30441860465116277,,,0.25915,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|kevin fiala|0.5|yes,LAK@VAN,kalshi,player_goals,,Kevin Fiala,0.5,yes,0.3,0.3147147147147147,,,,,,,loss,Kevin Fiala 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|ml|VAN|nan|yes,LAK@VAN,kalshi,ml,VAN,,,yes,0.32,0.3352564102564103,0.3218896652308131,pinnacle,0.3512,0.34512680254383177,,,loss,LAK 3-2 VAN,0.3177378822614951,0.315,0.31,0.32,2026-12-28,0
+kalshi|LAK@VAN|player_goals|quinton byfield|0.5|yes,LAK@VAN,kalshi,player_goals,,Quinton Byfield,0.5,yes,0.32,0.3352564102564103,,,,,,,loss,Quinton Byfield 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|drew doughty|0.5|yes,LAK@VAN,kalshi,player_points,,Drew Doughty,0.5,yes,0.32,0.3352564102564103,,,,,,,win,Drew Doughty 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|ml|LAK|nan|no,LAK@VAN,kalshi,ml,LAK,,,no,0.32,0.3352564102564103,0.32188966523081286,pinnacle,0.35119999999999996,0.34512680254383166,,,loss,LAK 3-2 VAN,0.3177378822614949,0.315,0.31,0.32,2026-12-28,0
+kalshi|LAK@VAN|player_points|adrian kempe|0.5|no,LAK@VAN,kalshi,player_points,,Adrian Kempe,0.5,no,0.33,0.3454785478547855,,,,,,,loss,Adrian Kempe 2 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|p1_result|TIE|nan|yes,LAK@VAN,kalshi,p1_result,TIE,,,yes,0.33,0.3454785478547855,,,0.3093,,,,loss,1P LAK 1-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|team_total|LAK|4.5|yes,LAK@VAN,kalshi,team_total,LAK,,4.5,yes,0.33,0.3454785478547855,,,0.3344,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|adrian kempe|1.5|yes,LAK@VAN,kalshi,player_points,,Adrian Kempe,1.5,yes,0.33,0.3454785478547855,0.3309576962015085,pinnacle,,,,,win,Adrian Kempe 2 points,0.33041087435223515,0.33,0.32,0.34,2026-12-28,1
+kalshi|LAK@VAN|spread|LAK|2.5|yes,LAK@VAN,kalshi,spread,LAK,,2.5,yes,0.34,0.35571428571428576,,,0.3219,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|linus karlsson|0.5|yes,LAK@VAN,kalshi,player_points,,Linus Karlsson,0.5,yes,0.36,0.37613718411552344,,,,,,,win,Linus Karlsson 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|erik haula|0.5|yes,LAK@VAN,kalshi,player_points,,Erik Haula,0.5,yes,0.37,0.3863333333333333,0.3440223685038218,pinnacle,,,,,win,Erik Haula 1 points,0.34402236850382184,0.35,0.33,0.37,2026-12-28,1
+kalshi|LAK@VAN|player_points|trevor moore|0.5|yes,LAK@VAN,kalshi,player_points,,Trevor Moore,0.5,yes,0.37,0.3863333333333333,0.3522006309919721,pinnacle,,,,,loss,Trevor Moore 0 points,0.3522006309919721,0.36,0.35,0.37,2026-12-28,0
+kalshi|LAK@VAN|player_points|alex laferriere|0.5|no,LAK@VAN,kalshi,player_points,,Alex Laferriere,0.5,no,0.37,0.3863333333333333,0.35880714776276434,pinnacle,,,,,loss,Alex Laferriere 1 points,0.35880714776276434,0.36,0.34,0.38,2026-12-28,0
+kalshi|LAK@VAN|player_goals|alex laferriere|0.5|yes,LAK@VAN,kalshi,player_goals,,Alex Laferriere,0.5,yes,0.37,0.3863333333333333,,,,,,,loss,Alex Laferriere 0 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|drew o connor|0.5|yes,LAK@VAN,kalshi,player_points,,Drew O'Connor,0.5,yes,0.37,0.3863333333333333,,,,,,,win,Drew O'Connor 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|artemi panarin|0.5|yes,LAK@VAN,kalshi,player_goals,,Artemi Panarin,0.5,yes,0.38,0.3965019011406844,,,,,,,win,Artemi Panarin 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|artemi panarin|1.5|yes,LAK@VAN,kalshi,player_points,,Artemi Panarin,1.5,yes,0.39,0.4066796875,0.37920171489269594,pinnacle,,,,,loss,Artemi Panarin 1 points,0.4175334149796292,0.395,0.39,0.4,2026-12-28,0
+kalshi|LAK@VAN|player_goals|adrian kempe|0.5|yes,LAK@VAN,kalshi,player_goals,,Adrian Kempe,0.5,yes,0.4,0.4168,,,,,,,win,Adrian Kempe 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|erik gustafsson|0.5|yes,LAK@VAN,kalshi,player_points,,Erik Gustafsson,0.5,yes,0.41,0.42695473251028804,,,,,,,win,Erik Gustafsson 1 points,,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|drew doughty|0.5|yes,LAK@VAN,underdog,player_points,,Drew Doughty,0.5,yes,0.43457112506085266,0.43457112506085266,,,,,,1.23,win,Drew Doughty 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|total||5.5|no,LAK@VAN,kalshi,total,,,5.5,no,0.42,0.4370588235294117,,,0.38549999999999995,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|erik haula|0.5|yes,LAK@VAN,underdog,player_points,,Erik Haula,0.5,yes,0.44543540318737396,0.44543540318737396,0.3440223685038218,pinnacle,,,,1.2,win,Erik Haula 1 points,0.34402236850382184,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|trevor moore|0.5|yes,LAK@VAN,underdog,player_points,,Trevor Moore,0.5,yes,0.44543540318737396,0.44543540318737396,0.3522006309919721,pinnacle,,,,1.2,loss,Trevor Moore 0 points,0.3522006309919721,,,,2026-12-28,0
+kalshi|LAK@VAN|p1_result|LAK|nan|yes,LAK@VAN,kalshi,p1_result,LAK,,,yes,0.43,0.44719827586206895,,,0.42565,,,,loss,1P LAK 1-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|quinton byfield|0.5|no,LAK@VAN,kalshi,player_points,,Quinton Byfield,0.5,no,0.43,0.44719827586206895,0.4087720613950304,pinnacle,,,,,win,Quinton Byfield 0 points,0.4087720613950304,0.425,0.41,0.44,2026-12-28,1
+underdog|LAK@VAN|player_points|alex laferriere|0.5|no,LAK@VAN,underdog,player_points,,Alex Laferriere,0.5,no,0.45685682378192205,0.45685682378192205,0.35880714776276434,pinnacle,,,,1.17,loss,Alex Laferriere 1 points,0.35880714776276434,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|adrian kempe|1.5|yes,LAK@VAN,underdog,player_points,,Adrian Kempe,1.5,yes,0.45685682378192205,0.45685682378192205,0.3309576962015085,pinnacle,,,,1.17,win,Adrian Kempe 2 points,0.33041087435223515,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|jonathan lekkerimaki|0.5|yes,LAK@VAN,kalshi,player_points,,Jonathan Lekkerimäki,0.5,yes,0.44,0.4572687224669604,0.431536044835991,pinnacle,,,,,loss,Jonathan Lekkerimäki 0 points,0.431536044835991,0.435,0.43,0.44,2026-12-28,0
+kalshi|LAK@VAN|player_points|liam ohgren|0.5|yes,LAK@VAN,kalshi,player_points,,Liam Ohgren,0.5,yes,0.44,0.4572687224669604,0.46430627616618364,pinnacle,,,,,win,Liam Ohgren 1 points,0.46430627616618364,0.45,0.44,0.46,2026-12-28,1
+underdog|LAK@VAN|player_points|drew o connor|0.5|yes,LAK@VAN,underdog,player_points,,Drew O'Connor,0.5,yes,0.4648021598476946,0.4648021598476946,,,,,,1.15,win,Drew O'Connor 1 points,,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|chase wouters|1.5|yes,LAK@VAN,underdog,player_sog,,Chase Wouters,1.5,yes,0.46887937177618316,0.46887937177618316,,,,,0.262775188450607,1.14,loss,Chase Wouters 1 sog,,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|liam ohgren|1.5|no,LAK@VAN,underdog,player_sog,,Liam Ohgren,1.5,no,0.46887937177618316,0.46887937177618316,0.3906700141318151,pinnacle,,,0.45731620618779134,1.14,loss,Liam Ohgren 3 sog,0.3906700141318151,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|kevin fiala|2.5|yes,LAK@VAN,underdog,player_sog,,Kevin Fiala,2.5,yes,0.47725221770075776,0.47725221770075776,0.43527724698320036,pinnacle,,,0.3724887585805652,1.12,loss,Kevin Fiala 0 sog,0.4352772469832004,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|brock boeser|0.5|no,LAK@VAN,kalshi,player_points,,Brock Boeser,0.5,no,0.46,0.4774193548387097,0.44582631543951323,pinnacle,,,,,loss,Brock Boeser 1 points,0.4458263154395131,0.45,0.44,0.46,2026-12-28,0
+kalshi|LAK@VAN|p1_total||1.5|no,LAK@VAN,kalshi,p1_total,,,1.5,no,0.46,0.4774193548387097,0.45349982499713204,pinnacle,0.43245,,,,loss,1P 1-2,0.4472912026958549,0.435,0.43,0.44,2026-12-28,0
+kalshi|LAK@VAN|spread|LAK|1.5|yes,LAK@VAN,kalshi,spread,LAK,,1.5,yes,0.46,0.4774193548387097,0.4471931082307148,pinnacle,0.46165,0.4384703501934215,,,loss,LAK 3-2 VAN,0.4523080498185013,0.46499999999999997,0.46,0.47,2026-12-28,0
+kalshi|LAK@VAN|total||6.5|yes,LAK@VAN,kalshi,total,,,6.5,yes,0.46,0.4774193548387097,0.4656004102192757,consensus,0.50085,,,,loss,LAK 3-2 VAN,0.47289457232571114,0.455,0.45,0.46,2026-12-28,0
+kalshi|LAK@VAN|player_points|kevin fiala|0.5|no,LAK@VAN,kalshi,player_points,,Kevin Fiala,0.5,no,0.46,0.4774193548387097,0.458882927993545,pinnacle,,,,,win,Kevin Fiala 0 points,0.458882927993545,0.455,0.45,0.46,2026-12-28,1
+kalshi|LAK@VAN|team_total|LAK|3.5|no,LAK@VAN,kalshi,team_total,LAK,,3.5,no,0.46,0.4774193548387097,,,0.45665,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|artemi panarin|1.5|yes,LAK@VAN,underdog,player_points,,Artemi Panarin,1.5,yes,0.48592953074986245,0.48592953074986245,0.37920171489269594,pinnacle,,,,1.1,loss,Artemi Panarin 1 points,0.4175334149796292,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|jonathan lekkerimaki|0.5|yes,LAK@VAN,underdog,player_points,,Jonathan Lekkerimäki,0.5,yes,0.49038759983931074,0.49038759983931074,0.431536044835991,pinnacle,,,,1.09,loss,Jonathan Lekkerimäki 0 points,0.431536044835991,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|mats zuccarello|1.5|yes,LAK@VAN,underdog,player_sog,,Mats Zuccarello,1.5,yes,0.4949282257637488,0.4949282257637488,0.4724269137319091,pinnacle,,,0.45319095301410994,1.08,loss,Mats Zuccarello 0 sog,0.4724269137319091,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|adrian kempe|2.5|no,LAK@VAN,underdog,player_sog,,Adrian Kempe,2.5,no,0.4949282257637488,0.4949282257637488,0.4421979590434063,pinnacle,,,0.4020224998672437,1.08,loss,Adrian Kempe 3 sog,0.4392579960949785,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|brandt clarke|1.5|no,LAK@VAN,underdog,player_sog,,Brandt Clarke,1.5,no,0.4949282257637488,0.4949282257637488,0.41669493857595097,pinnacle,,,0.45637568523398553,1.08,loss,Brandt Clarke 2 sog,0.4239126061707226,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|quinton byfield|2.5|yes,LAK@VAN,underdog,player_sog,,Quinton Byfield,2.5,yes,0.4949282257637488,0.4949282257637488,0.4514472515969499,pinnacle,,,0.4361814440100613,1.08,loss,Quinton Byfield 0 sog,0.4514472515969499,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|liam ohgren|0.5|yes,LAK@VAN,underdog,player_points,,Liam Ohgren,0.5,yes,0.4949282257637488,0.4949282257637488,0.46430627616618364,pinnacle,,,,1.08,win,Liam Ohgren 1 points,0.46430627616618364,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|marco rossi|1.5|no,LAK@VAN,underdog,player_sog,,Marco Rossi,1.5,no,0.4949282257637488,0.4949282257637488,0.4742902485621322,pinnacle,,,0.4854568222216692,1.08,win,Marco Rossi 0 sog,0.4742902485621322,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|brock boeser|0.5|no,LAK@VAN,underdog,player_points,,Brock Boeser,0.5,no,0.4949282257637488,0.4949282257637488,0.44582631543951323,pinnacle,,,,1.08,loss,Brock Boeser 1 points,0.4458263154395131,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|quinton byfield|0.5|no,LAK@VAN,underdog,player_points,,Quinton Byfield,0.5,no,0.4949282257637488,0.4949282257637488,0.4087720613950304,pinnacle,,,,1.08,win,Quinton Byfield 0 points,0.4087720613950304,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|kevin fiala|0.5|no,LAK@VAN,underdog,player_points,,Kevin Fiala,0.5,no,0.5042664941743856,0.5042664941743856,0.458882927993545,pinnacle,,,,1.06,win,Kevin Fiala 0 points,0.458882927993545,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|marco rossi|0.5|no,LAK@VAN,underdog,player_points,,Marco Rossi,0.5,no,0.5042664941743856,0.5042664941743856,0.5055062250624879,pinnacle,,,,1.06,win,Marco Rossi 0 points,0.5055062250624879,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|linus karlsson|1.5|no,LAK@VAN,underdog,player_sog,,Linus Karlsson,1.5,no,0.5042664941743856,0.5042664941743856,0.47204754827767115,pinnacle,,,0.472452564419119,1.06,win,Linus Karlsson 0 sog,0.47204754827767115,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|VAN|2.5|yes,LAK@VAN,kalshi,team_total,VAN,,2.5,yes,0.49,0.5075,,,0.52125,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|mats zuccarello|0.5|yes,LAK@VAN,kalshi,player_points,,Mats Zuccarello,0.5,yes,0.49,0.5075,0.4810091269893864,pinnacle,,,,,win,Mats Zuccarello 1 points,0.4810091269893864,0.485,0.48,0.49,2026-12-28,1
+kalshi|LAK@VAN|player_points|filip hronek|0.5|yes,LAK@VAN,kalshi,player_points,,Filip Hronek,0.5,yes,0.49,0.5075,0.5,pinnacle,,,,,loss,Filip Hronek 0 points,0.5,0.485,0.48,0.49,2026-12-28,0
+underdog|LAK@VAN|player_sog|trey fix wolansky|1.5|yes,LAK@VAN,underdog,player_sog,,Trey Fix-Wolansky,1.5,yes,0.5090690322141417,0.5090690322141417,0.44766407161208666,consensus,,,,1.05,loss,Trey Fix-Wolansky 1 sog,0.44766407161208666,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|alex laferriere|2.5|no,LAK@VAN,underdog,player_sog,,Alex Laferriere,2.5,no,0.5090690322141417,0.5090690322141417,0.45357916385292485,pinnacle,,,0.3811763381459784,1.05,loss,Alex Laferriere 3 sog,0.4504960980130702,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|marco rossi|0.5|no,LAK@VAN,kalshi,player_points,,Marco Rossi,0.5,no,0.5,0.5175,0.5055062250624879,pinnacle,,,,,win,Marco Rossi 0 points,0.5055062250624879,0.485,0.47,0.5,2026-12-28,1
+kalshi|LAK@VAN|player_points|brandt clarke|0.5|yes,LAK@VAN,kalshi,player_points,,Brandt Clarke,0.5,yes,0.5,0.5175,0.49327872882454105,pinnacle,,,,,loss,Brandt Clarke 0 points,0.49327872882454105,0.505,0.49,0.52,2026-12-28,0
+underdog|LAK@VAN|player_points|erik gustafsson|0.5|yes,LAK@VAN,underdog,player_points,,Erik Gustafsson,0.5,yes,0.5189538677911153,0.5189538677911153,,,,,,1.03,win,Erik Gustafsson 1 points,,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|brock boeser|1.5|no,LAK@VAN,underdog,player_sog,,Brock Boeser,1.5,no,0.5189538677911153,0.5189538677911153,0.3867738372500048,pinnacle,,,0.4341868727909748,1.03,loss,Brock Boeser 2 sog,0.3867738372500048,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|marco rossi|0.5|yes,LAK@VAN,kalshi,player_points,,Marco Rossi,0.5,yes,0.51,0.5275,0.4944937749375121,pinnacle,,,,,loss,Marco Rossi 0 points,0.4944937749375121,0.515,0.5,0.53,2026-12-28,0
+kalshi|LAK@VAN|player_points|brandt clarke|0.5|no,LAK@VAN,kalshi,player_points,,Brandt Clarke,0.5,no,0.51,0.5275,0.506721271175459,pinnacle,,,,,win,Brandt Clarke 0 points,0.506721271175459,0.495,0.48,0.51,2026-12-28,1
+underdog|LAK@VAN|player_sog|trevor moore|1.5|yes,LAK@VAN,underdog,player_sog,,Trevor Moore,1.5,yes,0.5345224838248488,0.5345224838248488,0.505506225062488,pinnacle,,,0.5972390624507982,1.0,win,Trevor Moore 2 sog,0.5167538389805905,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|drew o connor|1.5|yes,LAK@VAN,underdog,player_sog,,Drew O'Connor,1.5,yes,0.5345224838248488,0.5345224838248488,,,,,0.5071058615795184,1.0,loss,Drew O'Connor 1 sog,,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|drew o connor|1.5|no,LAK@VAN,underdog,player_sog,,Drew O'Connor,1.5,no,0.5345224838248488,0.5345224838248488,,,,,0.4928941384204816,1.0,win,Drew O'Connor 1 sog,,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|filip hronek|1.5|yes,LAK@VAN,underdog,player_sog,,Filip Hronek,1.5,yes,0.5345224838248488,0.5345224838248488,0.4787708928615623,pinnacle,,,0.4510682140463629,1.0,loss,Filip Hronek 1 sog,0.4787708928615623,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|filip hronek|1.5|no,LAK@VAN,underdog,player_sog,,Filip Hronek,1.5,no,0.5345224838248488,0.5345224838248488,0.5212291071384376,pinnacle,,,0.5489317859536371,1.0,win,Filip Hronek 1 sog,0.5212291071384376,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|trevor moore|1.5|no,LAK@VAN,underdog,player_sog,,Trevor Moore,1.5,no,0.5345224838248488,0.5345224838248488,0.494493774937512,pinnacle,,,0.40276093754920184,1.0,loss,Trevor Moore 2 sog,0.48324616101940954,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|jonathan lekkerimaki|1.5|yes,LAK@VAN,underdog,player_sog,,Jonathan Lekkerimäki,1.5,yes,0.5345224838248488,0.5345224838248488,0.4887959885212434,pinnacle,,,,1.0,loss,Jonathan Lekkerimäki 0 sog,0.4887959885212434,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|filip hronek|0.5|no,LAK@VAN,underdog,player_points,,Filip Hronek,0.5,no,0.5345224838248488,0.5345224838248488,0.5,pinnacle,,,,1.0,win,Filip Hronek 0 points,0.5,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|mats zuccarello|0.5|no,LAK@VAN,underdog,player_points,,Mats Zuccarello,0.5,no,0.5345224838248488,0.5345224838248488,0.5189908730106136,pinnacle,,,,1.0,loss,Mats Zuccarello 1 points,0.5189908730106136,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|brandt clarke|0.5|no,LAK@VAN,underdog,player_points,,Brandt Clarke,0.5,no,0.5345224838248488,0.5345224838248488,0.506721271175459,pinnacle,,,,1.0,win,Brandt Clarke 0 points,0.506721271175459,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|mats zuccarello|0.5|yes,LAK@VAN,underdog,player_points,,Mats Zuccarello,0.5,yes,0.5345224838248488,0.5345224838248488,0.4810091269893864,pinnacle,,,,1.0,win,Mats Zuccarello 1 points,0.4810091269893864,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|filip hronek|0.5|yes,LAK@VAN,underdog,player_points,,Filip Hronek,0.5,yes,0.5345224838248488,0.5345224838248488,0.5,pinnacle,,,,1.0,loss,Filip Hronek 0 points,0.5,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|brandt clarke|0.5|yes,LAK@VAN,underdog,player_points,,Brandt Clarke,0.5,yes,0.5345224838248488,0.5345224838248488,0.49327872882454105,pinnacle,,,,1.0,loss,Brandt Clarke 0 points,0.49327872882454105,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|artemi panarin|2.5|yes,LAK@VAN,underdog,player_sog,,Artemi Panarin,2.5,yes,0.5345224838248488,0.5345224838248488,0.5212291071384377,pinnacle,,,0.5283842078493326,1.0,loss,Artemi Panarin 2 sog,0.5212291071384377,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|jonathan lekkerimaki|1.5|no,LAK@VAN,underdog,player_sog,,Jonathan Lekkerimäki,1.5,no,0.5345224838248488,0.5345224838248488,0.5112040114787566,pinnacle,,,,1.0,win,Jonathan Lekkerimäki 0 sog,0.5112040114787566,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|artemi panarin|2.5|no,LAK@VAN,underdog,player_sog,,Artemi Panarin,2.5,no,0.5345224838248488,0.5345224838248488,0.47877089286156227,pinnacle,,,0.4716157921506674,1.0,win,Artemi Panarin 2 sog,0.47877089286156227,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|VAN|2.5|no,LAK@VAN,kalshi,team_total,VAN,,2.5,no,0.52,0.5375,,,0.47875,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|filip hronek|0.5|no,LAK@VAN,kalshi,player_points,,Filip Hronek,0.5,no,0.52,0.5375,0.5,pinnacle,,,,,win,Filip Hronek 0 points,0.5,0.515,0.51,0.52,2026-12-28,1
+kalshi|LAK@VAN|player_points|mats zuccarello|0.5|no,LAK@VAN,kalshi,player_points,,Mats Zuccarello,0.5,no,0.52,0.5375,0.5189908730106136,pinnacle,,,,,loss,Mats Zuccarello 1 points,0.5189908730106136,0.515,0.51,0.52,2026-12-28,0
+kalshi|LAK@VAN|player_points|kevin fiala|0.5|yes,LAK@VAN,kalshi,player_points,,Kevin Fiala,0.5,yes,0.55,0.5673480662983426,0.541117072006455,pinnacle,,,,,loss,Kevin Fiala 0 points,0.541117072006455,0.545,0.54,0.55,2026-12-28,0
+kalshi|LAK@VAN|team_total|LAK|3.5|yes,LAK@VAN,kalshi,team_total,LAK,,3.5,yes,0.55,0.5673480662983426,,,0.54335,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|p1_total||1.5|yes,LAK@VAN,kalshi,p1_total,,,1.5,yes,0.55,0.5673480662983426,0.546500175002868,pinnacle,0.56755,,,,win,1P 1-2,0.5527087973041451,0.565,0.56,0.57,2026-12-28,1
+kalshi|LAK@VAN|spread|LAK|1.5|no,LAK@VAN,kalshi,spread,LAK,,1.5,no,0.55,0.5673480662983426,0.5528068917692852,pinnacle,0.53835,0.5615296498065785,,,win,LAK 3-2 VAN,0.5476919501814987,0.535,0.53,0.54,2026-12-28,1
+kalshi|LAK@VAN|total||6.5|no,LAK@VAN,kalshi,total,,,6.5,no,0.55,0.5673480662983426,0.5343995897807243,consensus,0.49915,,,,win,LAK 3-2 VAN,0.5271054276742888,0.545,0.54,0.55,2026-12-28,1
+kalshi|LAK@VAN|player_points|brock boeser|0.5|yes,LAK@VAN,kalshi,player_points,,Brock Boeser,0.5,yes,0.55,0.5673480662983426,0.5541736845604868,pinnacle,,,,,win,Brock Boeser 1 points,0.5541736845604869,0.55,0.54,0.56,2026-12-28,1
+underdog|LAK@VAN|player_sog|trey fix wolansky|1.5|no,LAK@VAN,underdog,player_sog,,Trey Fix-Wolansky,1.5,no,0.5686409402392009,0.5686409402392009,0.5523359283879133,consensus,,,,0.94,win,Trey Fix-Wolansky 1 sog,0.5523359283879133,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_sog|jonathan lekkerimaki|1.5|no,LAK@VAN,prizepicks,player_sog,,Jonathan Lekkerimäki,1.5,no,0.5773502691896258,0.5773502691896258,0.5112040114787566,pinnacle,,,,,win,Jonathan Lekkerimäki 0 sog,0.5112040114787566,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_sog|trevor moore|1.5|no,LAK@VAN,prizepicks,player_sog,,Trevor Moore,1.5,no,0.5773502691896258,0.5773502691896258,0.494493774937512,pinnacle,,,0.40276093754920184,,loss,Trevor Moore 2 sog,0.48324616101940954,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_sog|filip hronek|1.5|no,LAK@VAN,prizepicks,player_sog,,Filip Hronek,1.5,no,0.5773502691896258,0.5773502691896258,0.5212291071384376,pinnacle,,,0.5489317859536371,,win,Filip Hronek 1 sog,0.5212291071384376,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_sog|jonathan lekkerimaki|1.5|yes,LAK@VAN,prizepicks,player_sog,,Jonathan Lekkerimäki,1.5,yes,0.5773502691896258,0.5773502691896258,0.4887959885212434,pinnacle,,,,,loss,Jonathan Lekkerimäki 0 sog,0.4887959885212434,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_points|filip hronek|0.5|yes,LAK@VAN,prizepicks,player_points,,Filip Hronek,0.5,yes,0.5773502691896258,0.5773502691896258,0.5,pinnacle,,,,,loss,Filip Hronek 0 points,0.5,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_points|brandt clarke|0.5|yes,LAK@VAN,prizepicks,player_points,,Brandt Clarke,0.5,yes,0.5773502691896258,0.5773502691896258,0.49327872882454105,pinnacle,,,,,loss,Brandt Clarke 0 points,0.49327872882454105,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_sog|drew o connor|1.5|yes,LAK@VAN,prizepicks,player_sog,,Drew O'Connor,1.5,yes,0.5773502691896258,0.5773502691896258,,,,,0.5071058615795184,,loss,Drew O'Connor 1 sog,,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_sog|drew o connor|1.5|no,LAK@VAN,prizepicks,player_sog,,Drew O'Connor,1.5,no,0.5773502691896258,0.5773502691896258,,,,,0.4928941384204816,,win,Drew O'Connor 1 sog,,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_sog|trevor moore|1.5|yes,LAK@VAN,prizepicks,player_sog,,Trevor Moore,1.5,yes,0.5773502691896258,0.5773502691896258,0.505506225062488,pinnacle,,,0.5972390624507982,,win,Trevor Moore 2 sog,0.5167538389805905,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_points|brandt clarke|0.5|no,LAK@VAN,prizepicks,player_points,,Brandt Clarke,0.5,no,0.5773502691896258,0.5773502691896258,0.506721271175459,pinnacle,,,,,win,Brandt Clarke 0 points,0.506721271175459,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_points|mats zuccarello|0.5|no,LAK@VAN,prizepicks,player_points,,Mats Zuccarello,0.5,no,0.5773502691896258,0.5773502691896258,0.5189908730106136,pinnacle,,,,,loss,Mats Zuccarello 1 points,0.5189908730106136,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_points|mats zuccarello|0.5|yes,LAK@VAN,prizepicks,player_points,,Mats Zuccarello,0.5,yes,0.5773502691896258,0.5773502691896258,0.4810091269893864,pinnacle,,,,,win,Mats Zuccarello 1 points,0.4810091269893864,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_points|marco rossi|0.5|no,LAK@VAN,prizepicks,player_points,,Marco Rossi,0.5,no,0.5773502691896258,0.5773502691896258,0.5055062250624879,pinnacle,,,,,win,Marco Rossi 0 points,0.5055062250624879,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_points|marco rossi|0.5|yes,LAK@VAN,prizepicks,player_points,,Marco Rossi,0.5,yes,0.5773502691896258,0.5773502691896258,0.4944937749375121,pinnacle,,,,,loss,Marco Rossi 0 points,0.4944937749375121,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_points|filip hronek|0.5|no,LAK@VAN,prizepicks,player_points,,Filip Hronek,0.5,no,0.5773502691896258,0.5773502691896258,0.5,pinnacle,,,,,win,Filip Hronek 0 points,0.5,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_sog|artemi panarin|2.5|yes,LAK@VAN,prizepicks,player_sog,,Artemi Panarin,2.5,yes,0.5773502691896258,0.5773502691896258,0.5212291071384377,pinnacle,,,0.5283842078493326,,loss,Artemi Panarin 2 sog,0.5212291071384377,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_sog|artemi panarin|2.5|no,LAK@VAN,prizepicks,player_sog,,Artemi Panarin,2.5,no,0.5773502691896258,0.5773502691896258,0.47877089286156227,pinnacle,,,0.4716157921506674,,win,Artemi Panarin 2 sog,0.47877089286156227,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_sog|alex laferriere|2.5|yes,LAK@VAN,prizepicks,player_sog,,Alex Laferriere,2.5,yes,0.5773502691896258,0.5773502691896258,0.5464208361470752,pinnacle,,,0.6188236618540216,,win,Alex Laferriere 3 sog,0.5495039019869298,,,,2026-12-28,1
+prizepicks|LAK@VAN|player_sog|alex laferriere|2.5|no,LAK@VAN,prizepicks,player_sog,,Alex Laferriere,2.5,no,0.5773502691896258,0.5773502691896258,0.45357916385292485,pinnacle,,,0.3811763381459784,,loss,Alex Laferriere 3 sog,0.4504960980130702,,,,2026-12-28,0
+prizepicks|LAK@VAN|player_sog|filip hronek|1.5|yes,LAK@VAN,prizepicks,player_sog,,Filip Hronek,1.5,yes,0.5773502691896258,0.5773502691896258,0.4787708928615623,pinnacle,,,0.4510682140463629,,loss,Filip Hronek 1 sog,0.4787708928615623,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|jonathan lekkerimaki|0.5|no,LAK@VAN,kalshi,player_points,,Jonathan Lekkerimäki,0.5,no,0.57,0.5871999999999999,0.5684639551640089,pinnacle,,,,,win,Jonathan Lekkerimäki 0 points,0.5684639551640089,0.565,0.56,0.57,2026-12-28,1
+kalshi|LAK@VAN|player_points|liam ohgren|0.5|no,LAK@VAN,kalshi,player_points,,Liam Ohgren,0.5,no,0.57,0.5871999999999999,0.5356937238338164,pinnacle,,,,,loss,Liam Ohgren 1 points,0.5356937238338164,0.55,0.54,0.56,2026-12-28,0
+underdog|LAK@VAN|player_sog|alex laferriere|2.5|yes,LAK@VAN,underdog,player_sog,,Alex Laferriere,2.5,yes,0.5873873448624711,0.5873873448624711,0.5464208361470752,pinnacle,,,0.6188236618540216,0.91,win,Alex Laferriere 3 sog,0.5495039019869298,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|linus karlsson|1.5|yes,LAK@VAN,underdog,player_sog,,Linus Karlsson,1.5,yes,0.5939138709164986,0.5939138709164986,0.5279524517223289,pinnacle,,,0.527547435580881,0.9,loss,Linus Karlsson 0 sog,0.5279524517223289,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|kevin fiala|0.5|yes,LAK@VAN,underdog,player_points,,Kevin Fiala,0.5,yes,0.5939138709164986,0.5939138709164986,0.541117072006455,pinnacle,,,,0.9,loss,Kevin Fiala 0 points,0.541117072006455,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|marco rossi|0.5|yes,LAK@VAN,underdog,player_points,,Marco Rossi,0.5,yes,0.5939138709164986,0.5939138709164986,0.4944937749375121,pinnacle,,,,0.9,loss,Marco Rossi 0 points,0.4944937749375121,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|quinton byfield|0.5|yes,LAK@VAN,kalshi,player_points,,Quinton Byfield,0.5,yes,0.58,0.5970930232558139,0.5912279386049696,pinnacle,,,,,loss,Quinton Byfield 0 points,0.5912279386049696,0.575,0.56,0.59,2026-12-28,0
+underdog|LAK@VAN|player_sog|marco rossi|1.5|yes,LAK@VAN,underdog,player_sog,,Marco Rossi,1.5,yes,0.6005870604773581,0.6005870604773581,0.5257097514378678,pinnacle,,,0.5145431777783308,0.89,loss,Marco Rossi 0 sog,0.5257097514378678,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|mats zuccarello|1.5|no,LAK@VAN,underdog,player_sog,,Mats Zuccarello,1.5,no,0.6005870604773581,0.6005870604773581,0.527573086268091,pinnacle,,,0.5468090469858901,0.89,win,Mats Zuccarello 0 sog,0.527573086268091,,,,2026-12-28,1
+kalshi|LAK@VAN|p1_result|LAK|nan|no,LAK@VAN,kalshi,p1_result,LAK,,,no,0.59,0.60698224852071,,,0.57435,,,,win,1P LAK 1-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|total||5.5|yes,LAK@VAN,kalshi,total,,,5.5,yes,0.59,0.60698224852071,,,0.6145,,,,loss,LAK 3-2 VAN,,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|liam ohgren|0.5|no,LAK@VAN,underdog,player_points,,Liam Ohgren,0.5,no,0.6074119134373281,0.6074119134373281,0.5356937238338164,pinnacle,,,,0.88,loss,Liam Ohgren 1 points,0.5356937238338164,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|brandt clarke|1.5|yes,LAK@VAN,underdog,player_sog,,Brandt Clarke,1.5,yes,0.6074119134373281,0.6074119134373281,0.583305061424049,pinnacle,,,0.5436243147660145,0.88,win,Brandt Clarke 2 sog,0.5760873938292774,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|quinton byfield|2.5|no,LAK@VAN,underdog,player_sog,,Quinton Byfield,2.5,no,0.6074119134373281,0.6074119134373281,0.5485527484030501,pinnacle,,,0.5638185559899387,0.88,win,Quinton Byfield 0 sog,0.5485527484030501,,,,2026-12-28,1
+underdog|LAK@VAN|player_sog|adrian kempe|2.5|yes,LAK@VAN,underdog,player_sog,,Adrian Kempe,2.5,yes,0.6074119134373281,0.6074119134373281,0.5578020409565937,pinnacle,,,0.5979775001327563,0.88,win,Adrian Kempe 3 sog,0.5607420039050215,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|jonathan lekkerimaki|0.5|no,LAK@VAN,underdog,player_points,,Jonathan Lekkerimäki,0.5,no,0.6143936595687917,0.6143936595687917,0.5684639551640089,pinnacle,,,,0.87,win,Jonathan Lekkerimäki 0 points,0.5684639551640089,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|erik gustafsson|0.5|no,LAK@VAN,kalshi,player_points,,Erik Gustafsson,0.5,no,0.61,0.6266871165644171,,,,,,,loss,Erik Gustafsson 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|adrian kempe|0.5|no,LAK@VAN,kalshi,player_goals,,Adrian Kempe,0.5,no,0.61,0.6266871165644171,,,,,,,loss,Adrian Kempe 1 goals,,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|quinton byfield|0.5|yes,LAK@VAN,underdog,player_points,,Quinton Byfield,0.5,yes,0.6288499809704103,0.6288499809704103,0.5912279386049696,pinnacle,,,,0.85,loss,Quinton Byfield 0 points,0.5912279386049696,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|brock boeser|0.5|yes,LAK@VAN,underdog,player_points,,Brock Boeser,0.5,yes,0.6288499809704103,0.6288499809704103,0.5541736845604868,pinnacle,,,,0.85,win,Brock Boeser 1 points,0.5541736845604869,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|artemi panarin|1.5|no,LAK@VAN,kalshi,player_points,,Artemi Panarin,1.5,no,0.62,0.6365217391304347,0.6207982851073041,pinnacle,,,,,win,Artemi Panarin 1 points,0.5824665850203707,0.605,0.6,0.61,2026-12-28,1
+underdog|LAK@VAN|player_sog|kevin fiala|2.5|no,LAK@VAN,underdog,player_sog,,Kevin Fiala,2.5,no,0.6440029925600588,0.6440029925600588,0.5647227530167996,pinnacle,,,0.6275112414194348,0.83,win,Kevin Fiala 0 sog,0.5647227530167995,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|artemi panarin|0.5|no,LAK@VAN,kalshi,player_goals,,Artemi Panarin,0.5,no,0.63,0.6463291139240507,,,,,,,loss,Artemi Panarin 1 goals,,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|liam ohgren|1.5|yes,LAK@VAN,underdog,player_sog,,Liam Ohgren,1.5,yes,0.651856687591279,0.651856687591279,0.6093299858681849,pinnacle,,,0.5426837938122087,0.82,win,Liam Ohgren 3 sog,0.6093299858681849,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|erik haula|0.5|no,LAK@VAN,kalshi,player_points,,Erik Haula,0.5,no,0.64,0.6561538461538462,0.6559776314961783,pinnacle,,,,,loss,Erik Haula 1 points,0.6559776314961782,0.65,0.63,0.67,2026-12-28,0
+kalshi|LAK@VAN|player_points|alex laferriere|0.5|yes,LAK@VAN,kalshi,player_points,,Alex Laferriere,0.5,yes,0.64,0.6561538461538462,0.6411928522372357,pinnacle,,,,,win,Alex Laferriere 1 points,0.6411928522372357,0.64,0.62,0.66,2026-12-28,1
+kalshi|LAK@VAN|player_goals|alex laferriere|0.5|no,LAK@VAN,kalshi,player_goals,,Alex Laferriere,0.5,no,0.64,0.6561538461538462,,,,,,,win,Alex Laferriere 0 goals,,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|erik gustafsson|0.5|no,LAK@VAN,underdog,player_points,,Erik Gustafsson,0.5,no,0.6599043010183318,0.6599043010183318,,,,,,0.81,loss,Erik Gustafsson 1 points,,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|brock boeser|1.5|yes,LAK@VAN,underdog,player_sog,,Brock Boeser,1.5,yes,0.6599043010183318,0.6599043010183318,0.6132261627499952,pinnacle,,,0.5658131272090252,0.81,win,Brock Boeser 2 sog,0.6132261627499952,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|drew o connor|0.5|no,LAK@VAN,kalshi,player_points,,Drew O'Connor,0.5,no,0.65,0.6659477124183006,,,,,,,loss,Drew O'Connor 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|trevor moore|0.5|no,LAK@VAN,kalshi,player_points,,Trevor Moore,0.5,no,0.65,0.6659477124183006,0.6477993690080279,pinnacle,,,,,win,Trevor Moore 0 points,0.6477993690080279,0.64,0.63,0.65,2026-12-28,1
+kalshi|LAK@VAN|player_points|linus karlsson|0.5|no,LAK@VAN,kalshi,player_points,,Linus Karlsson,0.5,no,0.66,0.6757615894039736,,,,,,,loss,Linus Karlsson 1 points,,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|artemi panarin|1.5|no,LAK@VAN,underdog,player_points,,Artemi Panarin,1.5,no,0.685285235672883,0.685285235672883,0.6207982851073041,pinnacle,,,,0.78,win,Artemi Panarin 1 points,0.5824665850203707,,,,2026-12-28,1
+kalshi|LAK@VAN|spread|LAK|2.5|no,LAK@VAN,kalshi,spread,LAK,,2.5,no,0.67,0.685503355704698,,,0.6780999999999999,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|adrian kempe|1.5|no,LAK@VAN,kalshi,player_points,,Adrian Kempe,1.5,no,0.68,0.6952380952380953,0.6690423037984915,pinnacle,,,,,loss,Adrian Kempe 2 points,0.6695891256477648,0.67,0.66,0.68,2026-12-28,0
+kalshi|LAK@VAN|team_total|LAK|4.5|no,LAK@VAN,kalshi,team_total,LAK,,4.5,no,0.68,0.6952380952380953,,,0.6656,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|drew o connor|0.5|no,LAK@VAN,underdog,player_points,,Drew O'Connor,0.5,no,0.7033190576642747,0.7033190576642747,,,,,,0.76,loss,Drew O'Connor 1 points,,,,,2026-12-28,0
+underdog|LAK@VAN|player_sog|chase wouters|1.5|no,LAK@VAN,underdog,player_sog,,Chase Wouters,1.5,no,0.7033190576642747,0.7033190576642747,,,,,0.737224811549393,0.76,win,Chase Wouters 1 sog,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|quinton byfield|0.5|no,LAK@VAN,kalshi,player_goals,,Quinton Byfield,0.5,no,0.69,0.705,,,,,,,win,Quinton Byfield 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|drew doughty|0.5|no,LAK@VAN,kalshi,player_points,,Drew Doughty,0.5,no,0.69,0.705,,,,,,,loss,Drew Doughty 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|adrian kempe|0.5|yes,LAK@VAN,kalshi,player_points,,Adrian Kempe,0.5,yes,0.69,0.705,,,,,,,win,Adrian Kempe 2 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|p1_result|TIE|nan|no,LAK@VAN,kalshi,p1_result,TIE,,,no,0.69,0.705,,,0.6907,,,,win,1P LAK 1-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|ml|LAK|nan|yes,LAK@VAN,kalshi,ml,LAK,,,yes,0.69,0.705,0.6781103347691871,pinnacle,0.6488,0.6548731974561683,,,win,LAK 3-2 VAN,0.6822621177385051,0.685,0.68,0.69,2026-12-28,1
+kalshi|LAK@VAN|ml|VAN|nan|no,LAK@VAN,kalshi,ml,VAN,,,no,0.69,0.705,0.6781103347691869,pinnacle,0.6488,0.6548731974561682,,,win,LAK 3-2 VAN,0.6822621177385049,0.685,0.68,0.69,2026-12-28,1
+underdog|LAK@VAN|player_points|adrian kempe|1.5|no,LAK@VAN,underdog,player_points,,Adrian Kempe,1.5,no,0.7126966450997984,0.7126966450997984,0.6690423037984915,pinnacle,,,,0.75,loss,Adrian Kempe 2 points,0.6695891256477648,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|alex laferriere|0.5|yes,LAK@VAN,underdog,player_points,,Alex Laferriere,0.5,yes,0.7126966450997984,0.7126966450997984,0.6411928522372357,pinnacle,,,,0.75,win,Alex Laferriere 1 points,0.6411928522372357,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|erik haula|0.5|no,LAK@VAN,underdog,player_points,,Erik Haula,0.5,no,0.7223276808443903,0.7223276808443903,0.6559776314961783,pinnacle,,,,0.74,loss,Erik Haula 1 points,0.6559776314961782,,,,2026-12-28,0
+underdog|LAK@VAN|player_points|trevor moore|0.5|no,LAK@VAN,underdog,player_points,,Trevor Moore,0.5,no,0.7223276808443903,0.7223276808443903,0.6477993690080279,pinnacle,,,,0.74,win,Trevor Moore 0 points,0.6477993690080279,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|kevin fiala|0.5|no,LAK@VAN,kalshi,player_goals,,Kevin Fiala,0.5,no,0.71,0.7244285714285714,,,,,,,win,Kevin Fiala 0 goals,,,,,2026-12-28,1
+underdog|LAK@VAN|player_points|drew doughty|0.5|no,LAK@VAN,underdog,player_points,,Drew Doughty,0.5,no,0.7322225805819846,0.7322225805819846,,,,,,0.73,loss,Drew Doughty 1 points,,,,,2026-12-28,0
+kalshi|LAK@VAN|team_total|VAN|1.5|yes,LAK@VAN,kalshi,team_total,VAN,,1.5,yes,0.72,0.7341304347826086,,,0.74085,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|artemi panarin|0.5|yes,LAK@VAN,kalshi,player_points,,Artemi Panarin,0.5,yes,0.73,0.7438235294117647,,,,,,,win,Artemi Panarin 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|VAN|3.5|no,LAK@VAN,kalshi,team_total,VAN,,3.5,no,0.73,0.7438235294117647,,,0.68675,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|p1_total||2.5|no,LAK@VAN,kalshi,p1_total,,,2.5,no,0.73,0.7438235294117647,,,0.7019,,,,loss,1P 1-2,,,,,2026-12-28,0
+kalshi|LAK@VAN|total||7.5|no,LAK@VAN,kalshi,total,,,7.5,no,0.73,0.7438235294117647,,,0.70055,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|brock boeser|0.5|no,LAK@VAN,kalshi,player_goals,,Brock Boeser,0.5,no,0.74,0.7534814814814814,,,,,,,win,Brock Boeser 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|paul cotter|0.5|no,LAK@VAN,kalshi,player_points,,Paul Cotter,0.5,no,0.74,0.7534814814814814,,,,,,,win,Paul Cotter 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|LAK|2.5|yes,LAK@VAN,kalshi,team_total,LAK,,2.5,yes,0.74,0.7534814814814814,,,0.74075,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|alex laferriere|1.5|no,LAK@VAN,kalshi,player_points,,Alex Laferriere,1.5,no,0.74,0.7534814814814814,,,,,,,win,Alex Laferriere 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|p1_result|VAN|nan|no,LAK@VAN,kalshi,p1_result,VAN,,,no,0.75,0.7631578947368421,,,0.73495,,,,loss,1P LAK 1-2 VAN,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_goals|marco rossi|0.5|no,LAK@VAN,kalshi,player_goals,,Marco Rossi,0.5,no,0.77,0.7824031007751938,,,,,,,win,Marco Rossi 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|jacob quillan|0.5|no,LAK@VAN,kalshi,player_points,,Jacob Quillan,0.5,no,0.77,0.7824031007751938,,,,,,,win,Jacob Quillan 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|brendan gallagher|0.5|no,LAK@VAN,kalshi,player_points,,Brendan Gallagher,0.5,no,0.79,0.8016666666666667,,,,,,,win,Brendan Gallagher 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|jonathan lekkerimaki|0.5|no,LAK@VAN,kalshi,player_goals,,Jonathan Lekkerimäki,0.5,no,0.79,0.8016666666666667,,,,,,,win,Jonathan Lekkerimäki 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|total||4.5|yes,LAK@VAN,kalshi,total,,,4.5,yes,0.8,0.8112,,,0.81275,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|quinton byfield|1.5|no,LAK@VAN,kalshi,player_points,,Quinton Byfield,1.5,no,0.8,0.8112,,,,,,,win,Quinton Byfield 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|mats zuccarello|0.5|no,LAK@VAN,kalshi,player_goals,,Mats Zuccarello,0.5,no,0.8,0.8112,,,,,,,win,Mats Zuccarello 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|elias pettersson 25|0.5|no,LAK@VAN,kalshi,player_points,,Elias Pettersson (#25),0.5,no,0.8,0.8112,,,,,,,win,Elias Pettersson 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|liam ohgren|0.5|no,LAK@VAN,kalshi,player_goals,,Liam Ohgren,0.5,no,0.8,0.8112,,,,,,,loss,Liam Ohgren 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|brock boeser|1.5|no,LAK@VAN,kalshi,player_points,,Brock Boeser,1.5,no,0.82,0.8304132231404958,,,,,,,win,Brock Boeser 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|total||8.5|no,LAK@VAN,kalshi,total,,,8.5,no,0.82,0.8304132231404958,,,0.7845,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|erik haula|0.5|no,LAK@VAN,kalshi,player_goals,,Erik Haula,0.5,no,0.83,0.8399166666666666,,,,,,,win,Erik Haula 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|trevor moore|0.5|no,LAK@VAN,kalshi,player_goals,,Trevor Moore,0.5,no,0.83,0.8399166666666666,,,,,,,win,Trevor Moore 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|drew o connor|0.5|no,LAK@VAN,kalshi,player_goals,,Drew O'Connor,0.5,no,0.83,0.8399166666666666,,,,,,,loss,Drew O'Connor 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|kevin fiala|1.5|no,LAK@VAN,kalshi,player_points,,Kevin Fiala,1.5,no,0.84,0.8494117647058823,,,,,,,win,Kevin Fiala 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|linus karlsson|0.5|no,LAK@VAN,kalshi,player_goals,,Linus Karlsson,0.5,no,0.84,0.8494117647058823,,,,,,,win,Linus Karlsson 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|spread|VAN|1.5|no,LAK@VAN,kalshi,spread,VAN,,1.5,no,0.85,0.8589743589743589,,,0.8159,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|LAK|5.5|no,LAK@VAN,kalshi,team_total,LAK,,5.5,no,0.85,0.8589743589743589,,,0.83065,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|p1_total||0.5|yes,LAK@VAN,kalshi,p1_total,,,0.5,yes,0.86,0.868448275862069,,,0.8539,,,,win,1P 1-2,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|brandt clarke|1.5|no,LAK@VAN,kalshi,player_points,,Brandt Clarke,1.5,no,0.86,0.868448275862069,,,,,,,win,Brandt Clarke 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|marco rossi|1.5|no,LAK@VAN,kalshi,player_points,,Marco Rossi,1.5,no,0.86,0.868448275862069,,,,,,,win,Marco Rossi 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|joel armia|0.5|no,LAK@VAN,kalshi,player_goals,,Joel Armia,0.5,no,0.86,0.868448275862069,,,,,,,win,Joel Armia 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|mats zuccarello|1.5|no,LAK@VAN,kalshi,player_points,,Mats Zuccarello,1.5,no,0.87,0.8779824561403509,,,,,,,win,Mats Zuccarello 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|filip hronek|1.5|no,LAK@VAN,kalshi,player_points,,Filip Hronek,1.5,no,0.87,0.8779824561403509,,,,,,,win,Filip Hronek 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|artemi panarin|2.5|no,LAK@VAN,kalshi,player_points,,Artemi Panarin,2.5,no,0.88,0.8874336283185841,,,,,,,win,Artemi Panarin 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|brandt clarke|0.5|no,LAK@VAN,kalshi,player_goals,,Brandt Clarke,0.5,no,0.89,0.896875,,,,,,,win,Brandt Clarke 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|total||3.5|yes,LAK@VAN,kalshi,total,,,3.5,yes,0.89,0.896875,,,0.8903,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|VAN|4.5|no,LAK@VAN,kalshi,team_total,VAN,,4.5,no,0.89,0.896875,,,0.8434,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|paul cotter|0.5|no,LAK@VAN,kalshi,player_goals,,Paul Cotter,0.5,no,0.89,0.896875,,,,,,,win,Paul Cotter 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|liam ohgren|1.5|no,LAK@VAN,kalshi,player_points,,Liam Ohgren,1.5,no,0.89,0.896875,,,,,,,win,Liam Ohgren 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|jonathan lekkerimaki|1.5|no,LAK@VAN,kalshi,player_points,,Jonathan Lekkerimäki,1.5,no,0.9,0.9063063063063064,,,,,,,win,Jonathan Lekkerimäki 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|LAK|1.5|yes,LAK@VAN,kalshi,team_total,LAK,,1.5,yes,0.9,0.9063063063063064,,,0.89215,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|brendan gallagher|0.5|no,LAK@VAN,kalshi,player_goals,,Brendan Gallagher,0.5,no,0.9,0.9063063063063064,,,,,,,win,Brendan Gallagher 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|scott laughton|0.5|no,LAK@VAN,kalshi,player_goals,,Scott Laughton,0.5,no,0.91,0.9157798165137615,,,,,,,win,Scott Laughton 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|spread|VAN|2.5|no,LAK@VAN,kalshi,spread,VAN,,2.5,no,0.91,0.9157798165137615,,,0.89955,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|andre lee|0.5|no,LAK@VAN,kalshi,player_goals,,Andre Lee,0.5,no,0.91,0.9157798165137615,,,,,,,win,Andre Lee 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|filip hronek|0.5|no,LAK@VAN,kalshi,player_goals,,Filip Hronek,0.5,no,0.91,0.9157798165137615,,,,,,,win,Filip Hronek 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|alex turcotte|0.5|no,LAK@VAN,kalshi,player_goals,,Alex Turcotte,0.5,no,0.91,0.9157798165137615,,,,,,,win,Alex Turcotte 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|adrian kempe|2.5|no,LAK@VAN,kalshi,player_points,,Adrian Kempe,2.5,no,0.91,0.9157798165137615,,,,,,,win,Adrian Kempe 2 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|jacob quillan|0.5|no,LAK@VAN,kalshi,player_goals,,Jacob Quillan,0.5,no,0.92,0.9251851851851852,,,,,,,win,Jacob Quillan 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|total||9.5|no,LAK@VAN,kalshi,total,,,9.5,no,0.92,0.9251851851851852,,,0.895,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|adrian kempe|1.5|no,LAK@VAN,kalshi,player_goals,,Adrian Kempe,1.5,no,0.92,0.9251851851851852,,,,,,,win,Adrian Kempe 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|erik gustafsson|1.5|no,LAK@VAN,kalshi,player_points,,Erik Gustafsson,1.5,no,0.92,0.9251851851851852,,,,,,,win,Erik Gustafsson 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|linus karlsson|1.5|no,LAK@VAN,kalshi,player_points,,Linus Karlsson,1.5,no,0.93,0.9345794392523366,,,,,,,win,Linus Karlsson 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|drew o connor|1.5|no,LAK@VAN,kalshi,player_points,,Drew O'Connor,1.5,no,0.93,0.9345794392523366,,,,,,,win,Drew O'Connor 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|erik gustafsson|0.5|no,LAK@VAN,kalshi,player_goals,,Erik Gustafsson,0.5,no,0.93,0.9345794392523366,,,,,,,win,Erik Gustafsson 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|erik haula|1.5|no,LAK@VAN,kalshi,player_points,,Erik Haula,1.5,no,0.93,0.9345794392523366,,,,,,,win,Erik Haula 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|alex laferriere|1.5|no,LAK@VAN,kalshi,player_goals,,Alex Laferriere,1.5,no,0.94,0.9439622641509433,,,,,,,win,Alex Laferriere 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|alex laferriere|2.5|no,LAK@VAN,kalshi,player_points,,Alex Laferriere,2.5,no,0.94,0.9439622641509433,,,,,,,win,Alex Laferriere 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|trevor moore|1.5|no,LAK@VAN,kalshi,player_points,,Trevor Moore,1.5,no,0.94,0.9439622641509433,,,,,,,win,Trevor Moore 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|artemi panarin|1.5|no,LAK@VAN,kalshi,player_goals,,Artemi Panarin,1.5,no,0.94,0.9439622641509433,,,,,,,win,Artemi Panarin 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|drew doughty|0.5|no,LAK@VAN,kalshi,player_goals,,Drew Doughty,0.5,no,0.95,0.9533333333333333,,,,,,,loss,Drew Doughty 1 goals,,,,,2026-12-28,0
+kalshi|LAK@VAN|player_points|drew doughty|1.5|no,LAK@VAN,kalshi,player_points,,Drew Doughty,1.5,no,0.95,0.9533333333333333,,,,,,,win,Drew Doughty 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|elias pettersson 25|0.5|no,LAK@VAN,kalshi,player_goals,,Elias Pettersson (#25),0.5,no,0.95,0.9533333333333333,,,,,,,win,Elias Pettersson 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|brock boeser|2.5|no,LAK@VAN,kalshi,player_points,,Brock Boeser,2.5,no,0.96,0.9626923076923076,,,,,,,win,Brock Boeser 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|quinton byfield|1.5|no,LAK@VAN,kalshi,player_goals,,Quinton Byfield,1.5,no,0.96,0.9626923076923076,,,,,,,win,Quinton Byfield 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|team_total|VAN|5.5|no,LAK@VAN,kalshi,team_total,VAN,,5.5,no,0.96,0.9626923076923076,,,0.93755,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|quinton byfield|2.5|no,LAK@VAN,kalshi,player_points,,Quinton Byfield,2.5,no,0.96,0.9626923076923076,,,,,,,win,Quinton Byfield 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|kevin fiala|1.5|no,LAK@VAN,kalshi,player_goals,,Kevin Fiala,1.5,no,0.97,0.9720388349514563,,,,,,,win,Kevin Fiala 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|joel edmundson|0.5|no,LAK@VAN,kalshi,player_goals,,Joel Edmundson,0.5,no,0.97,0.9720388349514563,,,,,,,win,Joel Edmundson 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|paul cotter|1.5|no,LAK@VAN,kalshi,player_points,,Paul Cotter,1.5,no,0.97,0.9720388349514563,,,,,,,win,Paul Cotter 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|brian dumoulin|0.5|no,LAK@VAN,kalshi,player_goals,,Brian Dumoulin,0.5,no,0.97,0.9720388349514563,,,,,,,win,Brian Dumoulin 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|tom willander|0.5|no,LAK@VAN,kalshi,player_goals,,Tom Willander,0.5,no,0.97,0.9720388349514563,,,,,,,win,Tom Willander 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|kevin fiala|2.5|no,LAK@VAN,kalshi,player_points,,Kevin Fiala,2.5,no,0.97,0.9720388349514563,,,,,,,win,Kevin Fiala 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|cody ceci|0.5|no,LAK@VAN,kalshi,player_goals,,Cody Ceci,0.5,no,0.98,0.9813725490196078,,,,,,,win,Cody Ceci 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|brock boeser|1.5|no,LAK@VAN,kalshi,player_goals,,Brock Boeser,1.5,no,0.98,0.9813725490196078,,,,,,,win,Brock Boeser 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|total||2.5|yes,LAK@VAN,kalshi,total,,,2.5,yes,0.98,0.9813725490196078,,,0.9754,,,,win,LAK 3-2 VAN,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|marco rossi|2.5|no,LAK@VAN,kalshi,player_points,,Marco Rossi,2.5,no,0.98,0.9813725490196078,,,,,,,win,Marco Rossi 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|jamie oleksiak|0.5|no,LAK@VAN,kalshi,player_goals,,Jamie Oleksiak,0.5,no,0.98,0.9813725490196078,,,,,,,win,Jamie Oleksiak 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|artemi panarin|3.5|no,LAK@VAN,kalshi,player_points,,Artemi Panarin,3.5,no,0.98,0.9813725490196078,,,,,,,win,Artemi Panarin 1 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|jonathan lekkerimaki|1.5|no,LAK@VAN,kalshi,player_goals,,Jonathan Lekkerimäki,1.5,no,0.99,0.9906930693069307,,,,,,,win,Jonathan Lekkerimäki 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|luke schenn|0.5|no,LAK@VAN,kalshi,player_goals,,Luke Schenn,0.5,no,0.99,0.9906930693069307,,,,,,,win,Luke Schenn 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|joel armia|1.5|no,LAK@VAN,kalshi,player_goals,,Joel Armia,1.5,no,0.99,0.9906930693069307,,,,,,,win,Joel Armia 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|mats zuccarello|1.5|no,LAK@VAN,kalshi,player_goals,,Mats Zuccarello,1.5,no,0.99,0.9906930693069307,,,,,,,win,Mats Zuccarello 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|trevor moore|1.5|no,LAK@VAN,kalshi,player_goals,,Trevor Moore,1.5,no,0.99,0.9906930693069307,,,,,,,win,Trevor Moore 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|drew o connor|1.5|no,LAK@VAN,kalshi,player_goals,,Drew O'Connor,1.5,no,0.99,0.9906930693069307,,,,,,,win,Drew O'Connor 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|adrian kempe|2.5|no,LAK@VAN,kalshi,player_goals,,Adrian Kempe,2.5,no,0.99,0.9906930693069307,,,,,,,win,Adrian Kempe 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_points|filip hronek|2.5|no,LAK@VAN,kalshi,player_points,,Filip Hronek,2.5,no,0.99,0.9906930693069307,,,,,,,win,Filip Hronek 0 points,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|brandt clarke|1.5|no,LAK@VAN,kalshi,player_goals,,Brandt Clarke,1.5,no,0.99,0.9906930693069307,,,,,,,win,Brandt Clarke 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|alex laferriere|2.5|no,LAK@VAN,kalshi,player_goals,,Alex Laferriere,2.5,no,0.99,0.9906930693069307,,,,,,,win,Alex Laferriere 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|alex turcotte|1.5|no,LAK@VAN,kalshi,player_goals,,Alex Turcotte,1.5,no,0.99,0.9906930693069307,,,,,,,win,Alex Turcotte 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|artemi panarin|2.5|no,LAK@VAN,kalshi,player_goals,,Artemi Panarin,2.5,no,0.99,0.9906930693069307,,,,,,,win,Artemi Panarin 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|erik haula|1.5|no,LAK@VAN,kalshi,player_goals,,Erik Haula,1.5,no,0.99,0.9906930693069307,,,,,,,win,Erik Haula 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|scott laughton|1.5|no,LAK@VAN,kalshi,player_goals,,Scott Laughton,1.5,no,0.99,0.9906930693069307,,,,,,,win,Scott Laughton 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|liam ohgren|1.5|no,LAK@VAN,kalshi,player_goals,,Liam Ohgren,1.5,no,0.99,0.9906930693069307,,,,,,,win,Liam Ohgren 1 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|paul cotter|1.5|no,LAK@VAN,kalshi,player_goals,,Paul Cotter,1.5,no,0.99,0.9906930693069307,,,,,,,win,Paul Cotter 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|marco rossi|1.5|no,LAK@VAN,kalshi,player_goals,,Marco Rossi,1.5,no,0.99,0.9906930693069307,,,,,,,win,Marco Rossi 0 goals,,,,,2026-12-28,1
+kalshi|LAK@VAN|player_goals|linus karlsson|1.5|no,LAK@VAN,kalshi,player_goals,,Linus Karlsson,1.5,no,0.99,0.9906930693069307,,,,,,,win,Linus Karlsson 0 goals,,,,,2026-12-28,1
