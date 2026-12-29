@@ -1,0 +1,123 @@
+[
+ {
+  "game_id": 2026020626,
+  "start_utc": "2026-12-30T00:00:00Z",
+  "game_state": "FUT",
+  "home": "MTL",
+  "away": "CBJ",
+  "home_name": "Montr\u00e9al Canadiens",
+  "away_name": "Columbus Blue Jackets",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020627,
+  "start_utc": "2026-12-30T00:00:00Z",
+  "game_state": "FUT",
+  "home": "OTT",
+  "away": "DAL",
+  "home_name": "Ottawa Senators",
+  "away_name": "Dallas Stars",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020628,
+  "start_utc": "2026-12-30T00:00:00Z",
+  "game_state": "FUT",
+  "home": "TBL",
+  "away": "NSH",
+  "home_name": "Tampa Bay Lightning",
+  "away_name": "Nashville Predators",
+  "home_b2b": true,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020629,
+  "start_utc": "2026-12-30T00:00:00Z",
+  "game_state": "FUT",
+  "home": "NYR",
+  "away": "DET",
+  "home_name": "New York Rangers",
+  "away_name": "Detroit Red Wings",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020630,
+  "start_utc": "2026-12-30T00:00:00Z",
+  "game_state": "FUT",
+  "home": "PIT",
+  "away": "CAR",
+  "home_name": "Pittsburgh Penguins",
+  "away_name": "Carolina Hurricanes",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020631,
+  "start_utc": "2026-12-30T01:00:00Z",
+  "game_state": "FUT",
+  "home": "CHI",
+  "away": "VGK",
+  "home_name": "Chicago Blackhawks",
+  "away_name": "Vegas Golden Knights",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020632,
+  "start_utc": "2026-12-30T01:00:00Z",
+  "game_state": "FUT",
+  "home": "CGY",
+  "away": "SJS",
+  "home_name": "Calgary Flames",
+  "away_name": "San Jose Sharks",
+  "home_b2b": false,
+  "away_b2b": true
+ },
+ {
+  "game_id": 2026020633,
+  "start_utc": "2026-12-30T02:00:00Z",
+  "game_state": "FUT",
+  "home": "COL",
+  "away": "STL",
+  "home_name": "Colorado Avalanche",
+  "away_name": "St. Louis Blues",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020634,
+  "start_utc": "2026-12-30T02:00:00Z",
+  "game_state": "FUT",
+  "home": "UTA",
+  "away": "NJD",
+  "home_name": "Utah Mammoth",
+  "away_name": "New Jersey Devils",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020635,
+  "start_utc": "2026-12-30T02:40:00Z",
+  "game_state": "FUT",
+  "home": "SEA",
+  "away": "PHI",
+  "home_name": "Seattle Kraken",
+  "away_name": "Philadelphia Flyers",
+  "home_b2b": false,
+  "away_b2b": false
+ },
+ {
+  "game_id": 2026020636,
+  "start_utc": "2026-12-30T03:00:00Z",
+  "game_state": "FUT",
+  "home": "ANA",
+  "away": "TOR",
+  "home_name": "Anaheim Ducks",
+  "away_name": "Toronto Maple Leafs",
+  "home_b2b": false,
+  "away_b2b": false
+ }
+]
