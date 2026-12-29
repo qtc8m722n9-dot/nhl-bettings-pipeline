@@ -15,20 +15,6 @@
  },
  {
   "side": "home",
-  "team_name": "Buffalo Sabres",
-  "goalie": "Colten Ellis",
-  "status": "Confirmed",
-  "updated": "2026-12-28T20:17:02.354Z"
- },
- {
-  "side": "away",
-  "team_name": "Detroit Red Wings",
-  "goalie": "Michal Postava",
-  "status": "Confirmed",
-  "updated": "2026-12-28T17:42:46.211Z"
- },
- {
-  "side": "home",
   "team_name": "Carolina Hurricanes",
   "goalie": "Pyotr Kochetkov",
   "status": "Confirmed",
@@ -40,6 +26,20 @@
   "goalie": "Andrei Vasilevskiy",
   "status": "Confirmed",
   "updated": "2026-12-28T23:33:38.638Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Buffalo Sabres",
+  "goalie": "Colten Ellis",
+  "status": "Confirmed",
+  "updated": "2026-12-28T20:17:02.354Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Detroit Red Wings",
+  "goalie": "Michal Postava",
+  "status": "Confirmed",
+  "updated": "2026-12-28T17:42:46.211Z"
  },
  {
   "side": "home",
