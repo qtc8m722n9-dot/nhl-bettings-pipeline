@@ -13,7 +13,7 @@
  {
   "game_id": 2026020620,
   "start_utc": "2026-12-29T00:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "BUF",
   "away": "DET",
   "home_name": "Buffalo Sabres",
@@ -24,7 +24,7 @@
  {
   "game_id": 2026020621,
   "start_utc": "2026-12-29T00:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "FLA",
   "away": "NSH",
   "home_name": "Florida Panthers",
@@ -35,7 +35,7 @@
  {
   "game_id": 2026020622,
   "start_utc": "2026-12-29T00:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "WSH",
   "away": "EDM",
   "home_name": "Washington Capitals",
@@ -46,7 +46,7 @@
  {
   "game_id": 2026020623,
   "start_utc": "2026-12-29T00:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "CAR",
   "away": "TBL",
   "home_name": "Carolina Hurricanes",
@@ -57,7 +57,7 @@
  {
   "game_id": 2026020624,
   "start_utc": "2026-12-29T00:00:00Z",
-  "game_state": "PRE",
+  "game_state": "LIVE",
   "home": "WPG",
   "away": "SJS",
   "home_name": "Winnipeg Jets",

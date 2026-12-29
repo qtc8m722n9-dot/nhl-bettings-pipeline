@@ -15,6 +15,20 @@
  },
  {
   "side": "home",
+  "team_name": "Buffalo Sabres",
+  "goalie": "Colten Ellis",
+  "status": "Confirmed",
+  "updated": "2026-12-28T20:17:02.354Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Detroit Red Wings",
+  "goalie": "Michal Postava",
+  "status": "Confirmed",
+  "updated": "2026-12-28T17:42:46.211Z"
+ },
+ {
+  "side": "home",
   "team_name": "Carolina Hurricanes",
   "goalie": "Pyotr Kochetkov",
   "status": "Confirmed",
@@ -26,34 +40,6 @@
   "goalie": "Andrei Vasilevskiy",
   "status": "Confirmed",
   "updated": "2026-12-28T23:33:38.638Z"
- },
- {
-  "side": "home",
-  "team_name": "Winnipeg Jets",
-  "goalie": "Stuart Skinner",
-  "status": "Confirmed",
-  "updated": "2026-12-28T15:26:00.390Z"
- },
- {
-  "side": "away",
-  "team_name": "San Jose Sharks",
-  "goalie": "Alex Nedeljkovic",
-  "status": "Confirmed",
-  "updated": "2026-12-28T17:10:08.877Z"
- },
- {
-  "side": "home",
-  "team_name": "Florida Panthers",
-  "goalie": "Akira Schmid",
-  "status": "Confirmed",
-  "updated": "2026-12-28T15:47:40.667Z"
- },
- {
-  "side": "away",
-  "team_name": "Nashville Predators",
-  "goalie": "Justus Annunen",
-  "status": "Confirmed",
-  "updated": "2026-12-28T23:32:47.487Z"
  },
  {
   "side": "home",
@@ -71,17 +57,31 @@
  },
  {
   "side": "home",
-  "team_name": "Buffalo Sabres",
-  "goalie": "Colten Ellis",
+  "team_name": "Florida Panthers",
+  "goalie": "Akira Schmid",
   "status": "Confirmed",
-  "updated": "2026-12-28T20:17:02.354Z"
+  "updated": "2026-12-28T15:47:40.667Z"
  },
  {
   "side": "away",
-  "team_name": "Detroit Red Wings",
-  "goalie": "Michal Postava",
+  "team_name": "Nashville Predators",
+  "goalie": "Justus Annunen",
   "status": "Confirmed",
-  "updated": "2026-12-28T17:42:46.211Z"
+  "updated": "2026-12-28T23:32:47.487Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Winnipeg Jets",
+  "goalie": "Stuart Skinner",
+  "status": "Confirmed",
+  "updated": "2026-12-28T15:26:00.390Z"
+ },
+ {
+  "side": "away",
+  "team_name": "San Jose Sharks",
+  "goalie": "Alex Nedeljkovic",
+  "status": "Confirmed",
+  "updated": "2026-12-28T17:10:08.877Z"
  },
  {
   "side": "home",
