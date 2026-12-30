@@ -65,19 +65,19 @@
  },
  {
   "team_name": "Buffalo Sabres",
+  "player": "Josh Norris",
+  "position": "C",
+  "status": "Injured Reserve",
+  "detail": "Norris (lower body) was put on injured reserve Wednesday, per Rachel Lenzi of The Buffalo News.",
+  "date": "2026-12-30T22:03Z"
+ },
+ {
+  "team_name": "Buffalo Sabres",
   "player": "Jack Quinn",
   "position": "RW",
   "status": "Out",
   "detail": "Quinn (undisclosed) will miss Wednesday's game against Florida, per Mike Harrington of The Buffalo News.",
   "date": "2026-12-30T17:06Z"
- },
- {
-  "team_name": "Buffalo Sabres",
-  "player": "Josh Norris",
-  "position": "C",
-  "status": "Out",
-  "detail": "Head coach Lindy Ruff said after Monday's 6-2 loss to Detroit that Norris (leg) will be out for at least a month, Matthew Fairburn of The Athletic reports.",
-  "date": "2026-12-29T03:27Z"
  },
  {
   "team_name": "Buffalo Sabres",
@@ -115,9 +115,9 @@
   "team_name": "Chicago Blackhawks",
   "player": "Patrick Kane",
   "position": "RW",
-  "status": "Out",
-  "detail": "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio.",
-  "date": "2026-12-29T17:13Z"
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
  },
  {
   "team_name": "Chicago Blackhawks",
@@ -163,9 +163,9 @@
   "team_name": "Dallas Stars",
   "player": "Casey DeSmith",
   "position": "G",
-  "status": "Out",
-  "detail": "DeSmith (personal) Robert Tiffin of NHL.com in Sunday's road clash against the Canadiens and is expected to miss the Stars' two-game road trip, per Robert Tiffin.",
-  "date": "2026-12-27T17:46Z"
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
  },
  {
   "team_name": "Dallas Stars",
@@ -345,6 +345,14 @@
  },
  {
   "team_name": "Nashville Predators",
+  "player": "Ross Colton",
+  "position": "C",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
+ },
+ {
+  "team_name": "Nashville Predators",
   "player": "Mavrik Bourque",
   "position": "C",
   "status": "Injured Reserve",
@@ -355,17 +363,17 @@
   "team_name": "New Jersey Devils",
   "player": "Anton Silaev",
   "position": "D",
-  "status": "Day-To-Day",
-  "detail": "day-to-day",
-  "date": "2026-12-30T05:10Z"
+  "status": "Injured Reserve",
+  "detail": "Silaev has been diagnosed with a concussion and placed on injured reserve, the team announced Wednesday.",
+  "date": "2026-12-30T22:14Z"
  },
  {
   "team_name": "New Jersey Devils",
   "player": "Luke Hughes",
   "position": "D",
-  "status": "Out",
-  "detail": "out",
-  "date": "2026-12-29T19:44Z"
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
  },
  {
   "team_name": "New Jersey Devils",
@@ -374,6 +382,30 @@
   "status": "Injured Reserve",
   "detail": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
   "date": "2026-12-27T22:04Z"
+ },
+ {
+  "team_name": "New York Islanders",
+  "player": "Victor Eklund",
+  "position": "RW",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T22:33Z"
+ },
+ {
+  "team_name": "New York Islanders",
+  "player": "Ben Hutton",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "Hutton sustained an upper-body injury and won't return to Wednesday's game against Washington.",
+  "date": "2026-12-30T22:30Z"
+ },
+ {
+  "team_name": "New York Islanders",
+  "player": "Ryan Pulock",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "Pulock couldn't complete Wednesday's game against Washington due to an upper-body injury.",
+  "date": "2026-12-30T22:27Z"
  },
  {
   "team_name": "New York Islanders",
@@ -547,9 +579,9 @@
   "team_name": "San Jose Sharks",
   "player": "Michael Misa",
   "position": "C",
-  "status": "Out",
-  "detail": "out",
-  "date": "2026-12-29T23:10Z"
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
  },
  {
   "team_name": "San Jose Sharks",
@@ -601,11 +633,35 @@
  },
  {
   "team_name": "Tampa Bay Lightning",
+  "player": "Jake Guentzel",
+  "position": "C",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
   "player": "Brandon Hagel",
   "position": "LW",
-  "status": "Out",
-  "detail": "Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site.",
-  "date": "2026-12-29T23:44Z"
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Charle-Edouard D'Astous",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
+ },
+ {
+  "team_name": "Tampa Bay Lightning",
+  "player": "Nikita Kucherov",
+  "position": "RW",
+  "status": "Suspension",
+  "detail": "suspension",
+  "date": "2026-12-30T21:01Z"
  },
  {
   "team_name": "Tampa Bay Lightning",
@@ -622,22 +678,6 @@
   "status": "Injured Reserve",
   "detail": "ir",
   "date": "2026-12-29T21:12Z"
- },
- {
-  "team_name": "Tampa Bay Lightning",
-  "player": "Charle-Edouard D'Astous",
-  "position": "D",
-  "status": "Out",
-  "detail": "out",
-  "date": "2026-12-29T17:34Z"
- },
- {
-  "team_name": "Tampa Bay Lightning",
-  "player": "Jake Guentzel",
-  "position": "C",
-  "status": "Out",
-  "detail": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus Nashville, Gabby Shirley of the Lightning's official site reports.",
-  "date": "2026-12-29T03:36Z"
  },
  {
   "team_name": "Tampa Bay Lightning",
@@ -790,6 +830,22 @@
   "status": "Injured Reserve",
   "detail": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
   "date": "2026-09-28T17:58Z"
+ },
+ {
+  "team_name": "Vegas Golden Knights",
+  "player": "Rasmus Andersson",
+  "position": "D",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
+ },
+ {
+  "team_name": "Vegas Golden Knights",
+  "player": "Victor Olofsson",
+  "position": "LW",
+  "status": "Day-To-Day",
+  "detail": "day-to-day",
+  "date": "2026-12-30T21:41Z"
  },
  {
   "team_name": "Vegas Golden Knights",
