@@ -1,0 +1,72 @@
+[
+ {
+  "side": "home",
+  "team_name": "New York Islanders",
+  "goalie": "Ilya Sorokin",
+  "status": "Confirmed",
+  "updated": "2026-12-30T19:34:24.555Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Washington Capitals",
+  "goalie": "Logan Thompson",
+  "status": "Confirmed",
+  "updated": "2026-12-29T16:49:47.884Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Florida Panthers",
+  "goalie": "Jacob Markstrom",
+  "status": "Confirmed",
+  "updated": "2026-12-30T15:50:47.001Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Buffalo Sabres",
+  "goalie": "Ukko-Pekka Luukkonen",
+  "status": "Confirmed",
+  "updated": "2026-12-30T16:59:12.965Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Boston Bruins",
+  "goalie": "Michael DiPietro",
+  "status": "Confirmed",
+  "updated": "2026-12-29T16:23:58.059Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Edmonton Oilers",
+  "goalie": "Devon Levi",
+  "status": "Likely",
+  "updated": "2026-12-30T16:35:23.956Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Vancouver Canucks",
+  "goalie": "Leevi Merilainen",
+  "status": "Likely",
+  "updated": "2026-12-30T17:38:13.978Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Seattle Kraken",
+  "goalie": "Joey Daccord",
+  "status": "Unconfirmed",
+  "updated": "2026-12-30"
+ },
+ {
+  "side": "home",
+  "team_name": "Los Angeles Kings",
+  "goalie": "Anton Forsberg",
+  "status": "Confirmed",
+  "updated": "2026-12-30T19:22:35.969Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Toronto Maple Leafs",
+  "goalie": "Sergei Bobrovsky",
+  "status": "Unconfirmed",
+  "updated": "2026-12-30"
+ }
+]
