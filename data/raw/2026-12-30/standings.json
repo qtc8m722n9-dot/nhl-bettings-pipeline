@@ -210,20 +210,6 @@
   "l10_otl": 0
  },
  {
-  "team": "NYI",
-  "name": "New York Islanders",
-  "gp": 39,
-  "w": 19,
-  "l": 13,
-  "otl": 7,
-  "pts": 45,
-  "gf": 114,
-  "ga": 112,
-  "l10_w": 5,
-  "l10_l": 3,
-  "l10_otl": 2
- },
- {
   "team": "NYR",
   "name": "New York Rangers",
   "gp": 40,
@@ -235,6 +221,20 @@
   "ga": 125,
   "l10_w": 6,
   "l10_l": 3,
+  "l10_otl": 1
+ },
+ {
+  "team": "NYI",
+  "name": "New York Islanders",
+  "gp": 40,
+  "w": 19,
+  "l": 14,
+  "otl": 7,
+  "pts": 45,
+  "gf": 116,
+  "ga": 116,
+  "l10_w": 5,
+  "l10_l": 4,
   "l10_otl": 1
  },
  {
@@ -266,6 +266,20 @@
   "l10_otl": 0
  },
  {
+  "team": "WSH",
+  "name": "Washington Capitals",
+  "gp": 37,
+  "w": 22,
+  "l": 15,
+  "otl": 0,
+  "pts": 44,
+  "gf": 135,
+  "ga": 120,
+  "l10_w": 8,
+  "l10_l": 2,
+  "l10_otl": 0
+ },
+ {
   "team": "BOS",
   "name": "Boston Bruins",
   "gp": 39,
@@ -277,20 +291,6 @@
   "ga": 122,
   "l10_w": 4,
   "l10_l": 6,
-  "l10_otl": 0
- },
- {
-  "team": "WSH",
-  "name": "Washington Capitals",
-  "gp": 36,
-  "w": 21,
-  "l": 15,
-  "otl": 0,
-  "pts": 42,
-  "gf": 131,
-  "ga": 118,
-  "l10_w": 8,
-  "l10_l": 2,
   "l10_otl": 0
  },
  {
