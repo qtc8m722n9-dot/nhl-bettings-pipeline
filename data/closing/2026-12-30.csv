@@ -1,0 +1,173 @@
+cand_id,game_key,close_bid,close_ask,close_mid,kalshi_close_source,kalshi_close_min_before
+kalshi|BUF@FLA|player_points|tage thompson|1.5|yes,BUF@FLA,0.28,0.3,0.29000000000000004,candle,1
+kalshi|EDM@BOS|player_points|matthew poitras|0.5|yes,EDM@BOS,0.28,0.3,0.29000000000000004,candle,0
+kalshi|SEA@VAN|spread|SEA|1.5|yes,SEA@VAN,0.31,0.32,0.315,candle,0
+kalshi|BUF@FLA|player_points|matthew tkachuk|0.5|no,BUF@FLA,0.31,0.32,0.315,candle,1
+kalshi|EDM@BOS|player_points|david pastrnak|1.5|yes,EDM@BOS,0.3,0.32,0.31,candle,0
+kalshi|EDM@BOS|player_points|evan bouchard|0.5|no,EDM@BOS,0.29,0.31,0.3,candle,0
+kalshi|EDM@BOS|player_points|mattias ekholm|0.5|yes,EDM@BOS,0.31,0.32,0.315,candle,0
+kalshi|BUF@FLA|player_points|aaron ekblad|0.5|yes,BUF@FLA,0.32,0.33,0.325,candle,1
+kalshi|EDM@BOS|spread|EDM|1.5|yes,EDM@BOS,0.34,0.35,0.345,candle,0
+kalshi|BUF@FLA|player_points|sam reinhart|0.5|no,BUF@FLA,0.33,0.35,0.33999999999999997,candle,0
+kalshi|TOR@LAK|player_points|trevor moore|0.5|yes,TOR@LAK,0.34,0.36,0.35,candle,4
+kalshi|BUF@FLA|player_points|aleksander barkov|0.5|no,BUF@FLA,0.35,0.36,0.355,candle,0
+kalshi|TOR@LAK|player_points|erik haula|0.5|yes,TOR@LAK,0.35,0.36,0.355,candle,0
+kalshi|BUF@FLA|player_points|tage thompson|0.5|no,BUF@FLA,0.34,0.37,0.355,candle,0
+kalshi|BUF@FLA|ml|BUF|nan|yes,BUF@FLA,0.35,0.36,0.355,candle,0
+kalshi|SEA@VAN|player_points|brock boeser|0.5|no,SEA@VAN,0.35,0.36,0.355,candle,0
+kalshi|BUF@FLA|ml|FLA|nan|no,BUF@FLA,0.35,0.36,0.355,candle,0
+kalshi|TOR@LAK|player_points|easton cowan|0.5|yes,TOR@LAK,0.34,0.36,0.35,candle,0
+kalshi|TOR@LAK|player_points|auston matthews|0.5|no,TOR@LAK,0.35,0.38,0.365,candle,1
+kalshi|EDM@BOS|player_points|james hagens|0.5|yes,EDM@BOS,0.35,0.37,0.36,candle,3
+kalshi|EDM@BOS|player_points|fraser minten|0.5|yes,EDM@BOS,0.35,0.37,0.36,candle,3
+kalshi|TOR@LAK|player_points|adrian kempe|0.5|no,TOR@LAK,0.33,0.35,0.33999999999999997,candle,0
+kalshi|TOR@LAK|player_points|artemi panarin|1.5|yes,TOR@LAK,0.36,0.37,0.365,candle,0
+kalshi|EDM@BOS|player_points|kasperi kapanen|0.5|yes,EDM@BOS,0.36,0.37,0.365,candle,4
+kalshi|BUF@FLA|player_points|brady tkachuk|0.5|no,BUF@FLA,0.37,0.38,0.375,candle,3
+kalshi|TOR@LAK|player_points|erik gustafsson|0.5|yes,TOR@LAK,0.35,0.36,0.355,candle,0
+kalshi|BUF@FLA|player_points|owen power|0.5|yes,BUF@FLA,0.36,0.38,0.37,candle,1
+kalshi|TOR@LAK|player_points|alex laferriere|0.5|no,TOR@LAK,0.35,0.37,0.36,candle,0
+kalshi|SEA@VAN|player_points|bobby mcmann|0.5|yes,SEA@VAN,0.39,0.4,0.395,candle,0
+kalshi|TOR@LAK|spread|LAK|1.5|yes,TOR@LAK,0.37,0.38,0.375,candle,0
+kalshi|SEA@VAN|player_points|marco rossi|0.5|no,SEA@VAN,0.37,0.39,0.38,candle,0
+kalshi|EDM@BOS|player_points|casey mittelstadt|0.5|yes,EDM@BOS,0.39,0.41,0.4,candle,1
+kalshi|SEA@VAN|player_points|drew o connor|0.5|yes,SEA@VAN,0.38,0.41,0.395,candle,0
+kalshi|BUF@FLA|p1_total||1.5|no,BUF@FLA,0.4,0.41,0.405,candle,0
+kalshi|BUF@FLA|player_points|zach benson|0.5|no,BUF@FLA,0.4,0.41,0.405,candle,0
+kalshi|BUF@FLA|player_points|seth jones|0.5|no,BUF@FLA,0.39,0.4,0.395,candle,0
+kalshi|TOR@LAK|ml|LAK|nan|no,TOR@LAK,0.4,0.41,0.405,candle,0
+kalshi|BUF@FLA|player_points|anton lundell|0.5|yes,BUF@FLA,0.39,0.41,0.4,candle,1
+kalshi|BUF@FLA|spread|FLA|1.5|yes,BUF@FLA,0.41,0.42,0.415,candle,0
+kalshi|EDM@BOS|p1_total||1.5|no,EDM@BOS,0.4,0.41,0.405,candle,0
+kalshi|TOR@LAK|ml|TOR|nan|yes,TOR@LAK,0.41,0.42,0.415,candle,0
+kalshi|TOR@LAK|player_points|gavin mckenna|0.5|yes,TOR@LAK,0.42,0.43,0.425,candle,0
+kalshi|SEA@VAN|p1_total||1.5|no,SEA@VAN,0.4,0.41,0.405,candle,0
+kalshi|BUF@FLA|player_points|rasmus dahlin|0.5|no,BUF@FLA,0.41,0.43,0.42,candle,0
+kalshi|SEA@VAN|player_points|linus karlsson|0.5|yes,SEA@VAN,0.4,0.43,0.41500000000000004,candle,0
+kalshi|TOR@LAK|player_points|jack roslovic|0.5|yes,TOR@LAK,0.41,0.44,0.425,candle,0
+kalshi|SEA@VAN|player_points|mackie samoskevich|0.5|yes,SEA@VAN,0.41,0.43,0.42,candle,0
+kalshi|EDM@BOS|ml|EDM|nan|no,EDM@BOS,0.42,0.43,0.425,candle,0
+kalshi|EDM@BOS|ml|BOS|nan|yes,EDM@BOS,0.43,0.44,0.435,candle,0
+kalshi|SEA@VAN|player_points|filip hronek|0.5|no,SEA@VAN,0.43,0.44,0.435,candle,1
+kalshi|TOR@LAK|player_points|john tavares|0.5|yes,TOR@LAK,0.42,0.45,0.435,candle,0
+kalshi|SEA@VAN|player_points|matty beniers|0.5|no,SEA@VAN,0.44,0.45,0.445,candle,0
+kalshi|SEA@VAN|player_points|jordan eberle|0.5|no,SEA@VAN,0.43,0.44,0.435,candle,0
+kalshi|TOR@LAK|p1_total||1.5|no,TOR@LAK,0.44,0.45,0.445,candle,0
+kalshi|BUF@FLA|player_points|brad marchand|0.5|yes,BUF@FLA,0.45,0.46,0.455,candle,3
+kalshi|EDM@BOS|player_points|pavel zacha|0.5|no,EDM@BOS,0.44,0.47,0.45499999999999996,candle,0
+kalshi|SEA@VAN|player_points|jared mccann|0.5|no,SEA@VAN,0.45,0.46,0.455,candle,1
+kalshi|EDM@BOS|player_points|morgan geekie|0.5|no,EDM@BOS,0.44,0.45,0.445,candle,0
+kalshi|TOR@LAK|player_points|quinton byfield|0.5|no,TOR@LAK,0.45,0.47,0.45999999999999996,candle,1
+kalshi|EDM@BOS|player_points|connor mcdavid|1.5|no,EDM@BOS,0.44,0.45,0.445,candle,0
+kalshi|SEA@VAN|player_points|liam ohgren|0.5|no,SEA@VAN,0.46,0.48,0.47,candle,0
+kalshi|SEA@VAN|player_points|kaapo kakko|0.5|yes,SEA@VAN,0.47,0.48,0.475,candle,0
+kalshi|TOR@LAK|player_points|kirill marchenko|0.5|no,TOR@LAK,0.45,0.47,0.45999999999999996,candle,1
+kalshi|TOR@LAK|player_points|mats zuccarello|0.5|yes,TOR@LAK,0.46,0.47,0.46499999999999997,candle,1
+kalshi|EDM@BOS|total||6.5|yes,EDM@BOS,0.48,0.49,0.485,candle,0
+kalshi|TOR@LAK|player_points|william nylander|0.5|no,TOR@LAK,0.44,0.46,0.45,candle,0
+kalshi|TOR@LAK|total||6.5|yes,TOR@LAK,0.47,0.48,0.475,candle,0
+kalshi|SEA@VAN|ml|SEA|nan|no,SEA@VAN,0.46,0.48,0.47,candle,0
+kalshi|EDM@BOS|player_points|ryan nugent hopkins|0.5|yes,EDM@BOS,0.47,0.48,0.475,candle,0
+kalshi|TOR@LAK|player_points|darren raddysh|0.5|yes,TOR@LAK,0.46,0.49,0.475,candle,0
+kalshi|SEA@VAN|player_points|brandon montour|0.5|yes,SEA@VAN,0.47,0.49,0.48,candle,0
+kalshi|BUF@FLA|player_points|josh doan|0.5|no,BUF@FLA,0.46,0.49,0.475,candle,0
+kalshi|BUF@FLA|player_points|carter verhaeghe|0.5|no,BUF@FLA,0.46,0.48,0.47,candle,0
+kalshi|SEA@VAN|ml|VAN|nan|yes,SEA@VAN,0.47,0.48,0.475,candle,0
+kalshi|EDM@BOS|player_points|vasily podkolzin|0.5|yes,EDM@BOS,0.48,0.5,0.49,candle,1
+kalshi|TOR@LAK|player_points|brandt clarke|0.5|yes,TOR@LAK,0.46,0.49,0.475,candle,0
+kalshi|SEA@VAN|player_points|vince dunn|0.5|yes,SEA@VAN,0.48,0.5,0.49,candle,0
+kalshi|EDM@BOS|player_points|leon draisaitl|1.5|yes,EDM@BOS,0.47,0.48,0.475,candle,0
+kalshi|EDM@BOS|player_points|jj peterka|0.5|yes,EDM@BOS,0.48,0.51,0.495,candle,0
+kalshi|BUF@FLA|player_points|sam bennett|0.5|yes,BUF@FLA,0.48,0.51,0.495,candle,0
+kalshi|SEA@VAN|total||6.5|no,SEA@VAN,0.52,0.53,0.525,candle,0
+kalshi|BUF@FLA|total||6.5|no,BUF@FLA,0.49,0.5,0.495,candle,0
+kalshi|SEA@VAN|player_points|chandler stephenson|0.5|no,SEA@VAN,0.5,0.52,0.51,candle,0
+kalshi|EDM@BOS|player_points|charlie mcavoy|0.5|yes,EDM@BOS,0.48,0.5,0.49,candle,0
+kalshi|SEA@VAN|player_points|jonathan lekkerimaki|0.5|no,SEA@VAN,0.48,0.49,0.485,candle,0
+kalshi|TOR@LAK|player_points|kevin fiala|0.5|no,TOR@LAK,0.49,0.5,0.495,candle,0
+kalshi|BUF@FLA|total||6.5|yes,BUF@FLA,0.5,0.51,0.505,candle,0
+kalshi|EDM@BOS|player_points|jj peterka|0.5|no,EDM@BOS,0.49,0.52,0.505,candle,0
+kalshi|SEA@VAN|player_points|chandler stephenson|0.5|yes,SEA@VAN,0.48,0.5,0.49,candle,0
+kalshi|TOR@LAK|player_points|kevin fiala|0.5|yes,TOR@LAK,0.5,0.51,0.505,candle,0
+kalshi|SEA@VAN|player_points|jonathan lekkerimaki|0.5|yes,SEA@VAN,0.51,0.52,0.515,candle,0
+kalshi|SEA@VAN|total||6.5|yes,SEA@VAN,0.47,0.48,0.475,candle,0
+kalshi|EDM@BOS|player_points|vasily podkolzin|0.5|no,EDM@BOS,0.5,0.52,0.51,candle,1
+kalshi|EDM@BOS|player_points|charlie mcavoy|0.5|no,EDM@BOS,0.5,0.52,0.51,candle,0
+kalshi|EDM@BOS|player_points|leon draisaitl|1.5|no,EDM@BOS,0.52,0.53,0.525,candle,0
+kalshi|TOR@LAK|player_points|brandt clarke|0.5|no,TOR@LAK,0.51,0.54,0.525,candle,0
+kalshi|SEA@VAN|player_points|vince dunn|0.5|no,SEA@VAN,0.5,0.52,0.51,candle,0
+kalshi|BUF@FLA|player_points|sam bennett|0.5|no,BUF@FLA,0.49,0.52,0.505,candle,0
+kalshi|TOR@LAK|total||6.5|no,TOR@LAK,0.52,0.53,0.525,candle,0
+kalshi|SEA@VAN|ml|VAN|nan|no,SEA@VAN,0.52,0.53,0.525,candle,0
+kalshi|EDM@BOS|player_points|ryan nugent hopkins|0.5|no,EDM@BOS,0.52,0.53,0.525,candle,0
+kalshi|SEA@VAN|player_points|brandon montour|0.5|no,SEA@VAN,0.51,0.53,0.52,candle,0
+kalshi|BUF@FLA|player_points|josh doan|0.5|yes,BUF@FLA,0.51,0.54,0.525,candle,0
+kalshi|BUF@FLA|player_points|carter verhaeghe|0.5|yes,BUF@FLA,0.52,0.54,0.53,candle,0
+kalshi|SEA@VAN|ml|SEA|nan|yes,SEA@VAN,0.52,0.54,0.53,candle,0
+kalshi|SEA@VAN|player_points|kaapo kakko|0.5|no,SEA@VAN,0.52,0.53,0.525,candle,0
+kalshi|TOR@LAK|player_points|mats zuccarello|0.5|no,TOR@LAK,0.53,0.54,0.535,candle,1
+kalshi|SEA@VAN|player_points|liam ohgren|0.5|yes,SEA@VAN,0.52,0.54,0.53,candle,0
+kalshi|TOR@LAK|player_points|darren raddysh|0.5|no,TOR@LAK,0.51,0.54,0.525,candle,0
+kalshi|EDM@BOS|total||6.5|no,EDM@BOS,0.51,0.52,0.515,candle,0
+kalshi|BUF@FLA|player_points|brad marchand|0.5|no,BUF@FLA,0.54,0.55,0.545,candle,3
+kalshi|TOR@LAK|player_points|kirill marchenko|0.5|yes,TOR@LAK,0.53,0.55,0.54,candle,1
+kalshi|TOR@LAK|player_points|william nylander|0.5|yes,TOR@LAK,0.54,0.56,0.55,candle,0
+kalshi|EDM@BOS|player_points|morgan geekie|0.5|yes,EDM@BOS,0.55,0.56,0.555,candle,0
+kalshi|EDM@BOS|player_points|connor mcdavid|1.5|yes,EDM@BOS,0.55,0.56,0.555,candle,0
+kalshi|EDM@BOS|player_points|pavel zacha|0.5|yes,EDM@BOS,0.53,0.56,0.545,candle,0
+kalshi|TOR@LAK|p1_total||1.5|yes,TOR@LAK,0.55,0.56,0.555,candle,0
+kalshi|TOR@LAK|player_points|quinton byfield|0.5|yes,TOR@LAK,0.53,0.55,0.54,candle,1
+kalshi|SEA@VAN|player_points|jared mccann|0.5|yes,SEA@VAN,0.54,0.55,0.545,candle,1
+kalshi|SEA@VAN|player_points|jordan eberle|0.5|yes,SEA@VAN,0.56,0.57,0.565,candle,0
+kalshi|SEA@VAN|player_points|matty beniers|0.5|yes,SEA@VAN,0.55,0.56,0.555,candle,0
+kalshi|SEA@VAN|player_points|filip hronek|0.5|yes,SEA@VAN,0.56,0.57,0.565,candle,1
+kalshi|EDM@BOS|ml|BOS|nan|no,EDM@BOS,0.56,0.57,0.565,candle,0
+kalshi|EDM@BOS|ml|EDM|nan|yes,EDM@BOS,0.57,0.58,0.575,candle,0
+kalshi|SEA@VAN|player_points|mackie samoskevich|0.5|no,SEA@VAN,0.57,0.59,0.58,candle,0
+kalshi|TOR@LAK|player_points|john tavares|0.5|no,TOR@LAK,0.55,0.58,0.565,candle,0
+kalshi|TOR@LAK|player_points|jack roslovic|0.5|no,TOR@LAK,0.56,0.59,0.575,candle,0
+kalshi|BUF@FLA|player_points|rasmus dahlin|0.5|yes,BUF@FLA,0.57,0.59,0.58,candle,0
+kalshi|TOR@LAK|player_points|gavin mckenna|0.5|no,TOR@LAK,0.57,0.58,0.575,candle,0
+kalshi|SEA@VAN|player_points|linus karlsson|0.5|no,SEA@VAN,0.57,0.6,0.585,candle,0
+kalshi|BUF@FLA|spread|FLA|1.5|no,BUF@FLA,0.58,0.59,0.585,candle,0
+kalshi|EDM@BOS|p1_total||1.5|yes,EDM@BOS,0.59,0.6,0.595,candle,0
+kalshi|SEA@VAN|p1_total||1.5|yes,SEA@VAN,0.59,0.6,0.595,candle,0
+kalshi|TOR@LAK|ml|TOR|nan|no,TOR@LAK,0.58,0.59,0.585,candle,0
+kalshi|BUF@FLA|player_points|zach benson|0.5|yes,BUF@FLA,0.59,0.6,0.595,candle,0
+kalshi|BUF@FLA|player_points|seth jones|0.5|yes,BUF@FLA,0.6,0.61,0.605,candle,0
+kalshi|BUF@FLA|p1_total||1.5|yes,BUF@FLA,0.59,0.6,0.595,candle,0
+kalshi|TOR@LAK|ml|LAK|nan|yes,TOR@LAK,0.59,0.6,0.595,candle,0
+kalshi|BUF@FLA|player_points|anton lundell|0.5|no,BUF@FLA,0.59,0.61,0.6,candle,1
+kalshi|EDM@BOS|player_points|casey mittelstadt|0.5|no,EDM@BOS,0.59,0.61,0.6,candle,1
+kalshi|SEA@VAN|player_points|marco rossi|0.5|yes,SEA@VAN,0.61,0.63,0.62,candle,0
+kalshi|SEA@VAN|player_points|bobby mcmann|0.5|no,SEA@VAN,0.6,0.61,0.605,candle,0
+kalshi|TOR@LAK|spread|LAK|1.5|no,TOR@LAK,0.62,0.63,0.625,candle,0
+kalshi|SEA@VAN|player_points|drew o connor|0.5|no,SEA@VAN,0.59,0.62,0.605,candle,0
+kalshi|TOR@LAK|player_points|erik gustafsson|0.5|no,TOR@LAK,0.64,0.65,0.645,candle,0
+kalshi|BUF@FLA|player_points|brady tkachuk|0.5|yes,BUF@FLA,0.62,0.63,0.625,candle,3
+kalshi|EDM@BOS|player_points|kasperi kapanen|0.5|no,EDM@BOS,0.63,0.64,0.635,candle,4
+kalshi|TOR@LAK|player_points|alex laferriere|0.5|yes,TOR@LAK,0.63,0.65,0.64,candle,0
+kalshi|TOR@LAK|player_points|artemi panarin|1.5|no,TOR@LAK,0.63,0.64,0.635,candle,0
+kalshi|BUF@FLA|player_points|owen power|0.5|no,BUF@FLA,0.62,0.64,0.63,candle,1
+kalshi|BUF@FLA|ml|FLA|nan|yes,BUF@FLA,0.64,0.65,0.645,candle,0
+kalshi|SEA@VAN|player_points|brock boeser|0.5|yes,SEA@VAN,0.64,0.65,0.645,candle,0
+kalshi|TOR@LAK|player_points|erik haula|0.5|no,TOR@LAK,0.64,0.65,0.645,candle,0
+kalshi|BUF@FLA|player_points|tage thompson|0.5|yes,BUF@FLA,0.63,0.66,0.645,candle,0
+kalshi|TOR@LAK|player_points|trevor moore|0.5|no,TOR@LAK,0.64,0.66,0.65,candle,4
+kalshi|TOR@LAK|player_points|adrian kempe|0.5|yes,TOR@LAK,0.65,0.67,0.66,candle,0
+kalshi|EDM@BOS|player_points|james hagens|0.5|no,EDM@BOS,0.63,0.65,0.64,candle,3
+kalshi|EDM@BOS|player_points|fraser minten|0.5|no,EDM@BOS,0.63,0.65,0.64,candle,3
+kalshi|BUF@FLA|ml|BUF|nan|no,BUF@FLA,0.64,0.65,0.645,candle,0
+kalshi|BUF@FLA|player_points|aleksander barkov|0.5|yes,BUF@FLA,0.64,0.65,0.645,candle,0
+kalshi|TOR@LAK|player_points|easton cowan|0.5|no,TOR@LAK,0.64,0.66,0.65,candle,0
+kalshi|TOR@LAK|player_points|auston matthews|0.5|yes,TOR@LAK,0.62,0.65,0.635,candle,1
+kalshi|BUF@FLA|player_points|sam reinhart|0.5|yes,BUF@FLA,0.65,0.67,0.66,candle,0
+kalshi|EDM@BOS|spread|EDM|1.5|no,EDM@BOS,0.65,0.66,0.655,candle,0
+kalshi|BUF@FLA|player_points|aaron ekblad|0.5|no,BUF@FLA,0.67,0.68,0.675,candle,1
+kalshi|BUF@FLA|player_points|matthew tkachuk|0.5|yes,BUF@FLA,0.68,0.69,0.685,candle,1
+kalshi|EDM@BOS|player_points|mattias ekholm|0.5|no,EDM@BOS,0.68,0.69,0.685,candle,0
+kalshi|EDM@BOS|player_points|evan bouchard|0.5|yes,EDM@BOS,0.69,0.71,0.7,candle,0
+kalshi|EDM@BOS|player_points|david pastrnak|1.5|no,EDM@BOS,0.68,0.7,0.69,candle,0
+kalshi|SEA@VAN|spread|SEA|1.5|no,SEA@VAN,0.68,0.69,0.685,candle,0
+kalshi|EDM@BOS|player_points|matthew poitras|0.5|no,EDM@BOS,0.7,0.72,0.71,candle,0
+kalshi|BUF@FLA|player_points|tage thompson|1.5|no,BUF@FLA,0.7,0.72,0.71,candle,1
