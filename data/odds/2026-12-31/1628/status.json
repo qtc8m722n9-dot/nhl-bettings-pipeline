@@ -1,0 +1,10 @@
+{
+ "snapshot_et": "2026-12-31T16:28:57-05:00",
+ "mode": "full",
+ "standings": "ok",
+ "odds_main": "FAILED: RuntimeError: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n",
+ "games_today": 0,
+ "odds_api_usage": {},
+ "kalshi": "ok",
+ "kalshi_markets": 1999
+}
