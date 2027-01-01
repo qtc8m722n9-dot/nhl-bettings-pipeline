@@ -1,0 +1,72 @@
+[
+ {
+  "side": "home",
+  "team_name": "Nashville Predators",
+  "goalie": "Justus Annunen",
+  "status": "Confirmed",
+  "updated": "2027-01-01T18:30:05.426Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Florida Panthers",
+  "goalie": "Akira Schmid",
+  "status": "Confirmed",
+  "updated": "2027-01-01T16:28:25.682Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Chicago Blackhawks",
+  "goalie": "Drew Commesso",
+  "status": "Confirmed",
+  "updated": "2027-01-01T19:30:12.982Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Boston Bruins",
+  "goalie": "Jeremy Swayman",
+  "status": "Confirmed",
+  "updated": "2027-01-01T18:51:03.202Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Anaheim Ducks",
+  "goalie": "Laurent Brossoit",
+  "status": "Confirmed",
+  "updated": "2026-12-31T19:55:40.120Z"
+ },
+ {
+  "side": "away",
+  "team_name": "New Jersey Devils",
+  "goalie": "Connor Hellebuyck",
+  "status": "Confirmed",
+  "updated": "2027-01-01T18:58:18.356Z"
+ },
+ {
+  "side": "home",
+  "team_name": "San Jose Sharks",
+  "goalie": "Alex Nedeljkovic",
+  "status": "Confirmed",
+  "updated": "2027-01-01T18:47:01.309Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Philadelphia Flyers",
+  "goalie": "Joseph Woll",
+  "status": "Confirmed",
+  "updated": "2027-01-01T19:53:55.621Z"
+ },
+ {
+  "side": "home",
+  "team_name": "Pittsburgh Penguins",
+  "goalie": "Sergei Murashov",
+  "status": "Likely",
+  "updated": "2027-01-01T18:15:55.556Z"
+ },
+ {
+  "side": "away",
+  "team_name": "Minnesota Wild",
+  "goalie": "Jesper Wallstedt",
+  "status": "Confirmed",
+  "updated": "2026-12-31T16:41:04.444Z"
+ }
+]
