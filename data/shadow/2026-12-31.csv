@@ -1,0 +1,813 @@
+cand_id,game_key,venue,market,team,player,line,side,price,cost,fair_prob,fair_source,model_raw,model_prob,sog_prob,result,detail,date,y
+kalshi|COL@UTA|player_goals|jaden schwartz|1.5|yes,COL@UTA,kalshi,player_goals,,Jaden Schwartz,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Jaden Schwartz 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|devon toews|1.5|yes,COL@UTA,kalshi,player_goals,,Devon Toews,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Devon Toews 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|total||1.5|no,COL@UTA,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.007600000000000051,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|josh morrissey|1.5|yes,WPG@CGY,kalshi,player_goals,,Josh Morrissey,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Josh Morrissey 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|adam lowry|1.5|yes,WPG@CGY,kalshi,player_goals,,Adam Lowry,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Adam Lowry 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|simon nemec|1.5|yes,WPG@CGY,kalshi,player_goals,,Simon Nemec,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Simon Nemec 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|isak rosen|1.5|yes,WPG@CGY,kalshi,player_goals,,Isak Rosen,1.5,yes,0.02,0.021372000000000002,,,,,,void,Isak Rosen did not dress,2026-12-31,
+kalshi|COL@UTA|player_goals|kailer yamamoto|1.5|yes,COL@UTA,kalshi,player_goals,,Kailer Yamamoto,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Kailer Yamamoto 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|barrett hayton|1.5|yes,COL@UTA,kalshi,player_goals,,Barrett Hayton,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Barrett Hayton 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|mark scheifele|2.5|yes,WPG@CGY,kalshi,player_goals,,Mark Scheifele,2.5,yes,0.02,0.021372000000000002,,,,,,loss,Mark Scheifele 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|adam klapka|1.5|yes,WPG@CGY,kalshi,player_goals,,Adam Klapka,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Adam Klapka 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|sam steel|1.5|yes,NYR@DAL,kalshi,player_goals,,Sam Steel,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Sam Steel 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|joel kiviranta|1.5|yes,NYR@DAL,kalshi,player_goals,,Joel Kiviranta,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Joel Kiviranta 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|mikhail sergachev|1.5|yes,COL@UTA,kalshi,player_goals,,Mikhail Sergachev,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Mikhail Sergachev 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|parker kelly|1.5|yes,COL@UTA,kalshi,player_goals,,Parker Kelly,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Parker Kelly 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|t j hughes|1.5|yes,COL@UTA,kalshi,player_goals,,T.J. Hughes,1.5,yes,0.02,0.021372000000000002,,,,,,loss,T.J. Hughes 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|vladislav namestnikov|1.5|yes,WPG@CGY,kalshi,player_goals,,Vladislav Namestnikov,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Vladislav Namestnikov 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|lawson crouse|1.5|yes,COL@UTA,kalshi,player_goals,,Lawson Crouse,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Lawson Crouse 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|miro heiskanen|1.5|yes,NYR@DAL,kalshi,player_goals,,Miro Heiskanen,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Miro Heiskanen 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|martin pospisil|1.5|yes,WPG@CGY,kalshi,player_goals,,Martin Pospisil,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Martin Pospisil 1 goals,2026-12-31,0.0
+kalshi|NYR@DAL|total||1.5|no,NYR@DAL,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.01100000000000001,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|WPG@CGY|total||1.5|no,WPG@CGY,kalshi,total,,,1.5,no,0.02,0.021372000000000002,,,0.00814999999999999,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|ryan strome|1.5|yes,WPG@CGY,kalshi,player_goals,,Ryan Strome,1.5,yes,0.02,0.021372000000000002,,,,,,loss,Ryan Strome 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|anders lee|1.5|yes,COL@UTA,kalshi,player_goals,,Anders Lee,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Anders Lee 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|jonathan huberdeau|1.5|yes,WPG@CGY,kalshi,player_goals,,Jonathan Huberdeau,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Jonathan Huberdeau 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|aydar suniev|1.5|yes,WPG@CGY,kalshi,player_goals,,Aydar Suniev,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Aydar Suniev 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|mikael backlund|1.5|yes,WPG@CGY,kalshi,player_goals,,Mikael Backlund,1.5,yes,0.03,0.03203720372037203,,,,,,win,Mikael Backlund 2 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|dawson mercer|1.5|yes,WPG@CGY,kalshi,player_goals,,Dawson Mercer,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Dawson Mercer 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|morgan barron|1.5|yes,WPG@CGY,kalshi,player_goals,,Morgan Barron,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Morgan Barron 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|kyle connor|2.5|yes,WPG@CGY,kalshi,player_goals,,Kyle Connor,2.5,yes,0.03,0.03203720372037203,,,,,,loss,Kyle Connor 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|yegor sharangovich|1.5|yes,WPG@CGY,kalshi,player_goals,,Yegor Sharangovich,1.5,yes,0.03,0.03203720372037203,,,,,,win,Yegor Sharangovich 2 goals,2026-12-31,1.0
+kalshi|COL@UTA|total||2.5|no,COL@UTA,kalshi,total,,,2.5,no,0.03,0.03203720372037203,,,0.02244999999999997,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|will cuylle|1.5|yes,NYR@DAL,kalshi,player_goals,,Will Cuylle,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Will Cuylle 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|nathan mackinnon|2.5|yes,COL@UTA,kalshi,player_goals,,Nathan MacKinnon,2.5,yes,0.03,0.03203720372037203,,,,,,loss,Nathan MacKinnon 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|vladimir tarasenko|1.5|yes,NYR@DAL,kalshi,player_goals,,Vladimir Tarasenko,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Vladimir Tarasenko 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|tye kartye|1.5|yes,NYR@DAL,kalshi,player_goals,,Tye Kartye,1.5,yes,0.03,0.03203720372037203,,,,,,win,Tye Kartye 2 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|cale makar|1.5|yes,COL@UTA,kalshi,player_goals,,Cale Makar,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Cale Makar 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|alex iafallo|1.5|yes,WPG@CGY,kalshi,player_goals,,Alex Iafallo,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Alex Iafallo 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|vincent trocheck|1.5|yes,COL@UTA,kalshi,player_goals,,Vincent Trocheck,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Vincent Trocheck 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|total||2.5|no,WPG@CGY,kalshi,total,,,2.5,no,0.03,0.03203720372037203,,,0.024349999999999983,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|viggo bjorck|1.5|yes,WPG@CGY,kalshi,player_goals,,Viggo Bjorck,1.5,yes,0.03,0.03203720372037203,,,,,,loss,Viggo Björck 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|david perron|1.5|yes,NYR@DAL,kalshi,player_goals,,David Perron,1.5,yes,0.03,0.03203720372037203,,,,,,loss,David Perron 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|arttu hyry|1.5|yes,NYR@DAL,kalshi,player_goals,,Arttu Hyry,1.5,yes,0.04,0.042688000000000004,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|NYR@DAL|player_goals|gabe perreault|1.5|yes,NYR@DAL,kalshi,player_goals,,Gabe Perreault,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Gabe Perreault 1 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|alexis lafreniere|1.5|yes,NYR@DAL,kalshi,player_goals,,Alexis Lafreniere,1.5,yes,0.04,0.042688000000000004,,,,,,win,Alexis Lafrenière 2 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|justin hryckowian|1.5|yes,NYR@DAL,kalshi,player_goals,,Justin Hryckowian,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Justin Hryckowian 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|total||2.5|no,NYR@DAL,kalshi,total,,,2.5,no,0.04,0.042688000000000004,,,0.030200000000000005,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|wyatt johnston|2.5|yes,NYR@DAL,kalshi,player_goals,,Wyatt Johnston,2.5,yes,0.04,0.042688000000000004,,,,,,loss,Wyatt Johnston 2 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|brett kulak|0.5|yes,COL@UTA,kalshi,player_goals,,Brett Kulak,0.5,yes,0.04,0.042688000000000004,,,,,,loss,Brett Kulak 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|joel hanley|0.5|yes,WPG@CGY,kalshi,player_goals,,Joel Hanley,0.5,yes,0.04,0.042688000000000004,,,,,,loss,Joel Hanley 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|brock nelson|1.5|yes,COL@UTA,kalshi,player_goals,,Brock Nelson,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Brock Nelson 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|clayton keller|1.5|yes,COL@UTA,kalshi,player_goals,,Clayton Keller,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Clayton Keller 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|pavel dorofeyev|1.5|yes,NYR@DAL,kalshi,player_goals,,Pavel Dorofeyev,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Pavel Dorofeyev 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|j t miller|1.5|yes,NYR@DAL,kalshi,player_goals,,J.T. Miller,1.5,yes,0.04,0.042688000000000004,,,,,,loss,J.T. Miller 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|marcus pettersson|0.5|yes,NYR@DAL,kalshi,player_goals,,Marcus Pettersson,0.5,yes,0.04,0.042688000000000004,,,,,,loss,Marcus Pettersson 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|nazem kadri|1.5|yes,COL@UTA,kalshi,player_goals,,Nazem Kadri,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Nazem Kadri 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|morgan frost|1.5|yes,WPG@CGY,kalshi,player_goals,,Morgan Frost,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Morgan Frost 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|gabriel landeskog|1.5|yes,COL@UTA,kalshi,player_goals,,Gabriel Landeskog,1.5,yes,0.04,0.042688000000000004,,,,,,loss,Gabriel Landeskog 1 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|wyatt johnston|3.5|yes,NYR@DAL,kalshi,player_points,,Wyatt Johnston,3.5,yes,0.05,0.053325000000000004,,,,,,loss,Wyatt Johnston 3 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|zach whitecloud|0.5|yes,WPG@CGY,kalshi,player_goals,,Zach Whitecloud,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Zach Whitecloud 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|martin necas|1.5|yes,COL@UTA,kalshi,player_goals,,Martin Necas,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Martin Necas 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|alexis lafreniere|2.5|yes,NYR@DAL,kalshi,player_points,,Alexis Lafreniere,2.5,yes,0.05,0.053325000000000004,,,,,,loss,Alexis Lafrenière 2 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|dylan demelo|0.5|yes,WPG@CGY,kalshi,player_goals,,Dylan DeMelo,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Dylan DeMelo 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|nick schmaltz|1.5|yes,COL@UTA,kalshi,player_goals,,Nick Schmaltz,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Nick Schmaltz 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|joel farabee|2.5|yes,WPG@CGY,kalshi,player_points,,Joel Farabee,2.5,yes,0.05,0.053325000000000004,,,,,,loss,Joel Farabee 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nick schmaltz|2.5|yes,COL@UTA,kalshi,player_points,,Nick Schmaltz,2.5,yes,0.05,0.053325000000000004,,,,,,loss,Nick Schmaltz 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|tyler myers|0.5|yes,NYR@DAL,kalshi,player_goals,,Tyler Myers,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Tyler Myers 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|matthew robertson|0.5|yes,NYR@DAL,kalshi,player_goals,,Matthew Robertson,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Matthew Robertson 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|yan kuznetsov|0.5|yes,WPG@CGY,kalshi,player_goals,,Yan Kuznetsov,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Yan Kuznetsov 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|cole perfetti|1.5|yes,WPG@CGY,kalshi,player_goals,,Cole Perfetti,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Cole Perfetti 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nathan mackinnon|3.5|yes,COL@UTA,kalshi,player_points,,Nathan MacKinnon,3.5,yes,0.05,0.053325000000000004,,,,,,loss,Nathan MacKinnon 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|brock nelson|2.5|yes,COL@UTA,kalshi,player_points,,Brock Nelson,2.5,yes,0.05,0.053325000000000004,,,,,,loss,Brock Nelson 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|josh manson|0.5|yes,COL@UTA,kalshi,player_goals,,Josh Manson,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Josh Manson 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|artturi lehkonen|1.5|yes,COL@UTA,kalshi,player_goals,,Artturi Lehkonen,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Artturi Lehkonen 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|joel farabee|1.5|yes,WPG@CGY,kalshi,player_goals,,Joel Farabee,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Joel Farabee 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|matt coronato|1.5|yes,WPG@CGY,kalshi,player_goals,,Matt Coronato,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Matt Coronato 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matvei gridin|2.5|yes,WPG@CGY,kalshi,player_points,,Matvei Gridin,2.5,yes,0.05,0.053325000000000004,,,,,,loss,Matvei Gridin 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|matvei gridin|1.5|yes,WPG@CGY,kalshi,player_goals,,Matvei Gridin,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Matvei Gridin 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|andrew peeke|0.5|yes,COL@UTA,kalshi,player_goals,,Andrew Peeke,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Andrew Peeke 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|scott morrow|0.5|yes,NYR@DAL,kalshi,player_goals,,Scott Morrow,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Scott Morrow 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|jamie benn|1.5|yes,NYR@DAL,kalshi,player_goals,,Jamie Benn,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Jamie Benn 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|mikhail sergachev|2.5|yes,COL@UTA,kalshi,player_points,,Mikhail Sergachev,2.5,yes,0.05,0.053325000000000004,,,,,,loss,Mikhail Sergachev 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|lian bichsel|0.5|yes,NYR@DAL,kalshi,player_goals,,Lian Bichsel,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Lian Bichsel 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|tyrel bauer|0.5|yes,WPG@CGY,kalshi,player_goals,,Tyrel Bauer,0.5,yes,0.05,0.053325000000000004,,,,,,loss,Tyrel Bauer 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|mika zibanejad|1.5|yes,NYR@DAL,kalshi,player_goals,,Mika Zibanejad,1.5,yes,0.05,0.053325000000000004,,,,,,loss,Mika Zibanejad 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|roope hintz|1.5|yes,NYR@DAL,kalshi,player_goals,,Roope Hintz,1.5,yes,0.06,0.06394957983193277,,,,,,loss,Roope Hintz 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|josh morrissey|2.5|yes,WPG@CGY,kalshi,player_points,,Josh Morrissey,2.5,yes,0.06,0.06394957983193277,,,,,,loss,Josh Morrissey 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|miro heiskanen|2.5|yes,NYR@DAL,kalshi,player_points,,Miro Heiskanen,2.5,yes,0.06,0.06394957983193277,,,,,,loss,Miro Heiskanen 2 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|adam fox|2.5|yes,NYR@DAL,kalshi,player_points,,Adam Fox,2.5,yes,0.06,0.06394957983193277,,,,,,loss,Adam Fox 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|j t miller|2.5|yes,NYR@DAL,kalshi,player_points,,J.T. Miller,2.5,yes,0.06,0.06394957983193277,,,,,,loss,J.T. Miller 2 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|justin hryckowian|2.5|yes,NYR@DAL,kalshi,player_points,,Justin Hryckowian,2.5,yes,0.06,0.06394957983193277,,,,,,loss,Justin Hryckowian 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|nils lundkvist|0.5|yes,NYR@DAL,kalshi,player_goals,,Nils Lundkvist,0.5,yes,0.06,0.06394957983193277,,,,,,loss,Nils Lundkvist 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|jamie benn|2.5|yes,NYR@DAL,kalshi,player_points,,Jamie Benn,2.5,yes,0.06,0.06394957983193277,,,,,,loss,Jamie Benn 2 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|aydar suniev|1.5|yes,WPG@CGY,kalshi,player_points,,Aydar Suniev,1.5,yes,0.06,0.06394957983193277,,,,,,loss,Aydar Suniev 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|joel kiviranta|1.5|yes,NYR@DAL,kalshi,player_points,,Joel Kiviranta,1.5,yes,0.06,0.06394957983193277,,,,,,loss,Joel Kiviranta 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|esa lindell|0.5|yes,NYR@DAL,kalshi,player_goals,,Esa Lindell,0.5,yes,0.06,0.06394957983193277,,,,,,loss,Esa Lindell 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|john marino|1.5|yes,COL@UTA,kalshi,player_points,,John Marino,1.5,yes,0.06,0.06394957983193277,,,,,,loss,John Marino 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|dylan guenther|1.5|yes,COL@UTA,kalshi,player_goals,,Dylan Guenther,1.5,yes,0.06,0.06394957983193277,,,,,,loss,Dylan Guenther 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|ryan mcleod|1.5|yes,NYR@DAL,kalshi,player_points,,Ryan McLeod,1.5,yes,0.06,0.06394957983193277,,,,,,loss,Ryan McLeod 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|dylan guenther|2.5|yes,COL@UTA,kalshi,player_points,,Dylan Guenther,2.5,yes,0.06,0.06394957983193277,,,,,,loss,Dylan Guenther 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|dylan samberg|0.5|yes,WPG@CGY,kalshi,player_goals,,Dylan Samberg,0.5,yes,0.06,0.06394957983193277,,,,,,loss,Dylan Samberg 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|mark scheifele|1.5|yes,WPG@CGY,kalshi,player_goals,,Mark Scheifele,1.5,yes,0.06,0.06394957983193277,,,,,,loss,Mark Scheifele 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|jake middleton|0.5|yes,WPG@CGY,kalshi,player_goals,,Jake Middleton,0.5,yes,0.06,0.06394957983193277,,,,,,loss,Jake Middleton 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|john marino|0.5|yes,COL@UTA,kalshi,player_goals,,John Marino,0.5,yes,0.06,0.06394957983193277,,,,,,loss,John Marino 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|brent burns|0.5|yes,COL@UTA,kalshi,player_goals,,Brent Burns,0.5,yes,0.06,0.06394957983193277,,,,,,loss,Brent Burns 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|mario ferraro|0.5|yes,WPG@CGY,kalshi,player_goals,,Mario Ferraro,0.5,yes,0.06,0.06394957983193277,,,,,,loss,Mario Ferraro 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|sean durzi|0.5|yes,NYR@DAL,kalshi,player_goals,,Sean Durzi,0.5,yes,0.06,0.06394957983193277,,,,,,loss,Sean Durzi 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|logan cooley|1.5|yes,COL@UTA,kalshi,player_goals,,Logan Cooley,1.5,yes,0.06,0.06394957983193277,,,,,,loss,Logan Cooley 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|mackenzie weegar|0.5|yes,COL@UTA,kalshi,player_goals,,MacKenzie Weegar,0.5,yes,0.07,0.07455882352941177,,,,,,win,MacKenzie Weegar 1 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|vladislav gavrikov|0.5|yes,NYR@DAL,kalshi,player_goals,,Vladislav Gavrikov,0.5,yes,0.07,0.07455882352941177,,,,,,loss,Vladislav Gavrikov 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|elias salomonsson|0.5|yes,WPG@CGY,kalshi,player_goals,,Elias Salomonsson,0.5,yes,0.07,0.07455882352941177,,,,,,loss,Elias Salomonsson 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|mika zibanejad|2.5|yes,NYR@DAL,kalshi,player_points,,Mika Zibanejad,2.5,yes,0.07,0.07455882352941177,,,,,,loss,Mika Zibanejad 2 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|sam malinski|1.5|yes,COL@UTA,kalshi,player_points,,Sam Malinski,1.5,yes,0.07,0.07455882352941177,,,,,,loss,Sam Malinski 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|logan cooley|2.5|yes,COL@UTA,kalshi,player_points,,Logan Cooley,2.5,yes,0.07,0.07455882352941177,,,,,,loss,Logan Cooley 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|neal pionk|1.5|yes,WPG@CGY,kalshi,player_points,,Neal Pionk,1.5,yes,0.08,0.085152,,,,,,loss,Neal Pionk 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|NYR|5.5|yes,NYR@DAL,kalshi,team_total,NYR,,5.5,yes,0.08,0.085152,,,0.08145,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|kevin stenlund|0.5|yes,COL@UTA,kalshi,player_goals,,Kevin Stenlund,0.5,yes,0.08,0.085152,,,,,,loss,Kevin Stenlund 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|lawson crouse|1.5|yes,COL@UTA,kalshi,player_points,,Lawson Crouse,1.5,yes,0.08,0.085152,,,,,,loss,Lawson Crouse 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|david perron|1.5|yes,NYR@DAL,kalshi,player_points,,David Perron,1.5,yes,0.08,0.085152,,,,,,loss,David Perron 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|martin necas|2.5|yes,COL@UTA,kalshi,player_points,,Martin Necas,2.5,yes,0.08,0.085152,,,,,,loss,Martin Necas 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|roope hintz|2.5|yes,NYR@DAL,kalshi,player_points,,Roope Hintz,2.5,yes,0.08,0.085152,,,,,,loss,Roope Hintz 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|noah laba|0.5|yes,NYR@DAL,kalshi,player_goals,,Noah Laba,0.5,yes,0.08,0.085152,,,,,,loss,Noah Laba 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|jaroslav chmelar|0.5|yes,NYR@DAL,kalshi,player_goals,,Jaroslav Chmelar,0.5,yes,0.08,0.085152,,,,,,loss,Jaroslav Chmelar 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|cale makar|2.5|yes,COL@UTA,kalshi,player_points,,Cale Makar,2.5,yes,0.08,0.085152,,,,,,loss,Cale Makar 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|logan o connor|0.5|yes,COL@UTA,kalshi,player_goals,,Logan O'Connor,0.5,yes,0.08,0.085152,,,,,,loss,Logan O'Connor 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|clayton keller|2.5|yes,COL@UTA,kalshi,player_points,,Clayton Keller,2.5,yes,0.08,0.085152,,,,,,loss,Clayton Keller 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|sam steel|1.5|yes,NYR@DAL,kalshi,player_points,,Sam Steel,1.5,yes,0.08,0.085152,,,,,,loss,Sam Steel 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|will cuylle|1.5|yes,NYR@DAL,kalshi,player_points,,Will Cuylle,1.5,yes,0.08,0.085152,,,,,,loss,Will Cuylle 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|ryan strome|1.5|yes,WPG@CGY,kalshi,player_points,,Ryan Strome,1.5,yes,0.08,0.085152,,,,,,loss,Ryan Strome 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|total||9.5|yes,NYR@DAL,kalshi,total,,,9.5,yes,0.08,0.085152,,,0.0944,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|zachary l heureux|0.5|yes,COL@UTA,kalshi,player_goals,,Zachary L'Heureux,0.5,yes,0.08,0.085152,,,,,,loss,Zachary L'Heureux 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|barrett hayton|1.5|yes,COL@UTA,kalshi,player_points,,Barrett Hayton,1.5,yes,0.08,0.085152,,,,,,loss,Barrett Hayton 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|zayne parekh|1.5|yes,WPG@CGY,kalshi,player_points,,Zayne Parekh,1.5,yes,0.08,0.085152,,,,,,loss,Zayne Parekh 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|sam malinski|0.5|yes,COL@UTA,kalshi,player_goals,,Sam Malinski,0.5,yes,0.08,0.085152,,,,,,loss,Sam Malinski 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|total||9.5|yes,WPG@CGY,kalshi,total,,,9.5,yes,0.09,0.09573357335733573,,,0.11295,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|player_points|anders lee|1.5|yes,COL@UTA,kalshi,player_points,,Anders Lee,1.5,yes,0.09,0.09573357335733573,,,,,,loss,Anders Lee 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|dmitri simashev|0.5|yes,COL@UTA,kalshi,player_goals,,Dmitri Simashev,0.5,yes,0.09,0.09573357335733573,,,,,,loss,Dmitri Simashev 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|CGY|5.5|yes,WPG@CGY,kalshi,team_total,CGY,,5.5,yes,0.09,0.09573357335733573,,,0.1193,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|mikael backlund|1.5|yes,WPG@CGY,kalshi,player_points,,Mikael Backlund,1.5,yes,0.09,0.09573357335733573,,,,,,win,Mikael Backlund 3 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|kailer yamamoto|1.5|yes,COL@UTA,kalshi,player_points,,Kailer Yamamoto,1.5,yes,0.09,0.09573357335733573,,,,,,loss,Kailer Yamamoto 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|oskar back|0.5|yes,NYR@DAL,kalshi,player_goals,,Oskar Back,0.5,yes,0.09,0.09573357335733573,,,,,,loss,Oskar Bäck 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|jaden schwartz|1.5|yes,COL@UTA,kalshi,player_points,,Jaden Schwartz,1.5,yes,0.09,0.09573357335733573,,,,,,loss,Jaden Schwartz 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|neal pionk|0.5|yes,WPG@CGY,kalshi,player_goals,,Neal Pionk,0.5,yes,0.09,0.09573357335733573,,,,,,loss,Neal Pionk 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|t j hughes|1.5|yes,COL@UTA,kalshi,player_points,,T.J. Hughes,1.5,yes,0.1,0.1063,,,,,,loss,T.J. Hughes 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|morgan barron|1.5|yes,WPG@CGY,kalshi,player_points,,Morgan Barron,1.5,yes,0.1,0.1063,,,,,,loss,Morgan Barron 1 points,2026-12-31,0.0
+kalshi|COL@UTA|total||9.5|yes,COL@UTA,kalshi,total,,,9.5,yes,0.1,0.1063,,,0.1078,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|jack mcbain|0.5|yes,COL@UTA,kalshi,player_goals,,Jack McBain,0.5,yes,0.1,0.1063,,,,,,loss,Jack McBain 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|yegor sharangovich|1.5|yes,WPG@CGY,kalshi,player_points,,Yegor Sharangovich,1.5,yes,0.1,0.1063,,,,,,win,Yegor Sharangovich 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nathan mackinnon|1.5|yes,COL@UTA,kalshi,player_goals,,Nathan MacKinnon,1.5,yes,0.1,0.1063,,,,,,loss,Nathan MacKinnon 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|team_total|UTA|5.5|yes,COL@UTA,kalshi,team_total,UTA,,5.5,yes,0.1,0.1063,,,0.12975,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|colin blackwell|0.5|yes,NYR@DAL,kalshi,player_goals,,Colin Blackwell,0.5,yes,0.1,0.1063,,,,,,loss,Colin Blackwell 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|dawson mercer|1.5|yes,WPG@CGY,kalshi,player_points,,Dawson Mercer,1.5,yes,0.1,0.1063,,,,,,loss,Dawson Mercer 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|devon toews|1.5|yes,COL@UTA,kalshi,player_points,,Devon Toews,1.5,yes,0.11,0.11685368536853685,,,,,,loss,Devon Toews 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|matthew seminoff|0.5|yes,NYR@DAL,kalshi,player_goals,,Matthew Seminoff,0.5,yes,0.11,0.11685368536853685,,,,,,loss,Matthew Seminoff 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|ryan mcleod|0.5|yes,NYR@DAL,kalshi,player_goals,,Ryan McLeod,0.5,yes,0.11,0.11685368536853685,,,,,,loss,Ryan McLeod 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|pavel dorofeyev|1.5|yes,NYR@DAL,kalshi,player_points,,Pavel Dorofeyev,1.5,yes,0.11,0.11685368536853685,,,,,,loss,Pavel Dorofeyev 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|zayne parekh|0.5|yes,WPG@CGY,kalshi,player_goals,,Zayne Parekh,0.5,yes,0.11,0.11685368536853685,,,,,,loss,Zayne Parekh 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|WPG|5.5|yes,WPG@CGY,kalshi,team_total,WPG,,5.5,yes,0.11,0.11685368536853685,,,0.1163,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|kyle connor|1.5|yes,WPG@CGY,kalshi,player_goals,,Kyle Connor,1.5,yes,0.11,0.11685368536853685,,,,,,loss,Kyle Connor 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|isak rosen|0.5|yes,WPG@CGY,kalshi,player_goals,,Isak Rosen,0.5,yes,0.11,0.11685368536853685,,,,,,void,Isak Rosen did not dress,2026-12-31,
+kalshi|WPG@CGY|player_points|simon nemec|1.5|yes,WPG@CGY,kalshi,player_points,,Simon Nemec,1.5,yes,0.11,0.11685368536853685,,,,,,loss,Simon Nemec 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|arttu hyry|1.5|yes,NYR@DAL,kalshi,player_points,,Arttu Hyry,1.5,yes,0.11,0.11685368536853685,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|NYR@DAL|team_total|DAL|5.5|yes,NYR@DAL,kalshi,team_total,DAL,,5.5,yes,0.11,0.11685368536853685,,,0.1269,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|total||3.5|no,COL@UTA,kalshi,total,,,3.5,no,0.11,0.11685368536853685,,,0.1078,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|jonathan castagna|0.5|yes,WPG@CGY,kalshi,player_goals,,Jonathan Castagna,0.5,yes,0.12,0.12739495798319328,,,,,,loss,Jonathan Castagna 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|martin pospisil|0.5|yes,WPG@CGY,kalshi,player_goals,,Martin Pospisil,0.5,yes,0.12,0.12739495798319328,,,,,,win,Martin Pospisil 1 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|gabe perreault|1.5|yes,NYR@DAL,kalshi,player_points,,Gabe Perreault,1.5,yes,0.12,0.12739495798319328,,,,,,win,Gabe Perreault 3 points,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|5.5|yes,COL@UTA,kalshi,team_total,COL,,5.5,yes,0.12,0.12739495798319328,,,0.09835,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|jonathan huberdeau|1.5|yes,WPG@CGY,kalshi,player_points,,Jonathan Huberdeau,1.5,yes,0.12,0.12739495798319328,,,,,,loss,Jonathan Huberdeau 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|adam fox|0.5|yes,NYR@DAL,kalshi,player_goals,,Adam Fox,0.5,yes,0.12,0.12739495798319328,,,,,,loss,Adam Fox 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|thomas harley|0.5|yes,NYR@DAL,kalshi,player_goals,,Thomas Harley,0.5,yes,0.12,0.12739495798319328,,,,,,win,Thomas Harley 1 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|wyatt johnston|1.5|yes,NYR@DAL,kalshi,player_goals,,Wyatt Johnston,1.5,yes,0.12,0.12739495798319328,,,,,,win,Wyatt Johnston 2 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nicolas roy|0.5|yes,COL@UTA,kalshi,player_goals,,Nicolas Roy,0.5,yes,0.12,0.12739495798319328,,,,,,loss,Nicolas Roy 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|vladislav namestnikov|0.5|yes,WPG@CGY,kalshi,player_goals,,Vladislav Namestnikov,0.5,yes,0.12,0.12739495798319328,,,,,,loss,Vladislav Namestnikov 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|vincent trocheck|1.5|yes,COL@UTA,kalshi,player_points,,Vincent Trocheck,1.5,yes,0.12,0.12739495798319328,,,,,,loss,Vincent Trocheck 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|simon nemec|0.5|yes,WPG@CGY,kalshi,player_goals,,Simon Nemec,0.5,yes,0.13,0.13791937581274383,,,,,,loss,Simon Nemec 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|thomas harley|1.5|yes,NYR@DAL,kalshi,player_points,,Thomas Harley,1.5,yes,0.13,0.13791937581274383,,,,,,loss,Thomas Harley 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|viggo bjorck|1.5|yes,WPG@CGY,kalshi,player_points,,Viggo Bjorck,1.5,yes,0.13,0.13791937581274383,,,,,,loss,Viggo Björck 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|josh morrissey|0.5|yes,WPG@CGY,kalshi,player_goals,,Josh Morrissey,0.5,yes,0.13,0.13791937581274383,,,,,,loss,Josh Morrissey 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|total||3.5|no,WPG@CGY,kalshi,total,,,3.5,no,0.13,0.13791937581274383,,,0.10865000000000002,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|kyle connor|2.5|yes,WPG@CGY,kalshi,player_points,,Kyle Connor,2.5,yes,0.13,0.13791937581274383,,,,,,loss,Kyle Connor 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|gabriel landeskog|1.5|yes,COL@UTA,kalshi,player_points,,Gabriel Landeskog,1.5,yes,0.13,0.13791937581274383,,,,,,loss,Gabriel Landeskog 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|parker kelly|0.5|yes,COL@UTA,kalshi,player_goals,,Parker Kelly,0.5,yes,0.13,0.13791937581274383,,,,,,loss,Parker Kelly 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|mark scheifele|2.5|yes,WPG@CGY,kalshi,player_points,,Mark Scheifele,2.5,yes,0.13,0.13791937581274383,,,,,,loss,Mark Scheifele 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|mikhail sergachev|0.5|yes,COL@UTA,kalshi,player_goals,,Mikhail Sergachev,0.5,yes,0.13,0.13791937581274383,,,,,,loss,Mikhail Sergachev 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|devon toews|0.5|yes,COL@UTA,kalshi,player_goals,,Devon Toews,0.5,yes,0.13,0.13791937581274383,,,,,,loss,Devon Toews 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|wyatt johnston|2.5|yes,NYR@DAL,kalshi,player_points,,Wyatt Johnston,2.5,yes,0.13,0.13791937581274383,,,,,,win,Wyatt Johnston 3 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|adam klapka|0.5|yes,WPG@CGY,kalshi,player_goals,,Adam Klapka,0.5,yes,0.13,0.13791937581274383,,,,,,loss,Adam Klapka 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|adam lowry|0.5|yes,WPG@CGY,kalshi,player_goals,,Adam Lowry,0.5,yes,0.14,0.1484313725490196,,,,,,loss,Adam Lowry 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nathan mackinnon|2.5|yes,COL@UTA,kalshi,player_points,,Nathan MacKinnon,2.5,yes,0.14,0.1484313725490196,,,,,,loss,Nathan MacKinnon 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|barrett hayton|0.5|yes,COL@UTA,kalshi,player_goals,,Barrett Hayton,0.5,yes,0.14,0.1484313725490196,,,,,,loss,Barrett Hayton 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|morgan frost|1.5|yes,WPG@CGY,kalshi,player_points,,Morgan Frost,1.5,yes,0.14,0.1484313725490196,,,,,,loss,Morgan Frost 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|miro heiskanen|0.5|yes,NYR@DAL,kalshi,player_goals,,Miro Heiskanen,0.5,yes,0.14,0.1484313725490196,,,,,,loss,Miro Heiskanen 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|ryan strome|0.5|yes,WPG@CGY,kalshi,player_goals,,Ryan Strome,0.5,yes,0.14,0.1484313725490196,,,,,,loss,Ryan Strome 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|joel kiviranta|0.5|yes,NYR@DAL,kalshi,player_goals,,Joel Kiviranta,0.5,yes,0.14,0.1484313725490196,,,,,,loss,Joel Kiviranta 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|sam steel|0.5|yes,NYR@DAL,kalshi,player_goals,,Sam Steel,0.5,yes,0.14,0.1484313725490196,,,,,,loss,Sam Steel 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nazem kadri|1.5|yes,COL@UTA,kalshi,player_points,,Nazem Kadri,1.5,yes,0.14,0.1484313725490196,,,,,,loss,Nazem Kadri 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|spread|NYR|2.5|yes,NYR@DAL,kalshi,spread,NYR,,2.5,yes,0.15,0.15893393393393393,,,0.15445,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|WPG@CGY|spread|CGY|2.5|yes,WPG@CGY,kalshi,spread,CGY,,2.5,yes,0.15,0.15893393393393393,,,0.19975,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|total||3.5|no,NYR@DAL,kalshi,total,,,3.5,no,0.15,0.15893393393393393,,,0.12285000000000001,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|p1_total||0.5|no,COL@UTA,kalshi,p1_total,,,0.5,no,0.15,0.15893393393393393,,,0.14515,,,win,1P 0-0,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|1.5|no,COL@UTA,kalshi,team_total,COL,,1.5,no,0.15,0.15893393393393393,,,0.1895,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|joel farabee|1.5|yes,WPG@CGY,kalshi,player_points,,Joel Farabee,1.5,yes,0.16,0.169408,,,,,,loss,Joel Farabee 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|tye kartye|0.5|yes,NYR@DAL,kalshi,player_goals,,Tye Kartye,0.5,yes,0.16,0.169408,,,,,,win,Tye Kartye 2 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|david perron|0.5|yes,NYR@DAL,kalshi,player_goals,,David Perron,0.5,yes,0.16,0.169408,,,,,,loss,David Perron 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|kailer yamamoto|0.5|yes,COL@UTA,kalshi,player_goals,,Kailer Yamamoto,0.5,yes,0.16,0.169408,,,,,,loss,Kailer Yamamoto 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|jaden schwartz|0.5|yes,COL@UTA,kalshi,player_goals,,Jaden Schwartz,0.5,yes,0.16,0.169408,,,,,,loss,Jaden Schwartz 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|brock nelson|1.5|yes,COL@UTA,kalshi,player_points,,Brock Nelson,1.5,yes,0.16,0.169408,,,,,,loss,Brock Nelson 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matvei gridin|1.5|yes,WPG@CGY,kalshi,player_points,,Matvei Gridin,1.5,yes,0.16,0.169408,,,,,,loss,Matvei Gridin 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matt coronato|1.5|yes,WPG@CGY,kalshi,player_points,,Matt Coronato,1.5,yes,0.16,0.169408,,,,,,loss,Matt Coronato 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|aydar suniev|0.5|yes,WPG@CGY,kalshi,player_goals,,Aydar Suniev,0.5,yes,0.16,0.169408,,,,,,loss,Aydar Suniev 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|WPG|1.5|no,WPG@CGY,kalshi,team_total,WPG,,1.5,no,0.17,0.1798809523809524,,,0.16705000000000003,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|player_points|artturi lehkonen|1.5|yes,COL@UTA,kalshi,player_points,,Artturi Lehkonen,1.5,yes,0.17,0.1798809523809524,,,,,,loss,Artturi Lehkonen 0 points,2026-12-31,0.0
+kalshi|COL@UTA|spread|UTA|2.5|yes,COL@UTA,kalshi,spread,UTA,,2.5,yes,0.17,0.1798809523809524,,,0.229,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|player_points|mikhail sergachev|1.5|yes,COL@UTA,kalshi,player_points,,Mikhail Sergachev,1.5,yes,0.17,0.1798809523809524,,,,,,loss,Mikhail Sergachev 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|justin hryckowian|1.5|yes,NYR@DAL,kalshi,player_points,,Justin Hryckowian,1.5,yes,0.17,0.1798809523809524,,,,,,loss,Justin Hryckowian 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|total||8.5|yes,NYR@DAL,kalshi,total,,,8.5,yes,0.17,0.1798809523809524,,,0.201,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mikael backlund|0.5|yes,WPG@CGY,kalshi,player_goals,,Mikael Backlund,0.5,yes,0.17,0.1798809523809524,,,,,,win,Mikael Backlund 2 goals,2026-12-31,1.0
+kalshi|WPG@CGY|p1_total||0.5|no,WPG@CGY,kalshi,p1_total,,,0.5,no,0.17,0.1798809523809524,,,0.14870000000000005,,,loss,1P 0-2,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|NYR|4.5|yes,NYR@DAL,kalshi,team_total,NYR,,4.5,yes,0.18,0.19034234234234235,,,0.1943,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|adam fox|1.5|yes,NYR@DAL,kalshi,player_points,,Adam Fox,1.5,yes,0.18,0.19034234234234235,,,,,,loss,Adam Fox 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|p1_total||0.5|no,NYR@DAL,kalshi,p1_total,,,0.5,no,0.18,0.19034234234234235,,,0.15800000000000003,,,loss,1P 2-1,2026-12-31,0.0
+kalshi|COL@UTA|total||4.5|no,COL@UTA,kalshi,total,,,4.5,no,0.18,0.19034234234234235,,,0.1855,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|DAL|1.5|no,NYR@DAL,kalshi,team_total,DAL,,1.5,no,0.18,0.19034234234234235,,,0.15564999999999996,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|alexis lafreniere|1.5|yes,NYR@DAL,kalshi,player_points,,Alexis Lafreniere,1.5,yes,0.18,0.19034234234234235,,,,,,win,Alexis Lafrenière 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|t j hughes|0.5|yes,COL@UTA,kalshi,player_goals,,T.J. Hughes,0.5,yes,0.18,0.19034234234234235,,,,,,loss,T.J. Hughes 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|lawson crouse|0.5|yes,COL@UTA,kalshi,player_goals,,Lawson Crouse,0.5,yes,0.18,0.19034234234234235,,,,,,loss,Lawson Crouse 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|jamie benn|1.5|yes,NYR@DAL,kalshi,player_points,,Jamie Benn,1.5,yes,0.18,0.19034234234234235,,,,,,win,Jamie Benn 2 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|alex iafallo|0.5|yes,WPG@CGY,kalshi,player_goals,,Alex Iafallo,0.5,yes,0.19,0.20077946768060836,,,,,,loss,Alex Iafallo 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|vincent trocheck|0.5|yes,COL@UTA,kalshi,player_goals,,Vincent Trocheck,0.5,yes,0.19,0.20077946768060836,,,,,,win,Vincent Trocheck 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|CGY|4.5|yes,WPG@CGY,kalshi,team_total,CGY,,4.5,yes,0.19,0.20077946768060836,,,0.25225,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|team_total|UTA|1.5|no,COL@UTA,kalshi,team_total,UTA,,1.5,no,0.19,0.20077946768060836,,,0.1491,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|cole perfetti|1.5|yes,WPG@CGY,kalshi,player_points,,Cole Perfetti,1.5,yes,0.19,0.20077946768060836,,,,,,loss,Cole Perfetti 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|brett kulak|0.5|yes,COL@UTA,kalshi,player_points,,Brett Kulak,0.5,yes,0.19,0.20077946768060836,,,,,,loss,Brett Kulak 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|jonathan huberdeau|0.5|yes,WPG@CGY,kalshi,player_goals,,Jonathan Huberdeau,0.5,yes,0.19,0.20077946768060836,,,,,,loss,Jonathan Huberdeau 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|j t miller|1.5|yes,NYR@DAL,kalshi,player_points,,J.T. Miller,1.5,yes,0.19,0.20077946768060836,,,,,,win,J.T. Miller 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nick schmaltz|1.5|yes,COL@UTA,kalshi,player_points,,Nick Schmaltz,1.5,yes,0.19,0.20077946768060836,,,,,,loss,Nick Schmaltz 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|anders lee|0.5|yes,COL@UTA,kalshi,player_goals,,Anders Lee,0.5,yes,0.19,0.20077946768060836,,,,,,loss,Anders Lee 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|vladimir tarasenko|0.5|yes,NYR@DAL,kalshi,player_goals,,Vladimir Tarasenko,0.5,yes,0.19,0.20077946768060836,,,,,,loss,Vladimir Tarasenko 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|arttu hyry|0.5|yes,NYR@DAL,kalshi,player_goals,,Arttu Hyry,0.5,yes,0.19,0.20077946768060836,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|WPG@CGY|total||8.5|yes,WPG@CGY,kalshi,total,,,8.5,yes,0.19,0.20077946768060836,,,0.23395,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|dawson mercer|0.5|yes,WPG@CGY,kalshi,player_goals,,Dawson Mercer,0.5,yes,0.2,0.2112,,,,,,loss,Dawson Mercer 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|dylan guenther|1.5|yes,COL@UTA,kalshi,player_points,,Dylan Guenther,1.5,yes,0.2,0.2112,,,,,,loss,Dylan Guenther 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|viggo bjorck|0.5|yes,WPG@CGY,kalshi,player_goals,,Viggo Bjorck,0.5,yes,0.2,0.2112,,,,,,loss,Viggo Björck 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|josh morrissey|1.5|yes,WPG@CGY,kalshi,player_points,,Josh Morrissey,1.5,yes,0.2,0.2112,,,,,,loss,Josh Morrissey 0 points,2026-12-31,0.0
+kalshi|COL@UTA|total||8.5|yes,COL@UTA,kalshi,total,,,8.5,yes,0.21,0.22161764705882353,,,0.2243,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|total||4.5|no,WPG@CGY,kalshi,total,,,4.5,no,0.21,0.22161764705882353,,,0.17459999999999998,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|mika zibanejad|1.5|yes,NYR@DAL,kalshi,player_points,,Mika Zibanejad,1.5,yes,0.21,0.22161764705882353,,,,,,win,Mika Zibanejad 2 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|miro heiskanen|1.5|yes,NYR@DAL,kalshi,player_points,,Miro Heiskanen,1.5,yes,0.21,0.22161764705882353,,,,,,win,Miro Heiskanen 2 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|will cuylle|0.5|yes,NYR@DAL,kalshi,player_goals,,Will Cuylle,0.5,yes,0.21,0.22161764705882353,,,,,,loss,Will Cuylle 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|morgan frost|0.5|yes,WPG@CGY,kalshi,player_goals,,Morgan Frost,0.5,yes,0.21,0.22161764705882353,,,,,,loss,Morgan Frost 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|morgan barron|0.5|yes,WPG@CGY,kalshi,player_goals,,Morgan Barron,0.5,yes,0.21,0.22161764705882353,,,,,,win,Morgan Barron 1 goals,2026-12-31,1.0
+kalshi|COL@UTA|spread|COL|2.5|yes,COL@UTA,kalshi,spread,COL,,2.5,yes,0.22,0.23202643171806167,,,0.16495,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|team_total|UTA|4.5|yes,COL@UTA,kalshi,team_total,UTA,,4.5,yes,0.22,0.23202643171806167,,,0.2699,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|yegor sharangovich|0.5|yes,WPG@CGY,kalshi,player_goals,,Yegor Sharangovich,0.5,yes,0.22,0.23202643171806167,,,,,,win,Yegor Sharangovich 2 goals,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|CGY|1.5|no,WPG@CGY,kalshi,team_total,CGY,,1.5,no,0.22,0.23202643171806167,,,0.16679999999999995,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|justin hryckowian|0.5|yes,NYR@DAL,kalshi,player_goals,,Justin Hryckowian,0.5,yes,0.22,0.23202643171806167,,,,,,loss,Justin Hryckowian 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|cale makar|0.5|yes,COL@UTA,kalshi,player_goals,,Cale Makar,0.5,yes,0.22,0.23202643171806167,,,,,,loss,Cale Makar 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|spread|WPG|2.5|yes,WPG@CGY,kalshi,spread,WPG,,2.5,yes,0.23,0.2424193548387097,,,0.19875,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|spread|DAL|2.5|yes,NYR@DAL,kalshi,spread,DAL,,2.5,yes,0.23,0.2424193548387097,,,0.24145,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|nazem kadri|0.5|yes,COL@UTA,kalshi,player_goals,,Nazem Kadri,0.5,yes,0.23,0.2424193548387097,,,,,,loss,Nazem Kadri 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|gabe perreault|0.5|yes,NYR@DAL,kalshi,player_goals,,Gabe Perreault,0.5,yes,0.23,0.2424193548387097,,,,,,win,Gabe Perreault 1 goals,2026-12-31,1.0
+kalshi|NYR@DAL|total||4.5|no,NYR@DAL,kalshi,total,,,4.5,no,0.23,0.2424193548387097,,,0.20394999999999996,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|player_points|logan cooley|1.5|yes,COL@UTA,kalshi,player_points,,Logan Cooley,1.5,yes,0.23,0.2424193548387097,,,,,,loss,Logan Cooley 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|DAL|4.5|yes,NYR@DAL,kalshi,team_total,DAL,,4.5,yes,0.24,0.2527884615384615,,,0.26405,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|NYR|1.5|no,NYR@DAL,kalshi,team_total,NYR,,1.5,no,0.24,0.2527884615384615,,,0.21630000000000005,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|j t miller|0.5|yes,NYR@DAL,kalshi,player_goals,,J.T. Miller,0.5,yes,0.25,0.263125,,,,,,loss,J.T. Miller 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|clayton keller|1.5|yes,COL@UTA,kalshi,player_points,,Clayton Keller,1.5,yes,0.25,0.263125,,,,,,loss,Clayton Keller 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|cale makar|1.5|yes,COL@UTA,kalshi,player_points,,Cale Makar,1.5,yes,0.25,0.263125,,,,,,loss,Cale Makar 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|gabriel landeskog|0.5|yes,COL@UTA,kalshi,player_goals,,Gabriel Landeskog,0.5,yes,0.25,0.263125,,,,,,win,Gabriel Landeskog 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|matvei gridin|0.5|yes,WPG@CGY,kalshi,player_goals,,Matvei Gridin,0.5,yes,0.25,0.263125,,,,,,loss,Matvei Gridin 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|p1_total||2.5|yes,NYR@DAL,kalshi,p1_total,,,2.5,yes,0.25,0.263125,,,0.28075,,,win,1P 2-1,2026-12-31,1.0
+kalshi|NYR@DAL|spread|NYR|1.5|yes,NYR@DAL,kalshi,spread,NYR,,1.5,yes,0.25,0.263125,,,0.25945,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|total||7.5|yes,NYR@DAL,kalshi,total,,,7.5,yes,0.25,0.263125,,,0.27915,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|COL@UTA|player_points|martin necas|1.5|yes,COL@UTA,kalshi,player_points,,Martin Necas,1.5,yes,0.25,0.263125,,,,,,loss,Martin Necas 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|matt coronato|0.5|yes,WPG@CGY,kalshi,player_goals,,Matt Coronato,0.5,yes,0.26,0.27348958333333334,,,,,,loss,Matt Coronato 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|jamie benn|0.5|yes,NYR@DAL,kalshi,player_goals,,Jamie Benn,0.5,yes,0.26,0.27348958333333334,,,,,,loss,Jamie Benn 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|roope hintz|1.5|yes,NYR@DAL,kalshi,player_points,,Roope Hintz,1.5,yes,0.26,0.27348958333333334,,,,,,loss,Roope Hintz 1 points,2026-12-31,0.0
+kalshi|COL@UTA|spread|UTA|1.5|yes,COL@UTA,kalshi,spread,UTA,,1.5,yes,0.26,0.27348958333333334,,,0.3566,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|spread|CGY|1.5|yes,WPG@CGY,kalshi,spread,CGY,,1.5,yes,0.26,0.27348958333333334,,,0.31165,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|4.5|yes,COL@UTA,kalshi,team_total,COL,,4.5,yes,0.26,0.27348958333333334,,,0.21495,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|player_points|mackenzie weegar|0.5|yes,COL@UTA,kalshi,player_points,,MacKenzie Weegar,0.5,yes,0.26,0.27348958333333334,,,,,,win,MacKenzie Weegar 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|brock nelson|0.5|yes,COL@UTA,kalshi,player_goals,,Brock Nelson,0.5,yes,0.26,0.27348958333333334,,,,,,loss,Brock Nelson 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|WPG|4.5|yes,WPG@CGY,kalshi,team_total,WPG,,4.5,yes,0.26,0.27348958333333334,,,0.2519,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|player_points|john marino|0.5|yes,COL@UTA,kalshi,player_points,,John Marino,0.5,yes,0.27,0.28381081081081083,,,,,,loss,John Marino 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|clayton keller|0.5|yes,COL@UTA,kalshi,player_goals,,Clayton Keller,0.5,yes,0.27,0.28381081081081083,,,,,,loss,Clayton Keller 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|joel farabee|0.5|yes,WPG@CGY,kalshi,player_goals,,Joel Farabee,0.5,yes,0.27,0.28381081081081083,,,,,,loss,Joel Farabee 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|total||7.5|yes,WPG@CGY,kalshi,total,,,7.5,yes,0.27,0.28381081081081083,,,0.31975,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|cole perfetti|0.5|yes,WPG@CGY,kalshi,player_goals,,Cole Perfetti,0.5,yes,0.28,0.29411764705882354,,,,,,loss,Cole Perfetti 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|p1_total||2.5|yes,WPG@CGY,kalshi,p1_total,,,2.5,yes,0.28,0.29411764705882354,,,0.30695,,,loss,1P 0-2,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|mika zibanejad|0.5|yes,NYR@DAL,kalshi,player_goals,,Mika Zibanejad,0.5,yes,0.28,0.29411764705882354,,,,,,loss,Mika Zibanejad 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nathan mackinnon|0.5|no,COL@UTA,kalshi,player_points,,Nathan MacKinnon,0.5,no,0.29,0.30441860465116277,,,,,,loss,Nathan MacKinnon 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|kyle connor|0.5|no,WPG@CGY,kalshi,player_points,,Kyle Connor,0.5,no,0.29,0.30441860465116277,,,,,,loss,Kyle Connor 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|artturi lehkonen|0.5|yes,COL@UTA,kalshi,player_goals,,Artturi Lehkonen,0.5,yes,0.29,0.30441860465116277,,,,,,loss,Artturi Lehkonen 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|nick schmaltz|0.5|yes,COL@UTA,kalshi,player_goals,,Nick Schmaltz,0.5,yes,0.29,0.30441860465116277,,,,,,loss,Nick Schmaltz 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|martin necas|0.5|yes,COL@UTA,kalshi,player_goals,,Martin Necas,0.5,yes,0.29,0.30441860465116277,,,,,,loss,Martin Necas 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|pavel dorofeyev|0.5|yes,NYR@DAL,kalshi,player_goals,,Pavel Dorofeyev,0.5,yes,0.29,0.30441860465116277,,,,,,loss,Pavel Dorofeyev 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|joel kiviranta|0.5|yes,NYR@DAL,kalshi,player_points,,Joel Kiviranta,0.5,yes,0.3,0.3147147147147147,,,,,,loss,Joel Kiviranta 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|alexis lafreniere|0.5|yes,NYR@DAL,kalshi,player_goals,,Alexis Lafreniere,0.5,yes,0.3,0.3147147147147147,,,,,,win,Alexis Lafrenière 2 goals,2026-12-31,1.0
+kalshi|COL@UTA|p1_total||2.5|yes,COL@UTA,kalshi,p1_total,,,2.5,yes,0.3,0.3147147147147147,,,0.30535,,,loss,1P 0-0,2026-12-31,0.0
+kalshi|COL@UTA|total||7.5|yes,COL@UTA,kalshi,total,,,7.5,yes,0.3,0.3147147147147147,,,0.30885,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|NYR@DAL|p1_result|NYR|nan|yes,NYR@DAL,kalshi,p1_result,NYR,,,yes,0.31,0.325,,,0.30685,,,win,1P NYR 2-1 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|wyatt johnston|0.5|no,NYR@DAL,kalshi,player_points,,Wyatt Johnston,0.5,no,0.31,0.325,,,,,,loss,Wyatt Johnston 3 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|sam malinski|0.5|yes,COL@UTA,kalshi,player_points,,Sam Malinski,0.5,yes,0.31,0.325,,,,,,loss,Sam Malinski 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|p1_result|CGY|nan|yes,WPG@CGY,kalshi,p1_result,CGY,,,yes,0.31,0.325,,,0.33845,,,win,1P WPG 0-2 CGY,2026-12-31,1.0
+kalshi|COL@UTA|p1_result|UTA|nan|yes,COL@UTA,kalshi,p1_result,UTA,,,yes,0.32,0.3352564102564103,,,0.3726,,,loss,1P COL 0-0 UTA,2026-12-31,0.0
+kalshi|COL@UTA|player_points|barrett hayton|0.5|yes,COL@UTA,kalshi,player_points,,Barrett Hayton,0.5,yes,0.32,0.3352564102564103,,,,,,loss,Barrett Hayton 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|mark scheifele|0.5|no,WPG@CGY,kalshi,player_points,,Mark Scheifele,0.5,no,0.32,0.3352564102564103,,,,,,loss,Mark Scheifele 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|roope hintz|0.5|yes,NYR@DAL,kalshi,player_goals,,Roope Hintz,0.5,yes,0.32,0.3352564102564103,,,,,,win,Roope Hintz 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mark scheifele|0.5|yes,WPG@CGY,kalshi,player_goals,,Mark Scheifele,0.5,yes,0.33,0.3454785478547855,,,,,,win,Mark Scheifele 1 goals,2026-12-31,1.0
+kalshi|COL@UTA|spread|COL|1.5|yes,COL@UTA,kalshi,spread,COL,,1.5,yes,0.33,0.3454785478547855,,,0.27675,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|dylan guenther|0.5|yes,COL@UTA,kalshi,player_goals,,Dylan Guenther,0.5,yes,0.33,0.3454785478547855,,,,,,loss,Dylan Guenther 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|logan cooley|0.5|yes,COL@UTA,kalshi,player_goals,,Logan Cooley,0.5,yes,0.33,0.3454785478547855,,,,,,loss,Logan Cooley 0 goals,2026-12-31,0.0
+kalshi|COL@UTA|p1_result|TIE|nan|yes,COL@UTA,kalshi,p1_result,TIE,,,yes,0.33,0.3454785478547855,,,0.3149,,,win,1P COL 0-0 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|aydar suniev|0.5|yes,WPG@CGY,kalshi,player_points,,Aydar Suniev,0.5,yes,0.33,0.3454785478547855,,,,,,loss,Aydar Suniev 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|p1_result|TIE|nan|yes,WPG@CGY,kalshi,p1_result,TIE,,,yes,0.34,0.35571428571428576,,,0.3143,,,loss,1P WPG 0-2 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|sam steel|0.5|yes,NYR@DAL,kalshi,player_points,,Sam Steel,0.5,yes,0.34,0.35571428571428576,,,,,,loss,Sam Steel 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|lawson crouse|0.5|yes,COL@UTA,kalshi,player_points,,Lawson Crouse,0.5,yes,0.34,0.35571428571428576,,,,,,loss,Lawson Crouse 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|kyle connor|1.5|yes,WPG@CGY,kalshi,player_points,,Kyle Connor,1.5,yes,0.34,0.35571428571428576,,,,,,loss,Kyle Connor 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|david perron|0.5|yes,NYR@DAL,kalshi,player_points,,David Perron,0.5,yes,0.34,0.35571428571428576,,,,,,win,David Perron 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|ryan strome|0.5|yes,WPG@CGY,kalshi,player_points,,Ryan Strome,0.5,yes,0.34,0.35571428571428576,,,,,,loss,Ryan Strome 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|mark scheifele|1.5|yes,WPG@CGY,kalshi,player_points,,Mark Scheifele,1.5,yes,0.34,0.35571428571428576,,,,,,loss,Mark Scheifele 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|spread|DAL|1.5|yes,NYR@DAL,kalshi,spread,DAL,,1.5,yes,0.34,0.35571428571428576,,,0.36855,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|WPG@CGY|spread|WPG|1.5|yes,WPG@CGY,kalshi,spread,WPG,,1.5,yes,0.34,0.35571428571428576,,,0.31455,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|zayne parekh|0.5|yes,WPG@CGY,kalshi,player_points,,Zayne Parekh,0.5,yes,0.34,0.35571428571428576,,,,,,loss,Zayne Parekh 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|p1_result|TIE|nan|yes,NYR@DAL,kalshi,p1_result,TIE,,,yes,0.34,0.35571428571428576,,,0.3228,,,loss,1P NYR 2-1 DAL,2026-12-31,0.0
+kalshi|COL@UTA|team_total|COL|2.5|no,COL@UTA,kalshi,team_total,COL,,2.5,no,0.34,0.35571428571428576,,,0.39154999999999995,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|NYR|3.5|yes,NYR@DAL,kalshi,team_total,NYR,,3.5,yes,0.34,0.35571428571428576,,,0.36895,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|WPG|2.5|no,WPG@CGY,kalshi,team_total,WPG,,2.5,no,0.34,0.35571428571428576,,,0.35229999999999995,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|ryan mcleod|0.5|yes,NYR@DAL,kalshi,player_points,,Ryan McLeod,0.5,yes,0.34,0.35571428571428576,,,,,,loss,Ryan McLeod 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|jaden schwartz|0.5|yes,COL@UTA,kalshi,player_points,,Jaden Schwartz,0.5,yes,0.35,0.3659298245614035,,,,,,loss,Jaden Schwartz 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|neal pionk|0.5|yes,WPG@CGY,kalshi,player_points,,Neal Pionk,0.5,yes,0.35,0.3659298245614035,,,,,,win,Neal Pionk 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|p1_result|DAL|nan|yes,NYR@DAL,kalshi,p1_result,DAL,,,yes,0.36,0.37613718411552344,,,0.37035,,,loss,1P NYR 2-1 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|will cuylle|0.5|yes,NYR@DAL,kalshi,player_points,,Will Cuylle,0.5,yes,0.36,0.37613718411552344,,,,,,loss,Will Cuylle 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|p1_result|WPG|nan|yes,WPG@CGY,kalshi,p1_result,WPG,,,yes,0.36,0.37613718411552344,,,0.34725,,,loss,1P WPG 0-2 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|wyatt johnston|1.5|yes,NYR@DAL,kalshi,player_points,,Wyatt Johnston,1.5,yes,0.36,0.37613718411552344,,,,,,win,Wyatt Johnston 3 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|kailer yamamoto|0.5|yes,COL@UTA,kalshi,player_points,,Kailer Yamamoto,0.5,yes,0.37,0.3863333333333333,,,,,,loss,Kailer Yamamoto 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|DAL|2.5|no,NYR@DAL,kalshi,team_total,DAL,,2.5,no,0.37,0.3863333333333333,,,0.33655,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|CGY|3.5|yes,WPG@CGY,kalshi,team_total,CGY,,3.5,yes,0.37,0.3863333333333333,,,0.43855,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|p1_result|COL|nan|yes,COL@UTA,kalshi,p1_result,COL,,,yes,0.37,0.3863333333333333,,,0.3125,,,loss,1P COL 0-0 UTA,2026-12-31,0.0
+kalshi|COL@UTA|player_points|anders lee|0.5|yes,COL@UTA,kalshi,player_points,,Anders Lee,0.5,yes,0.38,0.3965019011406844,,,,,,loss,Anders Lee 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|cale makar|0.5|no,COL@UTA,kalshi,player_points,,Cale Makar,0.5,no,0.38,0.3965019011406844,,,,,,win,Cale Makar 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|mikael backlund|0.5|yes,WPG@CGY,kalshi,player_points,,Mikael Backlund,0.5,yes,0.38,0.3965019011406844,,,,,,win,Mikael Backlund 3 points,2026-12-31,1.0
+kalshi|COL@UTA|total||5.5|no,COL@UTA,kalshi,total,,,5.5,no,0.38,0.3965019011406844,,,0.37965000000000004,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|yegor sharangovich|0.5|yes,WPG@CGY,kalshi,player_points,,Yegor Sharangovich,0.5,yes,0.39,0.4066796875,,,,,,win,Yegor Sharangovich 2 points,2026-12-31,1.0
+kalshi|COL@UTA|team_total|UTA|2.5|no,COL@UTA,kalshi,team_total,UTA,,2.5,no,0.39,0.4066796875,,,0.32304999999999995,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nathan mackinnon|1.5|yes,COL@UTA,kalshi,player_points,,Nathan MacKinnon,1.5,yes,0.39,0.4066796875,,,,,,loss,Nathan MacKinnon 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|clayton keller|0.5|no,COL@UTA,kalshi,player_points,,Clayton Keller,0.5,no,0.39,0.4066796875,,,,,,win,Clayton Keller 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|morgan barron|0.5|yes,WPG@CGY,kalshi,player_points,,Morgan Barron,0.5,yes,0.39,0.4066796875,,,,,,win,Morgan Barron 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|t j hughes|0.5|yes,COL@UTA,kalshi,player_points,,T.J. Hughes,0.5,yes,0.39,0.4066796875,,,,,,loss,T.J. Hughes 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|martin necas|0.5|no,COL@UTA,kalshi,player_points,,Martin Necas,0.5,no,0.4,0.4168,,,,,,loss,Martin Necas 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|roope hintz|0.5|no,NYR@DAL,kalshi,player_points,,Roope Hintz,0.5,no,0.41,0.42695473251028804,,,,,,loss,Roope Hintz 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|nathan mackinnon|0.5|yes,COL@UTA,kalshi,player_goals,,Nathan MacKinnon,0.5,yes,0.41,0.42695473251028804,,,,,,loss,Nathan MacKinnon 0 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|arttu hyry|0.5|yes,NYR@DAL,kalshi,player_points,,Arttu Hyry,0.5,yes,0.41,0.42695473251028804,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|COL@UTA|player_points|logan cooley|0.5|no,COL@UTA,kalshi,player_points,,Logan Cooley,0.5,no,0.41,0.42695473251028804,,,,,,loss,Logan Cooley 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|devon toews|0.5|yes,COL@UTA,kalshi,player_points,,Devon Toews,0.5,yes,0.41,0.42695473251028804,,,,,,loss,Devon Toews 0 points,2026-12-31,0.0
+kalshi|COL@UTA|team_total|UTA|3.5|yes,COL@UTA,kalshi,team_total,UTA,,3.5,yes,0.41,0.42695473251028804,,,0.46665,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|dawson mercer|0.5|yes,WPG@CGY,kalshi,player_points,,Dawson Mercer,0.5,yes,0.42,0.4370588235294117,,,,,,loss,Dawson Mercer 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|total||5.5|no,WPG@CGY,kalshi,total,,,5.5,no,0.42,0.4370588235294117,,,0.369,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|CGY|2.5|no,WPG@CGY,kalshi,team_total,CGY,,2.5,no,0.43,0.44719827586206895,,,0.35250000000000004,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|p1_total||1.5|no,COL@UTA,kalshi,p1_total,,,1.5,no,0.43,0.44719827586206895,,,0.42735,,,win,1P 0-0,2026-12-31,1.0
+kalshi|COL@UTA|player_points|vincent trocheck|0.5|yes,COL@UTA,kalshi,player_points,,Vincent Trocheck,0.5,yes,0.43,0.44719827586206895,,,,,,win,Vincent Trocheck 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|mika zibanejad|0.5|no,NYR@DAL,kalshi,player_points,,Mika Zibanejad,0.5,no,0.43,0.44719827586206895,,,,,,loss,Mika Zibanejad 2 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|pavel dorofeyev|0.5|yes,NYR@DAL,kalshi,player_points,,Pavel Dorofeyev,0.5,yes,0.43,0.44719827586206895,,,,,,loss,Pavel Dorofeyev 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|DAL|3.5|yes,NYR@DAL,kalshi,team_total,DAL,,3.5,yes,0.43,0.44719827586206895,,,0.4582,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|ml|CGY|nan|yes,WPG@CGY,kalshi,ml,CGY,,,yes,0.44,0.4572687224669604,,,0.5029,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|total||5.5|no,NYR@DAL,kalshi,total,,,5.5,no,0.44,0.4572687224669604,,,0.41135,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|simon nemec|0.5|yes,WPG@CGY,kalshi,player_points,,Simon Nemec,0.5,yes,0.44,0.4572687224669604,,,,,,win,Simon Nemec 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|miro heiskanen|0.5|no,NYR@DAL,kalshi,player_points,,Miro Heiskanen,0.5,no,0.44,0.4572687224669604,,,,,,loss,Miro Heiskanen 2 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|dylan guenther|0.5|no,COL@UTA,kalshi,player_points,,Dylan Guenther,0.5,no,0.44,0.4572687224669604,,,,,,loss,Dylan Guenther 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|NYR|2.5|no,NYR@DAL,kalshi,team_total,NYR,,2.5,no,0.45,0.46734234234234234,,,0.42184999999999995,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|ml|NYR|nan|yes,NYR@DAL,kalshi,ml,NYR,,,yes,0.45,0.46734234234234234,,,0.43635,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|total||6.5|yes,NYR@DAL,kalshi,total,,,6.5,yes,0.45,0.46734234234234234,,,0.47705,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|ml|DAL|nan|no,NYR@DAL,kalshi,ml,DAL,,,no,0.45,0.46734234234234234,,,0.43635,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|gabe perreault|0.5|yes,NYR@DAL,kalshi,player_points,,Gabe Perreault,0.5,yes,0.45,0.46734234234234234,,,,,,win,Gabe Perreault 3 points,2026-12-31,1.0
+kalshi|WPG@CGY|p1_total||1.5|no,WPG@CGY,kalshi,p1_total,,,1.5,no,0.45,0.46734234234234234,,,0.4276,,,loss,1P 0-2,2026-12-31,0.0
+kalshi|WPG@CGY|ml|WPG|nan|no,WPG@CGY,kalshi,ml,WPG,,,no,0.45,0.46734234234234234,,,0.5029,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|thomas harley|0.5|yes,NYR@DAL,kalshi,player_points,,Thomas Harley,0.5,yes,0.45,0.46734234234234234,,,,,,win,Thomas Harley 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|gabriel landeskog|0.5|yes,COL@UTA,kalshi,player_points,,Gabriel Landeskog,0.5,yes,0.45,0.46734234234234234,,,,,,win,Gabriel Landeskog 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nick schmaltz|0.5|no,COL@UTA,kalshi,player_points,,Nick Schmaltz,0.5,no,0.46,0.4774193548387097,,,,,,win,Nick Schmaltz 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|j t miller|0.5|no,NYR@DAL,kalshi,player_points,,J.T. Miller,0.5,no,0.46,0.4774193548387097,,,,,,loss,J.T. Miller 2 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|jamie benn|0.5|no,NYR@DAL,kalshi,player_points,,Jamie Benn,0.5,no,0.46,0.4774193548387097,,,,,,loss,Jamie Benn 2 points,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|WPG|3.5|yes,WPG@CGY,kalshi,team_total,WPG,,3.5,yes,0.46,0.4774193548387097,,,0.4423,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|jonathan huberdeau|0.5|yes,WPG@CGY,kalshi,player_points,,Jonathan Huberdeau,0.5,yes,0.46,0.4774193548387097,,,,,,loss,Jonathan Huberdeau 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|kyle connor|0.5|yes,WPG@CGY,kalshi,player_goals,,Kyle Connor,0.5,yes,0.46,0.4774193548387097,,,,,,loss,Kyle Connor 0 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|morgan frost|0.5|yes,WPG@CGY,kalshi,player_points,,Morgan Frost,0.5,yes,0.46,0.4774193548387097,,,,,,loss,Morgan Frost 0 points,2026-12-31,0.0
+kalshi|COL@UTA|ml|UTA|nan|yes,COL@UTA,kalshi,ml,UTA,,,yes,0.46,0.4774193548387097,,,0.5479,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|ml|COL|nan|no,COL@UTA,kalshi,ml,COL,,,no,0.46,0.4774193548387097,,,0.5479,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|3.5|yes,COL@UTA,kalshi,team_total,COL,,3.5,yes,0.47,0.48745283018867924,,,0.40025,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|NYR@DAL|p1_total||1.5|no,NYR@DAL,kalshi,p1_total,,,1.5,no,0.47,0.48745283018867924,,,0.45155,,,loss,1P 2-1,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|viggo bjorck|0.5|yes,WPG@CGY,kalshi,player_points,,Viggo Bjorck,0.5,yes,0.47,0.48745283018867924,,,,,,loss,Viggo Björck 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|total||6.5|yes,WPG@CGY,kalshi,total,,,6.5,yes,0.47,0.48745283018867924,,,0.5186,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|adam fox|0.5|no,NYR@DAL,kalshi,player_points,,Adam Fox,0.5,no,0.47,0.48745283018867924,,,,,,loss,Adam Fox 1 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nazem kadri|0.5|yes,COL@UTA,kalshi,player_points,,Nazem Kadri,0.5,yes,0.48,0.4975,,,,,,loss,Nazem Kadri 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|wyatt johnston|0.5|yes,NYR@DAL,kalshi,player_goals,,Wyatt Johnston,0.5,yes,0.48,0.4975,,,,,,win,Wyatt Johnston 2 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|josh morrissey|0.5|no,WPG@CGY,kalshi,player_points,,Josh Morrissey,0.5,no,0.48,0.4975,,,,,,win,Josh Morrissey 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|mikhail sergachev|0.5|no,COL@UTA,kalshi,player_points,,Mikhail Sergachev,0.5,no,0.48,0.4975,,,,,,loss,Mikhail Sergachev 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|cole perfetti|0.5|no,WPG@CGY,kalshi,player_points,,Cole Perfetti,0.5,no,0.49,0.5075,,,,,,loss,Cole Perfetti 1 points,2026-12-31,0.0
+kalshi|COL@UTA|total||6.5|no,COL@UTA,kalshi,total,,,6.5,no,0.49,0.5075,,,0.49350000000000005,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|player_points|brock nelson|0.5|yes,COL@UTA,kalshi,player_points,,Brock Nelson,0.5,yes,0.5,0.5175,,,,,,loss,Brock Nelson 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|artturi lehkonen|0.5|no,COL@UTA,kalshi,player_points,,Artturi Lehkonen,0.5,no,0.5,0.5175,,,,,,win,Artturi Lehkonen 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|alexis lafreniere|0.5|no,NYR@DAL,kalshi,player_points,,Alexis Lafreniere,0.5,no,0.5,0.5175,,,,,,loss,Alexis Lafrenière 2 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|justin hryckowian|0.5|no,NYR@DAL,kalshi,player_points,,Justin Hryckowian,0.5,no,0.5,0.5175,,,,,,loss,Justin Hryckowian 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matt coronato|0.5|yes,WPG@CGY,kalshi,player_points,,Matt Coronato,0.5,yes,0.5,0.5175,,,,,,win,Matt Coronato 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|joel farabee|0.5|no,WPG@CGY,kalshi,player_points,,Joel Farabee,0.5,no,0.5,0.5175,,,,,,win,Joel Farabee 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|alexis lafreniere|0.5|yes,NYR@DAL,kalshi,player_points,,Alexis Lafreniere,0.5,yes,0.51,0.5275,,,,,,win,Alexis Lafrenière 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|artturi lehkonen|0.5|yes,COL@UTA,kalshi,player_points,,Artturi Lehkonen,0.5,yes,0.51,0.5275,,,,,,loss,Artturi Lehkonen 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matvei gridin|0.5|no,WPG@CGY,kalshi,player_points,,Matvei Gridin,0.5,no,0.51,0.5275,,,,,,win,Matvei Gridin 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|joel farabee|0.5|yes,WPG@CGY,kalshi,player_points,,Joel Farabee,0.5,yes,0.51,0.5275,,,,,,loss,Joel Farabee 0 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|justin hryckowian|0.5|yes,NYR@DAL,kalshi,player_points,,Justin Hryckowian,0.5,yes,0.51,0.5275,,,,,,win,Justin Hryckowian 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|brock nelson|0.5|no,COL@UTA,kalshi,player_points,,Brock Nelson,0.5,no,0.51,0.5275,,,,,,win,Brock Nelson 0 points,2026-12-31,1.0
+kalshi|COL@UTA|total||6.5|yes,COL@UTA,kalshi,total,,,6.5,yes,0.52,0.5375,,,0.5065,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matt coronato|0.5|no,WPG@CGY,kalshi,player_points,,Matt Coronato,0.5,no,0.52,0.5375,,,,,,loss,Matt Coronato 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matvei gridin|0.5|yes,WPG@CGY,kalshi,player_points,,Matvei Gridin,0.5,yes,0.52,0.5375,,,,,,loss,Matvei Gridin 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|josh morrissey|0.5|yes,WPG@CGY,kalshi,player_points,,Josh Morrissey,0.5,yes,0.53,0.5474468085106383,,,,,,loss,Josh Morrissey 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|cole perfetti|0.5|yes,WPG@CGY,kalshi,player_points,,Cole Perfetti,0.5,yes,0.53,0.5474468085106383,,,,,,win,Cole Perfetti 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|mikhail sergachev|0.5|yes,COL@UTA,kalshi,player_points,,Mikhail Sergachev,0.5,yes,0.53,0.5474468085106383,,,,,,win,Mikhail Sergachev 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|wyatt johnston|0.5|no,NYR@DAL,kalshi,player_goals,,Wyatt Johnston,0.5,no,0.53,0.5474468085106383,,,,,,loss,Wyatt Johnston 2 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nazem kadri|0.5|no,COL@UTA,kalshi,player_points,,Nazem Kadri,0.5,no,0.53,0.5474468085106383,,,,,,win,Nazem Kadri 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|p1_total||1.5|yes,NYR@DAL,kalshi,p1_total,,,1.5,yes,0.54,0.5574054054054054,,,0.54845,,,win,1P 2-1,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|viggo bjorck|0.5|no,WPG@CGY,kalshi,player_points,,Viggo Bjorck,0.5,no,0.54,0.5574054054054054,,,,,,win,Viggo Björck 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|adam fox|0.5|yes,NYR@DAL,kalshi,player_points,,Adam Fox,0.5,yes,0.54,0.5574054054054054,,,,,,win,Adam Fox 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|total||6.5|no,WPG@CGY,kalshi,total,,,6.5,no,0.54,0.5574054054054054,,,0.48140000000000005,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|ml|COL|nan|yes,COL@UTA,kalshi,ml,COL,,,yes,0.55,0.5673480662983426,,,0.4521,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|ml|UTA|nan|no,COL@UTA,kalshi,ml,UTA,,,no,0.55,0.5673480662983426,,,0.45209999999999995,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|morgan frost|0.5|no,WPG@CGY,kalshi,player_points,,Morgan Frost,0.5,no,0.55,0.5673480662983426,,,,,,win,Morgan Frost 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nick schmaltz|0.5|yes,COL@UTA,kalshi,player_points,,Nick Schmaltz,0.5,yes,0.55,0.5673480662983426,,,,,,loss,Nick Schmaltz 0 points,2026-12-31,0.0
+kalshi|COL@UTA|team_total|COL|3.5|no,COL@UTA,kalshi,team_total,COL,,3.5,no,0.55,0.5673480662983426,,,0.59975,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|kyle connor|0.5|no,WPG@CGY,kalshi,player_goals,,Kyle Connor,0.5,no,0.55,0.5673480662983426,,,,,,win,Kyle Connor 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|jonathan huberdeau|0.5|no,WPG@CGY,kalshi,player_points,,Jonathan Huberdeau,0.5,no,0.55,0.5673480662983426,,,,,,win,Jonathan Huberdeau 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|jamie benn|0.5|yes,NYR@DAL,kalshi,player_points,,Jamie Benn,0.5,yes,0.55,0.5673480662983426,,,,,,win,Jamie Benn 2 points,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|WPG|3.5|no,WPG@CGY,kalshi,team_total,WPG,,3.5,no,0.55,0.5673480662983426,,,0.5577,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|total||6.5|no,NYR@DAL,kalshi,total,,,6.5,no,0.56,0.577303370786517,,,0.52295,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|NYR|2.5|yes,NYR@DAL,kalshi,team_total,NYR,,2.5,yes,0.56,0.577303370786517,,,0.57815,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|p1_total||1.5|yes,WPG@CGY,kalshi,p1_total,,,1.5,yes,0.56,0.577303370786517,,,0.5724,,,win,1P 0-2,2026-12-31,1.0
+kalshi|WPG@CGY|ml|WPG|nan|yes,WPG@CGY,kalshi,ml,WPG,,,yes,0.56,0.577303370786517,,,0.4971,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|ml|NYR|nan|no,NYR@DAL,kalshi,ml,NYR,,,no,0.56,0.577303370786517,,,0.56365,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|ml|DAL|nan|yes,NYR@DAL,kalshi,ml,DAL,,,yes,0.56,0.577303370786517,,,0.56365,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|player_points|gabriel landeskog|0.5|no,COL@UTA,kalshi,player_points,,Gabriel Landeskog,0.5,no,0.56,0.577303370786517,,,,,,loss,Gabriel Landeskog 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|thomas harley|0.5|no,NYR@DAL,kalshi,player_points,,Thomas Harley,0.5,no,0.56,0.577303370786517,,,,,,loss,Thomas Harley 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|j t miller|0.5|yes,NYR@DAL,kalshi,player_points,,J.T. Miller,0.5,yes,0.56,0.577303370786517,,,,,,win,J.T. Miller 2 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|miro heiskanen|0.5|yes,NYR@DAL,kalshi,player_points,,Miro Heiskanen,0.5,yes,0.57,0.5871999999999999,,,,,,win,Miro Heiskanen 2 points,2026-12-31,1.0
+kalshi|WPG@CGY|ml|CGY|nan|no,WPG@CGY,kalshi,ml,CGY,,,no,0.57,0.5871999999999999,,,0.4971,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|player_points|dylan guenther|0.5|yes,COL@UTA,kalshi,player_points,,Dylan Guenther,0.5,yes,0.57,0.5871999999999999,,,,,,win,Dylan Guenther 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|total||5.5|yes,NYR@DAL,kalshi,total,,,5.5,yes,0.57,0.5871999999999999,,,0.58865,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|simon nemec|0.5|no,WPG@CGY,kalshi,player_points,,Simon Nemec,0.5,no,0.57,0.5871999999999999,,,,,,loss,Simon Nemec 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|team_total|DAL|3.5|no,NYR@DAL,kalshi,team_total,DAL,,3.5,no,0.58,0.5970930232558139,,,0.5418000000000001,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|CGY|2.5|yes,WPG@CGY,kalshi,team_total,CGY,,2.5,yes,0.58,0.5970930232558139,,,0.6475,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|gabe perreault|0.5|no,NYR@DAL,kalshi,player_points,,Gabe Perreault,0.5,no,0.58,0.5970930232558139,,,,,,loss,Gabe Perreault 3 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|pavel dorofeyev|0.5|no,NYR@DAL,kalshi,player_points,,Pavel Dorofeyev,0.5,no,0.58,0.5970930232558139,,,,,,win,Pavel Dorofeyev 0 points,2026-12-31,1.0
+kalshi|COL@UTA|p1_total||1.5|yes,COL@UTA,kalshi,p1_total,,,1.5,yes,0.58,0.5970930232558139,,,0.57265,,,loss,1P 0-0,2026-12-31,0.0
+kalshi|WPG@CGY|total||5.5|yes,WPG@CGY,kalshi,total,,,5.5,yes,0.59,0.60698224852071,,,0.631,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|mika zibanejad|0.5|yes,NYR@DAL,kalshi,player_points,,Mika Zibanejad,0.5,yes,0.59,0.60698224852071,,,,,,win,Mika Zibanejad 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|vincent trocheck|0.5|no,COL@UTA,kalshi,player_points,,Vincent Trocheck,0.5,no,0.59,0.60698224852071,,,,,,loss,Vincent Trocheck 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|roope hintz|0.5|yes,NYR@DAL,kalshi,player_points,,Roope Hintz,0.5,yes,0.6,0.6168072289156626,,,,,,win,Roope Hintz 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|devon toews|0.5|no,COL@UTA,kalshi,player_points,,Devon Toews,0.5,no,0.6,0.6168072289156626,,,,,,win,Devon Toews 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|logan cooley|0.5|yes,COL@UTA,kalshi,player_points,,Logan Cooley,0.5,yes,0.6,0.6168072289156626,,,,,,win,Logan Cooley 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|dawson mercer|0.5|no,WPG@CGY,kalshi,player_points,,Dawson Mercer,0.5,no,0.6,0.6168072289156626,,,,,,win,Dawson Mercer 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nathan mackinnon|0.5|no,COL@UTA,kalshi,player_goals,,Nathan MacKinnon,0.5,no,0.6,0.6168072289156626,,,,,,win,Nathan MacKinnon 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|team_total|UTA|3.5|no,COL@UTA,kalshi,team_total,UTA,,3.5,no,0.61,0.6266871165644171,,,0.53335,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|arttu hyry|0.5|no,NYR@DAL,kalshi,player_points,,Arttu Hyry,0.5,no,0.61,0.6266871165644171,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|COL@UTA|player_points|clayton keller|0.5|yes,COL@UTA,kalshi,player_points,,Clayton Keller,0.5,yes,0.62,0.6365217391304347,,,,,,loss,Clayton Keller 0 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nathan mackinnon|1.5|no,COL@UTA,kalshi,player_points,,Nathan MacKinnon,1.5,no,0.62,0.6365217391304347,,,,,,win,Nathan MacKinnon 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|martin necas|0.5|yes,COL@UTA,kalshi,player_points,,Martin Necas,0.5,yes,0.62,0.6365217391304347,,,,,,win,Martin Necas 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|yegor sharangovich|0.5|no,WPG@CGY,kalshi,player_points,,Yegor Sharangovich,0.5,no,0.62,0.6365217391304347,,,,,,loss,Yegor Sharangovich 2 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|t j hughes|0.5|no,COL@UTA,kalshi,player_points,,T.J. Hughes,0.5,no,0.62,0.6365217391304347,,,,,,win,T.J. Hughes 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|morgan barron|0.5|no,WPG@CGY,kalshi,player_points,,Morgan Barron,0.5,no,0.62,0.6365217391304347,,,,,,loss,Morgan Barron 1 points,2026-12-31,0.0
+kalshi|COL@UTA|team_total|UTA|2.5|yes,COL@UTA,kalshi,team_total,UTA,,2.5,yes,0.62,0.6365217391304347,,,0.67695,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|total||5.5|yes,COL@UTA,kalshi,total,,,5.5,yes,0.63,0.6463291139240507,,,0.62035,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|COL@UTA|player_points|cale makar|0.5|yes,COL@UTA,kalshi,player_points,,Cale Makar,0.5,yes,0.64,0.6561538461538462,,,,,,loss,Cale Makar 0 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|mikael backlund|0.5|no,WPG@CGY,kalshi,player_points,,Mikael Backlund,0.5,no,0.64,0.6561538461538462,,,,,,loss,Mikael Backlund 3 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|kailer yamamoto|0.5|no,COL@UTA,kalshi,player_points,,Kailer Yamamoto,0.5,no,0.64,0.6561538461538462,,,,,,win,Kailer Yamamoto 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|anders lee|0.5|no,COL@UTA,kalshi,player_points,,Anders Lee,0.5,no,0.64,0.6561538461538462,,,,,,win,Anders Lee 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|CGY|3.5|no,WPG@CGY,kalshi,team_total,CGY,,3.5,no,0.65,0.6659477124183006,,,0.56145,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|p1_result|COL|nan|no,COL@UTA,kalshi,p1_result,COL,,,no,0.65,0.6659477124183006,,,0.6875,,,win,1P COL 0-0 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|wyatt johnston|1.5|no,NYR@DAL,kalshi,player_points,,Wyatt Johnston,1.5,no,0.65,0.6659477124183006,,,,,,loss,Wyatt Johnston 3 points,2026-12-31,0.0
+kalshi|NYR@DAL|p1_result|DAL|nan|no,NYR@DAL,kalshi,p1_result,DAL,,,no,0.65,0.6659477124183006,,,0.62965,,,win,1P NYR 2-1 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|p1_result|WPG|nan|no,WPG@CGY,kalshi,p1_result,WPG,,,no,0.65,0.6659477124183006,,,0.6527499999999999,,,win,1P WPG 0-2 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|will cuylle|0.5|no,NYR@DAL,kalshi,player_points,,Will Cuylle,0.5,no,0.65,0.6659477124183006,,,,,,win,Will Cuylle 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|DAL|2.5|yes,NYR@DAL,kalshi,team_total,DAL,,2.5,yes,0.65,0.6659477124183006,,,0.66345,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|neal pionk|0.5|no,WPG@CGY,kalshi,player_points,,Neal Pionk,0.5,no,0.66,0.6757615894039736,,,,,,loss,Neal Pionk 1 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|zayne parekh|0.5|no,WPG@CGY,kalshi,player_points,,Zayne Parekh,0.5,no,0.67,0.685503355704698,,,,,,win,Zayne Parekh 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|NYR|3.5|no,NYR@DAL,kalshi,team_total,NYR,,3.5,no,0.67,0.685503355704698,,,0.63105,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|ryan strome|0.5|no,WPG@CGY,kalshi,player_points,,Ryan Strome,0.5,no,0.67,0.685503355704698,,,,,,win,Ryan Strome 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|jaden schwartz|0.5|no,COL@UTA,kalshi,player_points,,Jaden Schwartz,0.5,no,0.67,0.685503355704698,,,,,,win,Jaden Schwartz 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|david perron|0.5|no,NYR@DAL,kalshi,player_points,,David Perron,0.5,no,0.67,0.685503355704698,,,,,,loss,David Perron 1 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|sam steel|0.5|no,NYR@DAL,kalshi,player_points,,Sam Steel,0.5,no,0.67,0.685503355704698,,,,,,win,Sam Steel 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|p1_result|TIE|nan|no,NYR@DAL,kalshi,p1_result,TIE,,,no,0.67,0.685503355704698,,,0.6772,,,win,1P NYR 2-1 DAL,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|2.5|yes,COL@UTA,kalshi,team_total,COL,,2.5,yes,0.67,0.685503355704698,,,0.60845,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|WPG|2.5|yes,WPG@CGY,kalshi,team_total,WPG,,2.5,yes,0.67,0.685503355704698,,,0.6477,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|spread|WPG|1.5|no,WPG@CGY,kalshi,spread,WPG,,1.5,no,0.67,0.685503355704698,,,0.68545,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|kyle connor|1.5|no,WPG@CGY,kalshi,player_points,,Kyle Connor,1.5,no,0.67,0.685503355704698,,,,,,win,Kyle Connor 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|spread|DAL|1.5|no,NYR@DAL,kalshi,spread,DAL,,1.5,no,0.67,0.685503355704698,,,0.6314500000000001,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|COL@UTA|player_points|lawson crouse|0.5|no,COL@UTA,kalshi,player_points,,Lawson Crouse,0.5,no,0.67,0.685503355704698,,,,,,win,Lawson Crouse 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|p1_result|TIE|nan|no,WPG@CGY,kalshi,p1_result,TIE,,,no,0.68,0.6952380952380953,,,0.6857,,,win,1P WPG 0-2 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|ryan mcleod|0.5|no,NYR@DAL,kalshi,player_points,,Ryan McLeod,0.5,no,0.68,0.6952380952380953,,,,,,win,Ryan McLeod 0 points,2026-12-31,1.0
+kalshi|COL@UTA|spread|COL|1.5|no,COL@UTA,kalshi,spread,COL,,1.5,no,0.68,0.6952380952380953,,,0.72325,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|logan cooley|0.5|no,COL@UTA,kalshi,player_goals,,Logan Cooley,0.5,no,0.68,0.6952380952380953,,,,,,win,Logan Cooley 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mark scheifele|0.5|no,WPG@CGY,kalshi,player_goals,,Mark Scheifele,0.5,no,0.68,0.6952380952380953,,,,,,loss,Mark Scheifele 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|aydar suniev|0.5|no,WPG@CGY,kalshi,player_points,,Aydar Suniev,0.5,no,0.68,0.6952380952380953,,,,,,win,Aydar Suniev 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|dylan guenther|0.5|no,COL@UTA,kalshi,player_goals,,Dylan Guenther,0.5,no,0.68,0.6952380952380953,,,,,,win,Dylan Guenther 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|mark scheifele|1.5|no,WPG@CGY,kalshi,player_points,,Mark Scheifele,1.5,no,0.68,0.6952380952380953,,,,,,win,Mark Scheifele 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|barrett hayton|0.5|no,COL@UTA,kalshi,player_points,,Barrett Hayton,0.5,no,0.69,0.705,,,,,,win,Barrett Hayton 0 points,2026-12-31,1.0
+kalshi|COL@UTA|p1_result|TIE|nan|no,COL@UTA,kalshi,p1_result,TIE,,,no,0.69,0.705,,,0.6851,,,loss,1P COL 0-0 UTA,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|mark scheifele|0.5|yes,WPG@CGY,kalshi,player_points,,Mark Scheifele,0.5,yes,0.69,0.705,,,,,,win,Mark Scheifele 1 points,2026-12-31,1.0
+kalshi|COL@UTA|p1_result|UTA|nan|no,COL@UTA,kalshi,p1_result,UTA,,,no,0.69,0.705,,,0.6274,,,win,1P COL 0-0 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|roope hintz|0.5|no,NYR@DAL,kalshi,player_goals,,Roope Hintz,0.5,no,0.69,0.705,,,,,,loss,Roope Hintz 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|p1_result|CGY|nan|no,WPG@CGY,kalshi,p1_result,CGY,,,no,0.7,0.7147183098591549,,,0.6615500000000001,,,loss,1P WPG 0-2 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|wyatt johnston|0.5|yes,NYR@DAL,kalshi,player_points,,Wyatt Johnston,0.5,yes,0.7,0.7147183098591549,,,,,,win,Wyatt Johnston 3 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|alexis lafreniere|0.5|no,NYR@DAL,kalshi,player_goals,,Alexis Lafreniere,0.5,no,0.71,0.7244285714285714,,,,,,loss,Alexis Lafrenière 2 goals,2026-12-31,0.0
+kalshi|COL@UTA|total||7.5|no,COL@UTA,kalshi,total,,,7.5,no,0.71,0.7244285714285714,,,0.6911499999999999,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|p1_result|NYR|nan|no,NYR@DAL,kalshi,p1_result,NYR,,,no,0.71,0.7244285714285714,,,0.6931499999999999,,,loss,1P NYR 2-1 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|joel kiviranta|0.5|no,NYR@DAL,kalshi,player_points,,Joel Kiviranta,0.5,no,0.72,0.7341304347826086,,,,,,win,Joel Kiviranta 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|kyle connor|0.5|yes,WPG@CGY,kalshi,player_points,,Kyle Connor,0.5,yes,0.72,0.7341304347826086,,,,,,win,Kyle Connor 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|martin necas|0.5|no,COL@UTA,kalshi,player_goals,,Martin Necas,0.5,no,0.72,0.7341304347826086,,,,,,win,Martin Necas 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nathan mackinnon|0.5|yes,COL@UTA,kalshi,player_points,,Nathan MacKinnon,0.5,yes,0.72,0.7341304347826086,,,,,,win,Nathan MacKinnon 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|sam malinski|0.5|no,COL@UTA,kalshi,player_points,,Sam Malinski,0.5,no,0.72,0.7341304347826086,,,,,,win,Sam Malinski 0 points,2026-12-31,1.0
+kalshi|COL@UTA|p1_total||2.5|no,COL@UTA,kalshi,p1_total,,,2.5,no,0.72,0.7341304347826086,,,0.69465,,,win,1P 0-0,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nick schmaltz|0.5|no,COL@UTA,kalshi,player_goals,,Nick Schmaltz,0.5,no,0.72,0.7341304347826086,,,,,,win,Nick Schmaltz 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|pavel dorofeyev|0.5|no,NYR@DAL,kalshi,player_goals,,Pavel Dorofeyev,0.5,no,0.72,0.7341304347826086,,,,,,win,Pavel Dorofeyev 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|artturi lehkonen|0.5|no,COL@UTA,kalshi,player_goals,,Artturi Lehkonen,0.5,no,0.72,0.7341304347826086,,,,,,win,Artturi Lehkonen 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|mika zibanejad|0.5|no,NYR@DAL,kalshi,player_goals,,Mika Zibanejad,0.5,no,0.73,0.7438235294117647,,,,,,win,Mika Zibanejad 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|cole perfetti|0.5|no,WPG@CGY,kalshi,player_goals,,Cole Perfetti,0.5,no,0.73,0.7438235294117647,,,,,,win,Cole Perfetti 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|joel farabee|0.5|no,WPG@CGY,kalshi,player_goals,,Joel Farabee,0.5,no,0.74,0.7534814814814814,,,,,,win,Joel Farabee 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|total||7.5|no,WPG@CGY,kalshi,total,,,7.5,no,0.74,0.7534814814814814,,,0.68025,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|WPG@CGY|p1_total||2.5|no,WPG@CGY,kalshi,p1_total,,,2.5,no,0.74,0.7534814814814814,,,0.6930499999999999,,,win,1P 0-2,2026-12-31,1.0
+kalshi|COL@UTA|player_points|john marino|0.5|no,COL@UTA,kalshi,player_points,,John Marino,0.5,no,0.74,0.7534814814814814,,,,,,win,John Marino 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|clayton keller|0.5|no,COL@UTA,kalshi,player_goals,,Clayton Keller,0.5,no,0.74,0.7534814814814814,,,,,,win,Clayton Keller 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|spread|CGY|1.5|no,WPG@CGY,kalshi,spread,CGY,,1.5,no,0.75,0.7631578947368421,,,0.68835,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|COL@UTA|spread|UTA|1.5|no,COL@UTA,kalshi,spread,UTA,,1.5,no,0.75,0.7631578947368421,,,0.6434,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|WPG|4.5|no,WPG@CGY,kalshi,team_total,WPG,,4.5,no,0.75,0.7631578947368421,,,0.7481,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|4.5|no,COL@UTA,kalshi,team_total,COL,,4.5,no,0.75,0.7631578947368421,,,0.78505,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|jamie benn|0.5|no,NYR@DAL,kalshi,player_goals,,Jamie Benn,0.5,no,0.75,0.7631578947368421,,,,,,win,Jamie Benn 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|clayton keller|1.5|no,COL@UTA,kalshi,player_points,,Clayton Keller,1.5,no,0.76,0.7728244274809161,,,,,,win,Clayton Keller 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|spread|NYR|1.5|no,NYR@DAL,kalshi,spread,NYR,,1.5,no,0.76,0.7728244274809161,,,0.74055,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|gabriel landeskog|0.5|no,COL@UTA,kalshi,player_goals,,Gabriel Landeskog,0.5,no,0.76,0.7728244274809161,,,,,,loss,Gabriel Landeskog 1 goals,2026-12-31,0.0
+kalshi|NYR@DAL|p1_total||2.5|no,NYR@DAL,kalshi,p1_total,,,2.5,no,0.76,0.7728244274809161,,,0.71925,,,loss,1P 2-1,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|brock nelson|0.5|no,COL@UTA,kalshi,player_goals,,Brock Nelson,0.5,no,0.76,0.7728244274809161,,,,,,win,Brock Nelson 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|roope hintz|1.5|no,NYR@DAL,kalshi,player_points,,Roope Hintz,1.5,no,0.76,0.7728244274809161,,,,,,win,Roope Hintz 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|matvei gridin|0.5|no,WPG@CGY,kalshi,player_goals,,Matvei Gridin,0.5,no,0.76,0.7728244274809161,,,,,,win,Matvei Gridin 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|matt coronato|0.5|no,WPG@CGY,kalshi,player_goals,,Matt Coronato,0.5,no,0.76,0.7728244274809161,,,,,,win,Matt Coronato 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|total||7.5|no,NYR@DAL,kalshi,total,,,7.5,no,0.76,0.7728244274809161,,,0.72085,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|player_points|cale makar|1.5|no,COL@UTA,kalshi,player_points,,Cale Makar,1.5,no,0.76,0.7728244274809161,,,,,,win,Cale Makar 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|j t miller|0.5|no,NYR@DAL,kalshi,player_goals,,J.T. Miller,0.5,no,0.77,0.7824031007751938,,,,,,win,J.T. Miller 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|mackenzie weegar|0.5|no,COL@UTA,kalshi,player_points,,MacKenzie Weegar,0.5,no,0.77,0.7824031007751938,,,,,,loss,MacKenzie Weegar 2 points,2026-12-31,0.0
+kalshi|COL@UTA|player_points|martin necas|1.5|no,COL@UTA,kalshi,player_points,,Martin Necas,1.5,no,0.77,0.7824031007751938,,,,,,win,Martin Necas 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|DAL|4.5|no,NYR@DAL,kalshi,team_total,DAL,,4.5,no,0.77,0.7824031007751938,,,0.73595,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|NYR|1.5|yes,NYR@DAL,kalshi,team_total,NYR,,1.5,yes,0.78,0.7920312500000001,,,0.7837,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|gabe perreault|0.5|no,NYR@DAL,kalshi,player_goals,,Gabe Perreault,0.5,no,0.78,0.7920312500000001,,,,,,loss,Gabe Perreault 1 goals,2026-12-31,0.0
+kalshi|NYR@DAL|spread|DAL|2.5|no,NYR@DAL,kalshi,spread,DAL,,2.5,no,0.78,0.7920312500000001,,,0.7585500000000001,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nazem kadri|0.5|no,COL@UTA,kalshi,player_goals,,Nazem Kadri,0.5,no,0.78,0.7920312500000001,,,,,,win,Nazem Kadri 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|spread|WPG|2.5|no,WPG@CGY,kalshi,spread,WPG,,2.5,no,0.78,0.7920312500000001,,,0.80125,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|player_points|logan cooley|1.5|no,COL@UTA,kalshi,player_points,,Logan Cooley,1.5,no,0.78,0.7920312500000001,,,,,,win,Logan Cooley 1 points,2026-12-31,1.0
+kalshi|COL@UTA|spread|COL|2.5|no,COL@UTA,kalshi,spread,COL,,2.5,no,0.79,0.8016666666666667,,,0.83505,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|justin hryckowian|0.5|no,NYR@DAL,kalshi,player_goals,,Justin Hryckowian,0.5,no,0.79,0.8016666666666667,,,,,,win,Justin Hryckowian 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|team_total|UTA|4.5|no,COL@UTA,kalshi,team_total,UTA,,4.5,no,0.79,0.8016666666666667,,,0.7301,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|cale makar|0.5|no,COL@UTA,kalshi,player_goals,,Cale Makar,0.5,no,0.79,0.8016666666666667,,,,,,win,Cale Makar 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|total||4.5|yes,NYR@DAL,kalshi,total,,,4.5,yes,0.79,0.8016666666666667,,,0.79605,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|will cuylle|0.5|no,NYR@DAL,kalshi,player_goals,,Will Cuylle,0.5,no,0.8,0.8112,,,,,,win,Will Cuylle 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|morgan barron|0.5|no,WPG@CGY,kalshi,player_goals,,Morgan Barron,0.5,no,0.8,0.8112,,,,,,loss,Morgan Barron 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|yegor sharangovich|0.5|no,WPG@CGY,kalshi,player_goals,,Yegor Sharangovich,0.5,no,0.8,0.8112,,,,,,loss,Yegor Sharangovich 2 goals,2026-12-31,0.0
+kalshi|COL@UTA|total||8.5|no,COL@UTA,kalshi,total,,,8.5,no,0.8,0.8112,,,0.7757000000000001,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|morgan frost|0.5|no,WPG@CGY,kalshi,player_goals,,Morgan Frost,0.5,no,0.8,0.8112,,,,,,win,Morgan Frost 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|CGY|1.5|yes,WPG@CGY,kalshi,team_total,CGY,,1.5,yes,0.8,0.8112,,,0.8332,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|mika zibanejad|1.5|no,NYR@DAL,kalshi,player_points,,Mika Zibanejad,1.5,no,0.81,0.8208130081300814,,,,,,loss,Mika Zibanejad 2 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|miro heiskanen|1.5|no,NYR@DAL,kalshi,player_points,,Miro Heiskanen,1.5,no,0.81,0.8208130081300814,,,,,,loss,Miro Heiskanen 2 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|dawson mercer|0.5|no,WPG@CGY,kalshi,player_goals,,Dawson Mercer,0.5,no,0.81,0.8208130081300814,,,,,,win,Dawson Mercer 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|dylan guenther|1.5|no,COL@UTA,kalshi,player_points,,Dylan Guenther,1.5,no,0.81,0.8208130081300814,,,,,,win,Dylan Guenther 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|total||4.5|yes,WPG@CGY,kalshi,total,,,4.5,yes,0.81,0.8208130081300814,,,0.8254,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|viggo bjorck|0.5|no,WPG@CGY,kalshi,player_goals,,Viggo Bjorck,0.5,no,0.81,0.8208130081300814,,,,,,win,Viggo Björck 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|anders lee|0.5|no,COL@UTA,kalshi,player_goals,,Anders Lee,0.5,no,0.82,0.8304132231404958,,,,,,win,Anders Lee 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|arttu hyry|0.5|no,NYR@DAL,kalshi,player_goals,,Arttu Hyry,0.5,no,0.82,0.8304132231404958,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|WPG@CGY|player_goals|jonathan huberdeau|0.5|no,WPG@CGY,kalshi,player_goals,,Jonathan Huberdeau,0.5,no,0.82,0.8304132231404958,,,,,,win,Jonathan Huberdeau 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|vincent trocheck|0.5|no,COL@UTA,kalshi,player_goals,,Vincent Trocheck,0.5,no,0.82,0.8304132231404958,,,,,,loss,Vincent Trocheck 1 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|nick schmaltz|1.5|no,COL@UTA,kalshi,player_points,,Nick Schmaltz,1.5,no,0.82,0.8304132231404958,,,,,,win,Nick Schmaltz 0 points,2026-12-31,1.0
+kalshi|COL@UTA|team_total|UTA|1.5|yes,COL@UTA,kalshi,team_total,UTA,,1.5,yes,0.83,0.8399166666666666,,,0.8509,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|total||4.5|yes,COL@UTA,kalshi,total,,,4.5,yes,0.83,0.8399166666666666,,,0.8145,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|j t miller|1.5|no,NYR@DAL,kalshi,player_points,,J.T. Miller,1.5,no,0.83,0.8399166666666666,,,,,,loss,J.T. Miller 2 points,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|CGY|4.5|no,WPG@CGY,kalshi,team_total,CGY,,4.5,no,0.83,0.8399166666666666,,,0.74775,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|vladimir tarasenko|0.5|no,NYR@DAL,kalshi,player_goals,,Vladimir Tarasenko,0.5,no,0.83,0.8399166666666666,,,,,,win,Vladimir Tarasenko 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|total||8.5|no,WPG@CGY,kalshi,total,,,8.5,no,0.83,0.8399166666666666,,,0.76605,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|josh morrissey|1.5|no,WPG@CGY,kalshi,player_points,,Josh Morrissey,1.5,no,0.83,0.8399166666666666,,,,,,win,Josh Morrissey 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|jamie benn|1.5|no,NYR@DAL,kalshi,player_points,,Jamie Benn,1.5,no,0.83,0.8399166666666666,,,,,,loss,Jamie Benn 2 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|alex iafallo|0.5|no,WPG@CGY,kalshi,player_goals,,Alex Iafallo,0.5,no,0.83,0.8399166666666666,,,,,,win,Alex Iafallo 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|spread|UTA|2.5|no,COL@UTA,kalshi,spread,UTA,,2.5,no,0.84,0.8494117647058823,,,0.771,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|player_points|artturi lehkonen|1.5|no,COL@UTA,kalshi,player_points,,Artturi Lehkonen,1.5,no,0.84,0.8494117647058823,,,,,,win,Artturi Lehkonen 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|total||8.5|no,NYR@DAL,kalshi,total,,,8.5,no,0.84,0.8494117647058823,,,0.7989999999999999,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|COL@UTA|player_points|brett kulak|0.5|no,COL@UTA,kalshi,player_points,,Brett Kulak,0.5,no,0.84,0.8494117647058823,,,,,,win,Brett Kulak 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|cole perfetti|1.5|no,WPG@CGY,kalshi,player_points,,Cole Perfetti,1.5,no,0.84,0.8494117647058823,,,,,,win,Cole Perfetti 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|t j hughes|0.5|no,COL@UTA,kalshi,player_goals,,T.J. Hughes,0.5,no,0.84,0.8494117647058823,,,,,,win,T.J. Hughes 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mikael backlund|0.5|no,WPG@CGY,kalshi,player_goals,,Mikael Backlund,0.5,no,0.84,0.8494117647058823,,,,,,loss,Mikael Backlund 2 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|lawson crouse|0.5|no,COL@UTA,kalshi,player_goals,,Lawson Crouse,0.5,no,0.84,0.8494117647058823,,,,,,win,Lawson Crouse 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|p1_total||0.5|yes,NYR@DAL,kalshi,p1_total,,,0.5,yes,0.84,0.8494117647058823,,,0.842,,,win,1P 2-1,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|DAL|1.5|yes,NYR@DAL,kalshi,team_total,DAL,,1.5,yes,0.84,0.8494117647058823,,,0.84435,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|p1_total||0.5|yes,WPG@CGY,kalshi,p1_total,,,0.5,yes,0.85,0.8589743589743589,,,0.8513,,,win,1P 0-2,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|david perron|0.5|no,NYR@DAL,kalshi,player_goals,,David Perron,0.5,no,0.85,0.8589743589743589,,,,,,win,David Perron 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|joel farabee|1.5|no,WPG@CGY,kalshi,player_points,,Joel Farabee,1.5,no,0.85,0.8589743589743589,,,,,,win,Joel Farabee 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|WPG|1.5|yes,WPG@CGY,kalshi,team_total,WPG,,1.5,yes,0.85,0.8589743589743589,,,0.83295,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|jaden schwartz|0.5|no,COL@UTA,kalshi,player_goals,,Jaden Schwartz,0.5,no,0.85,0.8589743589743589,,,,,,win,Jaden Schwartz 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|adam fox|1.5|no,NYR@DAL,kalshi,player_points,,Adam Fox,1.5,no,0.85,0.8589743589743589,,,,,,win,Adam Fox 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|alexis lafreniere|1.5|no,NYR@DAL,kalshi,player_points,,Alexis Lafreniere,1.5,no,0.85,0.8589743589743589,,,,,,loss,Alexis Lafrenière 2 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matvei gridin|1.5|no,WPG@CGY,kalshi,player_points,,Matvei Gridin,1.5,no,0.85,0.8589743589743589,,,,,,win,Matvei Gridin 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|aydar suniev|0.5|no,WPG@CGY,kalshi,player_goals,,Aydar Suniev,0.5,no,0.85,0.8589743589743589,,,,,,win,Aydar Suniev 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|mikhail sergachev|1.5|no,COL@UTA,kalshi,player_points,,Mikhail Sergachev,1.5,no,0.85,0.8589743589743589,,,,,,win,Mikhail Sergachev 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|NYR|4.5|no,NYR@DAL,kalshi,team_total,NYR,,4.5,no,0.85,0.8589743589743589,,,0.8057,,,loss,NYR 5-4 DAL,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|tye kartye|0.5|no,NYR@DAL,kalshi,player_goals,,Tye Kartye,0.5,no,0.86,0.868448275862069,,,,,,loss,Tye Kartye 2 goals,2026-12-31,0.0
+kalshi|COL@UTA|p1_total||0.5|yes,COL@UTA,kalshi,p1_total,,,0.5,yes,0.86,0.868448275862069,,,0.85485,,,loss,1P 0-0,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|justin hryckowian|1.5|no,NYR@DAL,kalshi,player_points,,Justin Hryckowian,1.5,no,0.86,0.868448275862069,,,,,,win,Justin Hryckowian 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|kailer yamamoto|0.5|no,COL@UTA,kalshi,player_goals,,Kailer Yamamoto,0.5,no,0.86,0.868448275862069,,,,,,win,Kailer Yamamoto 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|spread|NYR|2.5|no,NYR@DAL,kalshi,spread,NYR,,2.5,no,0.86,0.868448275862069,,,0.84555,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|spread|CGY|2.5|no,WPG@CGY,kalshi,spread,CGY,,2.5,no,0.86,0.868448275862069,,,0.80025,,,loss,WPG 2-5 CGY,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|matt coronato|1.5|no,WPG@CGY,kalshi,player_points,,Matt Coronato,1.5,no,0.86,0.868448275862069,,,,,,win,Matt Coronato 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|brock nelson|1.5|no,COL@UTA,kalshi,player_points,,Brock Nelson,1.5,no,0.86,0.868448275862069,,,,,,win,Brock Nelson 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nazem kadri|1.5|no,COL@UTA,kalshi,player_points,,Nazem Kadri,1.5,no,0.87,0.8779824561403509,,,,,,win,Nazem Kadri 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|barrett hayton|0.5|no,COL@UTA,kalshi,player_goals,,Barrett Hayton,0.5,no,0.87,0.8779824561403509,,,,,,win,Barrett Hayton 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|adam lowry|0.5|no,WPG@CGY,kalshi,player_goals,,Adam Lowry,0.5,no,0.87,0.8779824561403509,,,,,,win,Adam Lowry 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|ryan strome|0.5|no,WPG@CGY,kalshi,player_goals,,Ryan Strome,0.5,no,0.87,0.8779824561403509,,,,,,win,Ryan Strome 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|morgan frost|1.5|no,WPG@CGY,kalshi,player_points,,Morgan Frost,1.5,no,0.87,0.8779824561403509,,,,,,win,Morgan Frost 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|total||3.5|yes,NYR@DAL,kalshi,total,,,3.5,yes,0.87,0.8779824561403509,,,0.87715,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|1.5|yes,COL@UTA,kalshi,team_total,COL,,1.5,yes,0.87,0.8779824561403509,,,0.8105,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|sam steel|0.5|no,NYR@DAL,kalshi,player_goals,,Sam Steel,0.5,no,0.87,0.8779824561403509,,,,,,win,Sam Steel 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|kyle connor|2.5|no,WPG@CGY,kalshi,player_points,,Kyle Connor,2.5,no,0.88,0.8874336283185841,,,,,,win,Kyle Connor 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|parker kelly|0.5|no,COL@UTA,kalshi,player_goals,,Parker Kelly,0.5,no,0.88,0.8874336283185841,,,,,,win,Parker Kelly 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|josh morrissey|0.5|no,WPG@CGY,kalshi,player_goals,,Josh Morrissey,0.5,no,0.88,0.8874336283185841,,,,,,win,Josh Morrissey 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|simon nemec|0.5|no,WPG@CGY,kalshi,player_goals,,Simon Nemec,0.5,no,0.88,0.8874336283185841,,,,,,win,Simon Nemec 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|miro heiskanen|0.5|no,NYR@DAL,kalshi,player_goals,,Miro Heiskanen,0.5,no,0.88,0.8874336283185841,,,,,,win,Miro Heiskanen 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|wyatt johnston|2.5|no,NYR@DAL,kalshi,player_points,,Wyatt Johnston,2.5,no,0.88,0.8874336283185841,,,,,,loss,Wyatt Johnston 3 points,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|devon toews|0.5|no,COL@UTA,kalshi,player_goals,,Devon Toews,0.5,no,0.88,0.8874336283185841,,,,,,win,Devon Toews 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|gabriel landeskog|1.5|no,COL@UTA,kalshi,player_points,,Gabriel Landeskog,1.5,no,0.88,0.8874336283185841,,,,,,win,Gabriel Landeskog 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|joel kiviranta|0.5|no,NYR@DAL,kalshi,player_goals,,Joel Kiviranta,0.5,no,0.88,0.8874336283185841,,,,,,win,Joel Kiviranta 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|total||3.5|yes,WPG@CGY,kalshi,total,,,3.5,yes,0.88,0.8874336283185841,,,0.89135,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nathan mackinnon|2.5|no,COL@UTA,kalshi,player_points,,Nathan MacKinnon,2.5,no,0.88,0.8874336283185841,,,,,,win,Nathan MacKinnon 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|adam klapka|0.5|no,WPG@CGY,kalshi,player_goals,,Adam Klapka,0.5,no,0.89,0.896875,,,,,,win,Adam Klapka 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|mark scheifele|2.5|no,WPG@CGY,kalshi,player_points,,Mark Scheifele,2.5,no,0.89,0.896875,,,,,,win,Mark Scheifele 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|mikhail sergachev|0.5|no,COL@UTA,kalshi,player_goals,,Mikhail Sergachev,0.5,no,0.89,0.896875,,,,,,win,Mikhail Sergachev 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|thomas harley|0.5|no,NYR@DAL,kalshi,player_goals,,Thomas Harley,0.5,no,0.89,0.896875,,,,,,loss,Thomas Harley 1 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_points|vincent trocheck|1.5|no,COL@UTA,kalshi,player_points,,Vincent Trocheck,1.5,no,0.89,0.896875,,,,,,win,Vincent Trocheck 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|jonathan huberdeau|1.5|no,WPG@CGY,kalshi,player_points,,Jonathan Huberdeau,1.5,no,0.89,0.896875,,,,,,win,Jonathan Huberdeau 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|jonathan castagna|0.5|no,WPG@CGY,kalshi,player_goals,,Jonathan Castagna,0.5,no,0.89,0.896875,,,,,,win,Jonathan Castagna 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|martin pospisil|0.5|no,WPG@CGY,kalshi,player_goals,,Martin Pospisil,0.5,no,0.89,0.896875,,,,,,loss,Martin Pospisil 1 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|viggo bjorck|1.5|no,WPG@CGY,kalshi,player_points,,Viggo Bjorck,1.5,no,0.89,0.896875,,,,,,win,Viggo Björck 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|thomas harley|1.5|no,NYR@DAL,kalshi,player_points,,Thomas Harley,1.5,no,0.89,0.896875,,,,,,win,Thomas Harley 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nicolas roy|0.5|no,COL@UTA,kalshi,player_goals,,Nicolas Roy,0.5,no,0.89,0.896875,,,,,,win,Nicolas Roy 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|gabe perreault|1.5|no,NYR@DAL,kalshi,player_points,,Gabe Perreault,1.5,no,0.89,0.896875,,,,,,loss,Gabe Perreault 3 points,2026-12-31,0.0
+kalshi|WPG@CGY|player_points|simon nemec|1.5|no,WPG@CGY,kalshi,player_points,,Simon Nemec,1.5,no,0.9,0.9063063063063064,,,,,,win,Simon Nemec 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|isak rosen|0.5|no,WPG@CGY,kalshi,player_goals,,Isak Rosen,0.5,no,0.9,0.9063063063063064,,,,,,void,Isak Rosen did not dress,2026-12-31,
+kalshi|WPG@CGY|player_goals|vladislav namestnikov|0.5|no,WPG@CGY,kalshi,player_goals,,Vladislav Namestnikov,0.5,no,0.9,0.9063063063063064,,,,,,win,Vladislav Namestnikov 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|total||3.5|yes,COL@UTA,kalshi,total,,,3.5,yes,0.9,0.9063063063063064,,,0.8922,,,loss,COL 1-2 UTA,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|wyatt johnston|1.5|no,NYR@DAL,kalshi,player_goals,,Wyatt Johnston,1.5,no,0.9,0.9063063063063064,,,,,,loss,Wyatt Johnston 2 goals,2026-12-31,0.0
+kalshi|WPG@CGY|team_total|WPG|5.5|no,WPG@CGY,kalshi,team_total,WPG,,5.5,no,0.9,0.9063063063063064,,,0.8837,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|team_total|COL|5.5|no,COL@UTA,kalshi,team_total,COL,,5.5,no,0.9,0.9063063063063064,,,0.90165,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|zayne parekh|0.5|no,WPG@CGY,kalshi,player_goals,,Zayne Parekh,0.5,no,0.9,0.9063063063063064,,,,,,win,Zayne Parekh 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|kyle connor|1.5|no,WPG@CGY,kalshi,player_goals,,Kyle Connor,1.5,no,0.9,0.9063063063063064,,,,,,win,Kyle Connor 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|ryan mcleod|0.5|no,NYR@DAL,kalshi,player_goals,,Ryan McLeod,0.5,no,0.91,0.9157798165137615,,,,,,win,Ryan McLeod 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|adam fox|0.5|no,NYR@DAL,kalshi,player_goals,,Adam Fox,0.5,no,0.91,0.9157798165137615,,,,,,win,Adam Fox 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nathan mackinnon|1.5|no,COL@UTA,kalshi,player_goals,,Nathan MacKinnon,1.5,no,0.91,0.9157798165137615,,,,,,win,Nathan MacKinnon 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|jack mcbain|0.5|no,COL@UTA,kalshi,player_goals,,Jack McBain,0.5,no,0.91,0.9157798165137615,,,,,,win,Jack McBain 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|dawson mercer|1.5|no,WPG@CGY,kalshi,player_points,,Dawson Mercer,1.5,no,0.91,0.9157798165137615,,,,,,win,Dawson Mercer 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|DAL|5.5|no,NYR@DAL,kalshi,team_total,DAL,,5.5,no,0.91,0.9157798165137615,,,0.8731,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|colin blackwell|0.5|no,NYR@DAL,kalshi,player_goals,,Colin Blackwell,0.5,no,0.91,0.9157798165137615,,,,,,win,Colin Blackwell 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|total||9.5|no,COL@UTA,kalshi,total,,,9.5,no,0.91,0.9157798165137615,,,0.8922,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|player_points|devon toews|1.5|no,COL@UTA,kalshi,player_points,,Devon Toews,1.5,no,0.91,0.9157798165137615,,,,,,win,Devon Toews 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|neal pionk|0.5|no,WPG@CGY,kalshi,player_goals,,Neal Pionk,0.5,no,0.92,0.9251851851851852,,,,,,win,Neal Pionk 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|mikael backlund|1.5|no,WPG@CGY,kalshi,player_points,,Mikael Backlund,1.5,no,0.92,0.9251851851851852,,,,,,loss,Mikael Backlund 3 points,2026-12-31,0.0
+kalshi|COL@UTA|team_total|UTA|5.5|no,COL@UTA,kalshi,team_total,UTA,,5.5,no,0.92,0.9251851851851852,,,0.87025,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|matthew seminoff|0.5|no,NYR@DAL,kalshi,player_goals,,Matthew Seminoff,0.5,no,0.92,0.9251851851851852,,,,,,win,Matthew Seminoff 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|yegor sharangovich|1.5|no,WPG@CGY,kalshi,player_points,,Yegor Sharangovich,1.5,no,0.92,0.9251851851851852,,,,,,loss,Yegor Sharangovich 2 points,2026-12-31,0.0
+kalshi|NYR@DAL|player_points|pavel dorofeyev|1.5|no,NYR@DAL,kalshi,player_points,,Pavel Dorofeyev,1.5,no,0.92,0.9251851851851852,,,,,,win,Pavel Dorofeyev 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|arttu hyry|1.5|no,NYR@DAL,kalshi,player_points,,Arttu Hyry,1.5,no,0.92,0.9251851851851852,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|COL@UTA|player_points|t j hughes|1.5|no,COL@UTA,kalshi,player_points,,T.J. Hughes,1.5,no,0.92,0.9251851851851852,,,,,,win,T.J. Hughes 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|kailer yamamoto|1.5|no,COL@UTA,kalshi,player_points,,Kailer Yamamoto,1.5,no,0.93,0.9345794392523366,,,,,,win,Kailer Yamamoto 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|roope hintz|2.5|no,NYR@DAL,kalshi,player_points,,Roope Hintz,2.5,no,0.93,0.9345794392523366,,,,,,win,Roope Hintz 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|zachary l heureux|0.5|no,COL@UTA,kalshi,player_goals,,Zachary L'Heureux,0.5,no,0.93,0.9345794392523366,,,,,,win,Zachary L'Heureux 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|logan o connor|0.5|no,COL@UTA,kalshi,player_goals,,Logan O'Connor,0.5,no,0.93,0.9345794392523366,,,,,,win,Logan O'Connor 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|sam malinski|0.5|no,COL@UTA,kalshi,player_goals,,Sam Malinski,0.5,no,0.93,0.9345794392523366,,,,,,win,Sam Malinski 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|ryan strome|1.5|no,WPG@CGY,kalshi,player_points,,Ryan Strome,1.5,no,0.93,0.9345794392523366,,,,,,win,Ryan Strome 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|morgan barron|1.5|no,WPG@CGY,kalshi,player_points,,Morgan Barron,1.5,no,0.93,0.9345794392523366,,,,,,win,Morgan Barron 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|total||9.5|no,WPG@CGY,kalshi,total,,,9.5,no,0.93,0.9345794392523366,,,0.88705,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|player_points|anders lee|1.5|no,COL@UTA,kalshi,player_points,,Anders Lee,1.5,no,0.93,0.9345794392523366,,,,,,win,Anders Lee 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|jaroslav chmelar|0.5|no,NYR@DAL,kalshi,player_goals,,Jaroslav Chmelar,0.5,no,0.94,0.9439622641509433,,,,,,win,Jaroslav Chmelar 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|total||9.5|no,NYR@DAL,kalshi,total,,,9.5,no,0.94,0.9439622641509433,,,0.9056,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|noah laba|0.5|no,NYR@DAL,kalshi,player_goals,,Noah Laba,0.5,no,0.94,0.9439622641509433,,,,,,win,Noah Laba 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|clayton keller|2.5|no,COL@UTA,kalshi,player_points,,Clayton Keller,2.5,no,0.94,0.9439622641509433,,,,,,win,Clayton Keller 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|team_total|CGY|5.5|no,WPG@CGY,kalshi,team_total,CGY,,5.5,no,0.94,0.9439622641509433,,,0.8807,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|oskar back|0.5|no,NYR@DAL,kalshi,player_goals,,Oskar Back,0.5,no,0.94,0.9439622641509433,,,,,,win,Oskar Bäck 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|martin necas|2.5|no,COL@UTA,kalshi,player_points,,Martin Necas,2.5,no,0.94,0.9439622641509433,,,,,,win,Martin Necas 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|cale makar|2.5|no,COL@UTA,kalshi,player_points,,Cale Makar,2.5,no,0.94,0.9439622641509433,,,,,,win,Cale Makar 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|zayne parekh|1.5|no,WPG@CGY,kalshi,player_points,,Zayne Parekh,1.5,no,0.94,0.9439622641509433,,,,,,win,Zayne Parekh 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|elias salomonsson|0.5|no,WPG@CGY,kalshi,player_goals,,Elias Salomonsson,0.5,no,0.94,0.9439622641509433,,,,,,win,Elias Salomonsson 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|jaden schwartz|1.5|no,COL@UTA,kalshi,player_points,,Jaden Schwartz,1.5,no,0.94,0.9439622641509433,,,,,,win,Jaden Schwartz 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|lawson crouse|1.5|no,COL@UTA,kalshi,player_points,,Lawson Crouse,1.5,no,0.94,0.9439622641509433,,,,,,win,Lawson Crouse 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|neal pionk|1.5|no,WPG@CGY,kalshi,player_points,,Neal Pionk,1.5,no,0.94,0.9439622641509433,,,,,,win,Neal Pionk 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|mackenzie weegar|0.5|no,COL@UTA,kalshi,player_goals,,MacKenzie Weegar,0.5,no,0.94,0.9439622641509433,,,,,,loss,MacKenzie Weegar 1 goals,2026-12-31,0.0
+kalshi|COL@UTA|player_goals|dmitri simashev|0.5|no,COL@UTA,kalshi,player_goals,,Dmitri Simashev,0.5,no,0.94,0.9439622641509433,,,,,,win,Dmitri Simashev 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|kevin stenlund|0.5|no,COL@UTA,kalshi,player_goals,,Kevin Stenlund,0.5,no,0.94,0.9439622641509433,,,,,,win,Kevin Stenlund 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|will cuylle|1.5|no,NYR@DAL,kalshi,player_points,,Will Cuylle,1.5,no,0.94,0.9439622641509433,,,,,,win,Will Cuylle 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|vladislav gavrikov|0.5|no,NYR@DAL,kalshi,player_goals,,Vladislav Gavrikov,0.5,no,0.95,0.9533333333333333,,,,,,win,Vladislav Gavrikov 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|aydar suniev|1.5|no,WPG@CGY,kalshi,player_points,,Aydar Suniev,1.5,no,0.95,0.9533333333333333,,,,,,win,Aydar Suniev 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mark scheifele|1.5|no,WPG@CGY,kalshi,player_goals,,Mark Scheifele,1.5,no,0.95,0.9533333333333333,,,,,,win,Mark Scheifele 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|dylan samberg|0.5|no,WPG@CGY,kalshi,player_goals,,Dylan Samberg,0.5,no,0.95,0.9533333333333333,,,,,,win,Dylan Samberg 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|miro heiskanen|2.5|no,NYR@DAL,kalshi,player_points,,Miro Heiskanen,2.5,no,0.95,0.9533333333333333,,,,,,win,Miro Heiskanen 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|dylan guenther|1.5|no,COL@UTA,kalshi,player_goals,,Dylan Guenther,1.5,no,0.95,0.9533333333333333,,,,,,win,Dylan Guenther 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|logan cooley|1.5|no,COL@UTA,kalshi,player_goals,,Logan Cooley,1.5,no,0.95,0.9533333333333333,,,,,,win,Logan Cooley 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|sam steel|1.5|no,NYR@DAL,kalshi,player_points,,Sam Steel,1.5,no,0.95,0.9533333333333333,,,,,,win,Sam Steel 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|roope hintz|1.5|no,NYR@DAL,kalshi,player_goals,,Roope Hintz,1.5,no,0.95,0.9533333333333333,,,,,,win,Roope Hintz 1 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|dylan guenther|2.5|no,COL@UTA,kalshi,player_points,,Dylan Guenther,2.5,no,0.95,0.9533333333333333,,,,,,win,Dylan Guenther 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|logan cooley|2.5|no,COL@UTA,kalshi,player_points,,Logan Cooley,2.5,no,0.95,0.9533333333333333,,,,,,win,Logan Cooley 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|esa lindell|0.5|no,NYR@DAL,kalshi,player_goals,,Esa Lindell,0.5,no,0.95,0.9533333333333333,,,,,,win,Esa Lindell 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|team_total|NYR|5.5|no,NYR@DAL,kalshi,team_total,NYR,,5.5,no,0.95,0.9533333333333333,,,0.91855,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|COL@UTA|player_points|sam malinski|1.5|no,COL@UTA,kalshi,player_points,,Sam Malinski,1.5,no,0.95,0.9533333333333333,,,,,,win,Sam Malinski 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_points|barrett hayton|1.5|no,COL@UTA,kalshi,player_points,,Barrett Hayton,1.5,no,0.95,0.9533333333333333,,,,,,win,Barrett Hayton 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|david perron|1.5|no,NYR@DAL,kalshi,player_points,,David Perron,1.5,no,0.95,0.9533333333333333,,,,,,win,David Perron 1 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|john marino|0.5|no,COL@UTA,kalshi,player_goals,,John Marino,0.5,no,0.95,0.9533333333333333,,,,,,win,John Marino 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|ryan mcleod|1.5|no,NYR@DAL,kalshi,player_points,,Ryan McLeod,1.5,no,0.95,0.9533333333333333,,,,,,win,Ryan McLeod 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mario ferraro|0.5|no,WPG@CGY,kalshi,player_goals,,Mario Ferraro,0.5,no,0.96,0.9626923076923076,,,,,,win,Mario Ferraro 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|brent burns|0.5|no,COL@UTA,kalshi,player_goals,,Brent Burns,0.5,no,0.96,0.9626923076923076,,,,,,win,Brent Burns 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|martin necas|1.5|no,COL@UTA,kalshi,player_goals,,Martin Necas,1.5,no,0.96,0.9626923076923076,,,,,,win,Martin Necas 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|jamie benn|2.5|no,NYR@DAL,kalshi,player_points,,Jamie Benn,2.5,no,0.96,0.9626923076923076,,,,,,win,Jamie Benn 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nick schmaltz|1.5|no,COL@UTA,kalshi,player_goals,,Nick Schmaltz,1.5,no,0.96,0.9626923076923076,,,,,,win,Nick Schmaltz 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|jake middleton|0.5|no,WPG@CGY,kalshi,player_goals,,Jake Middleton,0.5,no,0.96,0.9626923076923076,,,,,,win,Jake Middleton 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|artturi lehkonen|1.5|no,COL@UTA,kalshi,player_goals,,Artturi Lehkonen,1.5,no,0.96,0.9626923076923076,,,,,,win,Artturi Lehkonen 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|zach whitecloud|0.5|no,WPG@CGY,kalshi,player_goals,,Zach Whitecloud,0.5,no,0.96,0.9626923076923076,,,,,,win,Zach Whitecloud 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nazem kadri|1.5|no,COL@UTA,kalshi,player_goals,,Nazem Kadri,1.5,no,0.97,0.9720388349514563,,,,,,win,Nazem Kadri 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|clayton keller|1.5|no,COL@UTA,kalshi,player_goals,,Clayton Keller,1.5,no,0.97,0.9720388349514563,,,,,,win,Clayton Keller 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|joel kiviranta|1.5|no,NYR@DAL,kalshi,player_points,,Joel Kiviranta,1.5,no,0.97,0.9720388349514563,,,,,,win,Joel Kiviranta 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|josh manson|0.5|no,COL@UTA,kalshi,player_goals,,Josh Manson,0.5,no,0.97,0.9720388349514563,,,,,,win,Josh Manson 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|sean durzi|0.5|no,NYR@DAL,kalshi,player_goals,,Sean Durzi,0.5,no,0.97,0.9720388349514563,,,,,,win,Sean Durzi 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nick schmaltz|2.5|no,COL@UTA,kalshi,player_points,,Nick Schmaltz,2.5,no,0.97,0.9720388349514563,,,,,,win,Nick Schmaltz 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|mika zibanejad|2.5|no,NYR@DAL,kalshi,player_points,,Mika Zibanejad,2.5,no,0.97,0.9720388349514563,,,,,,win,Mika Zibanejad 2 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|brett kulak|0.5|no,COL@UTA,kalshi,player_goals,,Brett Kulak,0.5,no,0.97,0.9720388349514563,,,,,,win,Brett Kulak 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|gabriel landeskog|1.5|no,COL@UTA,kalshi,player_goals,,Gabriel Landeskog,1.5,no,0.97,0.9720388349514563,,,,,,win,Gabriel Landeskog 1 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|brock nelson|1.5|no,COL@UTA,kalshi,player_goals,,Brock Nelson,1.5,no,0.97,0.9720388349514563,,,,,,win,Brock Nelson 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|john marino|1.5|no,COL@UTA,kalshi,player_points,,John Marino,1.5,no,0.98,0.9813725490196078,,,,,,win,John Marino 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|joel hanley|0.5|no,WPG@CGY,kalshi,player_goals,,Joel Hanley,0.5,no,0.98,0.9813725490196078,,,,,,win,Joel Hanley 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|nathan mackinnon|3.5|no,COL@UTA,kalshi,player_points,,Nathan MacKinnon,3.5,no,0.98,0.9813725490196078,,,,,,win,Nathan MacKinnon 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|matvei gridin|2.5|no,WPG@CGY,kalshi,player_points,,Matvei Gridin,2.5,no,0.98,0.9813725490196078,,,,,,win,Matvei Gridin 0 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|cole perfetti|1.5|no,WPG@CGY,kalshi,player_goals,,Cole Perfetti,1.5,no,0.98,0.9813725490196078,,,,,,win,Cole Perfetti 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|dylan demelo|0.5|no,WPG@CGY,kalshi,player_goals,,Dylan DeMelo,0.5,no,0.98,0.9813725490196078,,,,,,win,Dylan DeMelo 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|vincent trocheck|1.5|no,COL@UTA,kalshi,player_goals,,Vincent Trocheck,1.5,no,0.98,0.9813725490196078,,,,,,win,Vincent Trocheck 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|yan kuznetsov|0.5|no,WPG@CGY,kalshi,player_goals,,Yan Kuznetsov,0.5,no,0.98,0.9813725490196078,,,,,,win,Yan Kuznetsov 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|josh morrissey|2.5|no,WPG@CGY,kalshi,player_points,,Josh Morrissey,2.5,no,0.98,0.9813725490196078,,,,,,win,Josh Morrissey 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|anders lee|1.5|no,COL@UTA,kalshi,player_goals,,Anders Lee,1.5,no,0.98,0.9813725490196078,,,,,,win,Anders Lee 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|andrew peeke|0.5|no,COL@UTA,kalshi,player_goals,,Andrew Peeke,0.5,no,0.98,0.9813725490196078,,,,,,win,Andrew Peeke 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|wyatt johnston|3.5|no,NYR@DAL,kalshi,player_points,,Wyatt Johnston,3.5,no,0.98,0.9813725490196078,,,,,,win,Wyatt Johnston 3 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|cale makar|1.5|no,COL@UTA,kalshi,player_goals,,Cale Makar,1.5,no,0.98,0.9813725490196078,,,,,,win,Cale Makar 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|adam fox|2.5|no,NYR@DAL,kalshi,player_points,,Adam Fox,2.5,no,0.98,0.9813725490196078,,,,,,win,Adam Fox 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|j t miller|2.5|no,NYR@DAL,kalshi,player_points,,J.T. Miller,2.5,no,0.98,0.9813725490196078,,,,,,win,J.T. Miller 2 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|alexis lafreniere|2.5|no,NYR@DAL,kalshi,player_points,,Alexis Lafreniere,2.5,no,0.98,0.9813725490196078,,,,,,win,Alexis Lafrenière 2 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|lian bichsel|0.5|no,NYR@DAL,kalshi,player_goals,,Lian Bichsel,0.5,no,0.98,0.9813725490196078,,,,,,win,Lian Bichsel 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|mikhail sergachev|2.5|no,COL@UTA,kalshi,player_points,,Mikhail Sergachev,2.5,no,0.98,0.9813725490196078,,,,,,win,Mikhail Sergachev 1 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|tyler myers|0.5|no,NYR@DAL,kalshi,player_goals,,Tyler Myers,0.5,no,0.98,0.9813725490196078,,,,,,win,Tyler Myers 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|total||2.5|yes,NYR@DAL,kalshi,total,,,2.5,yes,0.98,0.9813725490196078,,,0.9698,,,win,NYR 5-4 DAL,2026-12-31,1.0
+kalshi|WPG@CGY|total||2.5|yes,WPG@CGY,kalshi,total,,,2.5,yes,0.98,0.9813725490196078,,,0.97565,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|mika zibanejad|1.5|no,NYR@DAL,kalshi,player_goals,,Mika Zibanejad,1.5,no,0.98,0.9813725490196078,,,,,,win,Mika Zibanejad 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|scott morrow|0.5|no,NYR@DAL,kalshi,player_goals,,Scott Morrow,0.5,no,0.98,0.9813725490196078,,,,,,win,Scott Morrow 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|alexis lafreniere|1.5|no,NYR@DAL,kalshi,player_goals,,Alexis Lafreniere,1.5,no,0.98,0.9813725490196078,,,,,,loss,Alexis Lafrenière 2 goals,2026-12-31,0.0
+kalshi|NYR@DAL|player_goals|nils lundkvist|0.5|no,NYR@DAL,kalshi,player_goals,,Nils Lundkvist,0.5,no,0.98,0.9813725490196078,,,,,,win,Nils Lundkvist 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|jonathan huberdeau|1.5|no,WPG@CGY,kalshi,player_goals,,Jonathan Huberdeau,1.5,no,0.99,0.9906930693069307,,,,,,win,Jonathan Huberdeau 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|aydar suniev|1.5|no,WPG@CGY,kalshi,player_goals,,Aydar Suniev,1.5,no,0.99,0.9906930693069307,,,,,,win,Aydar Suniev 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|martin pospisil|1.5|no,WPG@CGY,kalshi,player_goals,,Martin Pospisil,1.5,no,0.99,0.9906930693069307,,,,,,win,Martin Pospisil 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|joel farabee|1.5|no,WPG@CGY,kalshi,player_goals,,Joel Farabee,1.5,no,0.99,0.9906930693069307,,,,,,win,Joel Farabee 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|mikhail sergachev|1.5|no,COL@UTA,kalshi,player_goals,,Mikhail Sergachev,1.5,no,0.99,0.9906930693069307,,,,,,win,Mikhail Sergachev 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|lawson crouse|1.5|no,COL@UTA,kalshi,player_goals,,Lawson Crouse,1.5,no,0.99,0.9906930693069307,,,,,,win,Lawson Crouse 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|adam klapka|1.5|no,WPG@CGY,kalshi,player_goals,,Adam Klapka,1.5,no,0.99,0.9906930693069307,,,,,,win,Adam Klapka 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_points|brock nelson|2.5|no,COL@UTA,kalshi,player_points,,Brock Nelson,2.5,no,0.99,0.9906930693069307,,,,,,win,Brock Nelson 0 points,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|jaden schwartz|1.5|no,COL@UTA,kalshi,player_goals,,Jaden Schwartz,1.5,no,0.99,0.9906930693069307,,,,,,win,Jaden Schwartz 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|devon toews|1.5|no,COL@UTA,kalshi,player_goals,,Devon Toews,1.5,no,0.99,0.9906930693069307,,,,,,win,Devon Toews 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|parker kelly|1.5|no,COL@UTA,kalshi,player_goals,,Parker Kelly,1.5,no,0.99,0.9906930693069307,,,,,,win,Parker Kelly 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|nathan mackinnon|2.5|no,COL@UTA,kalshi,player_goals,,Nathan MacKinnon,2.5,no,0.99,0.9906930693069307,,,,,,win,Nathan MacKinnon 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|barrett hayton|1.5|no,COL@UTA,kalshi,player_goals,,Barrett Hayton,1.5,no,0.99,0.9906930693069307,,,,,,win,Barrett Hayton 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|t j hughes|1.5|no,COL@UTA,kalshi,player_goals,,T.J. Hughes,1.5,no,0.99,0.9906930693069307,,,,,,win,T.J. Hughes 0 goals,2026-12-31,1.0
+kalshi|COL@UTA|player_goals|kailer yamamoto|1.5|no,COL@UTA,kalshi,player_goals,,Kailer Yamamoto,1.5,no,0.99,0.9906930693069307,,,,,,win,Kailer Yamamoto 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_points|justin hryckowian|2.5|no,NYR@DAL,kalshi,player_points,,Justin Hryckowian,2.5,no,0.99,0.9906930693069307,,,,,,win,Justin Hryckowian 1 points,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|viggo bjorck|1.5|no,WPG@CGY,kalshi,player_goals,,Viggo Bjorck,1.5,no,0.99,0.9906930693069307,,,,,,win,Viggo Björck 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|josh morrissey|1.5|no,WPG@CGY,kalshi,player_goals,,Josh Morrissey,1.5,no,0.99,0.9906930693069307,,,,,,win,Josh Morrissey 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|kyle connor|2.5|no,WPG@CGY,kalshi,player_goals,,Kyle Connor,2.5,no,0.99,0.9906930693069307,,,,,,win,Kyle Connor 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mark scheifele|2.5|no,WPG@CGY,kalshi,player_goals,,Mark Scheifele,2.5,no,0.99,0.9906930693069307,,,,,,win,Mark Scheifele 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|morgan barron|1.5|no,WPG@CGY,kalshi,player_goals,,Morgan Barron,1.5,no,0.99,0.9906930693069307,,,,,,win,Morgan Barron 1 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|adam lowry|1.5|no,WPG@CGY,kalshi,player_goals,,Adam Lowry,1.5,no,0.99,0.9906930693069307,,,,,,win,Adam Lowry 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|isak rosen|1.5|no,WPG@CGY,kalshi,player_goals,,Isak Rosen,1.5,no,0.99,0.9906930693069307,,,,,,void,Isak Rosen did not dress,2026-12-31,
+kalshi|WPG@CGY|player_goals|dawson mercer|1.5|no,WPG@CGY,kalshi,player_goals,,Dawson Mercer,1.5,no,0.99,0.9906930693069307,,,,,,win,Dawson Mercer 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|alex iafallo|1.5|no,WPG@CGY,kalshi,player_goals,,Alex Iafallo,1.5,no,0.99,0.9906930693069307,,,,,,win,Alex Iafallo 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|simon nemec|1.5|no,WPG@CGY,kalshi,player_goals,,Simon Nemec,1.5,no,0.99,0.9906930693069307,,,,,,win,Simon Nemec 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|yegor sharangovich|1.5|no,WPG@CGY,kalshi,player_goals,,Yegor Sharangovich,1.5,no,0.99,0.9906930693069307,,,,,,loss,Yegor Sharangovich 2 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|ryan strome|1.5|no,WPG@CGY,kalshi,player_goals,,Ryan Strome,1.5,no,0.99,0.9906930693069307,,,,,,win,Ryan Strome 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|matt coronato|1.5|no,WPG@CGY,kalshi,player_goals,,Matt Coronato,1.5,no,0.99,0.9906930693069307,,,,,,win,Matt Coronato 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|mikael backlund|1.5|no,WPG@CGY,kalshi,player_goals,,Mikael Backlund,1.5,no,0.99,0.9906930693069307,,,,,,loss,Mikael Backlund 2 goals,2026-12-31,0.0
+kalshi|WPG@CGY|player_goals|morgan frost|1.5|no,WPG@CGY,kalshi,player_goals,,Morgan Frost,1.5,no,0.99,0.9906930693069307,,,,,,win,Morgan Frost 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|matvei gridin|1.5|no,WPG@CGY,kalshi,player_goals,,Matvei Gridin,1.5,no,0.99,0.9906930693069307,,,,,,win,Matvei Gridin 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|j t miller|1.5|no,NYR@DAL,kalshi,player_goals,,J.T. Miller,1.5,no,0.99,0.9906930693069307,,,,,,win,J.T. Miller 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_points|joel farabee|2.5|no,WPG@CGY,kalshi,player_points,,Joel Farabee,2.5,no,0.99,0.9906930693069307,,,,,,win,Joel Farabee 0 points,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|sam steel|1.5|no,NYR@DAL,kalshi,player_goals,,Sam Steel,1.5,no,0.99,0.9906930693069307,,,,,,win,Sam Steel 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|wyatt johnston|2.5|no,NYR@DAL,kalshi,player_goals,,Wyatt Johnston,2.5,no,0.99,0.9906930693069307,,,,,,win,Wyatt Johnston 2 goals,2026-12-31,1.0
+kalshi|WPG@CGY|player_goals|tyrel bauer|0.5|no,WPG@CGY,kalshi,player_goals,,Tyrel Bauer,0.5,no,0.99,0.9906930693069307,,,,,,win,Tyrel Bauer 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|miro heiskanen|1.5|no,NYR@DAL,kalshi,player_goals,,Miro Heiskanen,1.5,no,0.99,0.9906930693069307,,,,,,win,Miro Heiskanen 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|marcus pettersson|0.5|no,NYR@DAL,kalshi,player_goals,,Marcus Pettersson,0.5,no,0.99,0.9906930693069307,,,,,,win,Marcus Pettersson 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|gabe perreault|1.5|no,NYR@DAL,kalshi,player_goals,,Gabe Perreault,1.5,no,0.99,0.9906930693069307,,,,,,win,Gabe Perreault 1 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|will cuylle|1.5|no,NYR@DAL,kalshi,player_goals,,Will Cuylle,1.5,no,0.99,0.9906930693069307,,,,,,win,Will Cuylle 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|vladimir tarasenko|1.5|no,NYR@DAL,kalshi,player_goals,,Vladimir Tarasenko,1.5,no,0.99,0.9906930693069307,,,,,,win,Vladimir Tarasenko 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|arttu hyry|1.5|no,NYR@DAL,kalshi,player_goals,,Arttu Hyry,1.5,no,0.99,0.9906930693069307,,,,,,void,Arttu Hyry did not dress,2026-12-31,
+kalshi|WPG@CGY|player_goals|vladislav namestnikov|1.5|no,WPG@CGY,kalshi,player_goals,,Vladislav Namestnikov,1.5,no,0.99,0.9906930693069307,,,,,,win,Vladislav Namestnikov 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|justin hryckowian|1.5|no,NYR@DAL,kalshi,player_goals,,Justin Hryckowian,1.5,no,0.99,0.9906930693069307,,,,,,win,Justin Hryckowian 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|david perron|1.5|no,NYR@DAL,kalshi,player_goals,,David Perron,1.5,no,0.99,0.9906930693069307,,,,,,win,David Perron 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|jamie benn|1.5|no,NYR@DAL,kalshi,player_goals,,Jamie Benn,1.5,no,0.99,0.9906930693069307,,,,,,win,Jamie Benn 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|joel kiviranta|1.5|no,NYR@DAL,kalshi,player_goals,,Joel Kiviranta,1.5,no,0.99,0.9906930693069307,,,,,,win,Joel Kiviranta 0 goals,2026-12-31,1.0
+kalshi|WPG@CGY|total||1.5|yes,WPG@CGY,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.99185,,,win,WPG 2-5 CGY,2026-12-31,1.0
+kalshi|COL@UTA|total||2.5|yes,COL@UTA,kalshi,total,,,2.5,yes,0.99,0.9906930693069307,,,0.97755,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|COL@UTA|total||1.5|yes,COL@UTA,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.9924,,,win,COL 1-2 UTA,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|matthew robertson|0.5|no,NYR@DAL,kalshi,player_goals,,Matthew Robertson,0.5,no,0.99,0.9906930693069307,,,,,,win,Matthew Robertson 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|pavel dorofeyev|1.5|no,NYR@DAL,kalshi,player_goals,,Pavel Dorofeyev,1.5,no,0.99,0.9906930693069307,,,,,,win,Pavel Dorofeyev 0 goals,2026-12-31,1.0
+kalshi|NYR@DAL|player_goals|tye kartye|1.5|no,NYR@DAL,kalshi,player_goals,,Tye Kartye,1.5,no,0.99,0.9906930693069307,,,,,,loss,Tye Kartye 2 goals,2026-12-31,0.0
+kalshi|NYR@DAL|total||1.5|yes,NYR@DAL,kalshi,total,,,1.5,yes,0.99,0.9906930693069307,,,0.989,,,win,NYR 5-4 DAL,2026-12-31,1.0
